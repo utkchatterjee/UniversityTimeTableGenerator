@@ -1,0 +1,3844 @@
+{
+  "NCN100": {
+    "status": "needs_review",
+    "instructor": "Dr. Pawan Kumar Mishra",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "NCN100",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "NCN101": {
+    "status": "needs_review",
+    "instructor": "Dr. Krishna Murari",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "NCN101",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "NCN102": {
+    "status": "needs_review",
+    "instructor": "Dr. Pawan Kumar Mishra",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "NCN102",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "UGQ301": {
+    "status": "declared",
+    "instructor": null,
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "UGQ301",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "BML101": {
+    "status": "declared",
+    "instructor": "Dr. Neetika Ahlawat",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "A",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "BML101",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "BML516": {
+    "status": "declared",
+    "instructor": "Dr. Arunk K Upadhyay",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "C",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "BML516",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "BML602": {
+    "status": "declared",
+    "instructor": "Dr. Ashish Kumar Tripathi",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "J",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "BML602",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "BML603": {
+    "status": "declared",
+    "instructor": "Dr. Henu Kumar Verma",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "A",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "BML603",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "BML604": {
+    "status": "declared",
+    "instructor": "Dr. Neetika Ahlawat",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "E",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "BML604",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "BMP582": {
+    "status": "declared",
+    "instructor": "Dr. Ashish K Tripathi, Dr. Henu Kumar Verma, Dr. Neetika Ahlawat,Dr. Arun K Upadhyay",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "U23"
+    },
+    "source_course_code": "BMP582",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "BMT895": {
+    "status": "needs_review",
+    "instructor": "DPGC_BSBM",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "BMT895",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "BMT899": {
+    "status": "needs_review",
+    "instructor": "DPGC_BSBM",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "BMT899",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "BML551": {
+    "status": "declared",
+    "instructor": "DPGC_BSBME/Dr. Ashish K Tripathi",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "BML551",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "BML651": {
+    "status": "declared",
+    "instructor": "Dr. Mayil Murugan",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "G",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "BML651",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "BMP502": {
+    "status": "declared",
+    "instructor": "Dr. Ashish K Tripathi, Dr. Henu K Verma, Dr. Neetika Ahlawat, Dr. Arun K Upadhyay",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": "O12"
+    },
+    "source_course_code": "BMP502",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "BMT799": {
+    "status": "needs_review",
+    "instructor": "DPGC_BSBM",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "BMT799",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "CS799": {
+    "status": "needs_review",
+    "instructor": "DPGC CSE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "CS799",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "CSL253": {
+    "status": "declared",
+    "instructor": "Dr. Rishi Ranjan Singh",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "F",
+      "tutorial": "H1",
+      "lab": null
+    },
+    "source_course_code": "CSL253",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "CSL351": {
+    "status": "declared",
+    "instructor": "Dr. Anand M. Baswade",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "F",
+      "tutorial": null,
+      "lab": "V23"
+    },
+    "source_course_code": "CSL351",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "CSL505": {
+    "status": "declared",
+    "instructor": "Dr. Dhiman Saha",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "J",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "CSL505",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "CSL516": {
+    "status": "declared",
+    "instructor": "Dr. Vishwesh Jatala",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "D",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "CSL516",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "CSL601": {
+    "status": "declared",
+    "instructor": "Dr. Rishi Ranjan Singh",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "K12",
+      "tutorial": "K3",
+      "lab": null
+    },
+    "source_course_code": "CSL601",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "CSL604": {
+    "status": "declared",
+    "instructor": "Dr. Anand M. Baswade",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "M",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "CSL604",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "CSL609": {
+    "status": "declared",
+    "instructor": "Prof. Santosh Biswas",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "A",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "CSL609",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "CSL616": {
+    "status": "declared",
+    "instructor": "Dr. Vinod Reddy",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "E",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "CSL616",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "CST799": {
+    "status": "needs_review",
+    "instructor": "DPGC CSE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "CST799",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "CST895": {
+    "status": "needs_review",
+    "instructor": "DPGC CSE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "CST895",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "CST899": {
+    "status": "needs_review",
+    "instructor": "DPGC CSE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "CST899",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "CSL251": {
+    "status": "declared",
+    "instructor": "Dr. Sk Subidh Ali",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "D",
+      "tutorial": null,
+      "lab": "O23"
+    },
+    "source_course_code": "CSL251",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "CSL252": {
+    "status": "declared",
+    "instructor": "Dr. Barun Gorain",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "E",
+      "tutorial": "H2",
+      "lab": null
+    },
+    "source_course_code": "CSL252",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "CSL522": {
+    "status": "declared",
+    "instructor": "Dr. Gagan Raj Gupta",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "J",
+      "tutorial": null,
+      "lab": "N23"
+    },
+    "source_course_code": "CSL522",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "CSP352": {
+    "status": "declared",
+    "instructor": "Dr. Dhiman Saha, Dr. Amit Kumar Dhar",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "X",
+      "tutorial": null,
+      "lab": "T12 & R23"
+    },
+    "source_course_code": "CSP352",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "CY799": {
+    "status": "needs_review",
+    "instructor": "DPGC CY",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "CY799",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "CYL020": {
+    "status": "declared",
+    "instructor": "Dr. Mehboob Alam, Dr. Arup Mukherjee (IC), Dr. Hemanta Kumar Kisan",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": "H3",
+      "lab": null
+    },
+    "source_course_code": "CYL020",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "CYL504": {
+    "status": "declared",
+    "instructor": "Dr. Rukmankesh",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "G",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "CYL504",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "CYL505": {
+    "status": "declared",
+    "instructor": "Dr. Sanjib Banerjee",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "H",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "CYL505",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "CYL506": {
+    "status": "declared",
+    "instructor": "Dr. Ramasamy Mayilmurugan",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "E",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "CYL506",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "CYL507": {
+    "status": "declared",
+    "instructor": "Dr. Arup Mukherjee",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "C",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "CYL507",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "CYL508": {
+    "status": "declared",
+    "instructor": "Dr. Raghavender Medishetty",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "A",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "CYL508",
+    "source_page": 1,
+    "synthetic_offering_record": true
+  },
+  "CYL510": {
+    "status": "declared",
+    "instructor": "Dr. Hemanta Kumar Kisan",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "D",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "CYL510",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "CYL602": {
+    "status": "declared",
+    "instructor": "Dr. Suchetan Pal",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "J",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "CYL602",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "CYL603": {
+    "status": "declared",
+    "instructor": "Dr. Ganapathy D",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "F",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "CYL603",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "CYL606": {
+    "status": "declared",
+    "instructor": "Dr. Torsha Moitra",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "M",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "CYL606",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "CYL612": {
+    "status": "declared",
+    "instructor": "Dr. Rukmankesh",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "K12",
+      "tutorial": null,
+      "lab": "O23"
+    },
+    "source_course_code": "CYL612",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "CYP021": {
+    "status": "declared",
+    "instructor": "Dr. Satyajit Gupta, Dr. Mehboob Alam (IC)",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": "T"
+    },
+    "source_course_code": "CYP021",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "CYP102": {
+    "status": "declared",
+    "instructor": "Dr. Katchala Nanaji (IC), Dr. Rukmankesh, Dr. Torsha Moitra",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "OWQSU"
+    },
+    "source_course_code": "CYP102",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "CYT699": {
+    "status": "needs_review",
+    "instructor": "DPGC CY",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": "NA",
+      "lab": "NA"
+    },
+    "source_course_code": "CYT699",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "CYT895": {
+    "status": "needs_review",
+    "instructor": "DPGC CY",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "CYT895",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "CYT899": {
+    "status": "needs_review",
+    "instructor": "DPGC CY",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "CYT899",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "DS799": {
+    "status": "needs_review",
+    "instructor": "DPGC CSE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "DS799",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "DSL251": {
+    "status": "declared",
+    "instructor": null,
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "A",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "DSL251",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "DSL253": {
+    "status": "declared",
+    "instructor": "Dr. Shivam Gupta",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "X",
+      "tutorial": null,
+      "lab": "P23"
+    },
+    "source_course_code": "DSL253",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "DSL351": {
+    "status": "declared",
+    "instructor": null,
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "DSL351",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "DSL353": {
+    "status": "declared",
+    "instructor": "Dr. Souradyuti Paul",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "C",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "DSL353",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "DSL507": {
+    "status": "declared",
+    "instructor": "Dr. Anil Kumar Sao",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "J",
+      "tutorial": null,
+      "lab": "Q12"
+    },
+    "source_course_code": "DSL507",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "DSL605": {
+    "status": "declared",
+    "instructor": "Dr. Rajesh Kumar Mundotiya",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "DSL605",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "DSP252": {
+    "status": "declared",
+    "instructor": null,
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "S23"
+    },
+    "source_course_code": "DSP252",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "DSP352": {
+    "status": "declared",
+    "instructor": null,
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "N23"
+    },
+    "source_course_code": "DSP352",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "DSQ401": {
+    "status": "declared",
+    "instructor": "DUGC CSE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "DSQ401",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "DST799": {
+    "status": "needs_review",
+    "instructor": "DPGC CSE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "DST799",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "DST895": {
+    "status": "needs_review",
+    "instructor": "DPGC CSE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "DST895",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "DST899": {
+    "status": "needs_review",
+    "instructor": "DPGC CSE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "DST899",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "DSV501": {
+    "status": "needs_review",
+    "instructor": "Dr. Anil Kumar Sao",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "TBD",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "DSV501",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "ECL101": {
+    "status": "declared",
+    "instructor": "Dr. Vivek Raghuvanshi+Dr. Bitan Banerjee+ Dr.Manish Pandey",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": null,
+      "lab": "OWQSU"
+    },
+    "source_course_code": "ECL101",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "ECL211": {
+    "status": "declared",
+    "instructor": "Dr. Aditya Singh",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "F",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "ECL211",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "ECL212": {
+    "status": "declared",
+    "instructor": "Dr. Karthikeyan",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "E",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "ECL212",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "ECL213": {
+    "status": "declared",
+    "instructor": "Dr. Arzad Alam Kherani",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "ECL213",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "ECL214": {
+    "status": "declared",
+    "instructor": "Dr. Nitanshu Chauhan",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "D",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "ECL214",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "ECL311": {
+    "status": "declared",
+    "instructor": "Dr. Vivek Raghuvanshi",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "A",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "ECL311",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "ECL312": {
+    "status": "declared",
+    "instructor": "Dr. Nikhil chander",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "C",
+      "tutorial": null,
+      "lab": "O23"
+    },
+    "source_course_code": "ECL312",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "ECL529": {
+    "status": "declared",
+    "instructor": "Dr. Sreejith T V",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "L",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "ECL529",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "ECL532": {
+    "status": "declared",
+    "instructor": "Dr. Nitanshu Chauhan",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "I",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "ECL532",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "ECL550": {
+    "status": "declared",
+    "instructor": "Dr. Manish Pandey",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "M",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "ECL550",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "ECL5XX-A": {
+    "status": "declared",
+    "instructor": "Dr. Bitan Banerjee",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "J",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "ECL5XX",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "ECL5XX-B": {
+    "status": "declared",
+    "instructor": "Dr. Hathiram Nenavath",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "K",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "ECL5XX",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "ECL661": {
+    "status": "declared",
+    "instructor": "Dr. Aditya Singh",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "I",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "ECL661",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "ECL614": {
+    "status": "declared",
+    "instructor": "Dr. Sreejith T V",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "M",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "ECL614",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "ECP211": {
+    "status": "declared",
+    "instructor": "Dr. Aditya singh",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "O"
+    },
+    "source_course_code": "ECP211",
+    "source_page": 2,
+    "synthetic_offering_record": true
+  },
+  "ECP212": {
+    "status": "declared",
+    "instructor": "Dr. Karthikeyan",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "Q"
+    },
+    "source_course_code": "ECP212",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "ECP411": {
+    "status": "declared",
+    "instructor": "Dr. Manish Pandey, Dr.Vivek Raghuvanshi ,Dr. Nitanshu Chouhan",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "U"
+    },
+    "source_course_code": "ECP411",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "ECT499": {
+    "status": "needs_review",
+    "instructor": "Dr. Nitanshu Chauhan",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "ECT499",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "ECT799": {
+    "status": "needs_review",
+    "instructor": "DPGC_ECE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "ECT799",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "ECT895": {
+    "status": "needs_review",
+    "instructor": "DPGC_ECE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "ECT895",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "ECT899": {
+    "status": "needs_review",
+    "instructor": "DPGC_ECE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "ECT899",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "ECL574": {
+    "status": "declared",
+    "instructor": "Dr. Arzad Alam Kherani",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "H12",
+      "tutorial": null,
+      "lab": "N23"
+    },
+    "source_course_code": "ECL574",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "ECL531": {
+    "status": "declared",
+    "instructor": "Dr. Manish Pandey",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "J",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "ECL531",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EE371": {
+    "status": "declared",
+    "instructor": "Dr. Nitin Khanna / DUGC",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "EE371",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EE799": {
+    "status": "needs_review",
+    "instructor": "DPGC EE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "EE799",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EEL101": {
+    "status": "declared",
+    "instructor": "Dr. Nitin Khanna, Dr. Lalit Sahu, Dr. Shashank Kurm, Dr. Avishek Adhikari, Dr. Shailendra, Dr. Krishna Murari",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "D",
+      "tutorial": null,
+      "lab": "U12"
+    },
+    "source_course_code": "EEL101",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EEL206/EE208": {
+    "status": "declared",
+    "instructor": "Dr. Shashank Kurm Dr. Lalit Sahu",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "C",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "EEL206/EE208",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EEL207": {
+    "status": "declared",
+    "instructor": "Dr. Krishna Murari",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "E",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "EEL207",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EEL510": {
+    "status": "declared",
+    "instructor": "Dr. Avishek Adhikari",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "J",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "EEL510",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EEL602": {
+    "status": "declared",
+    "instructor": "Dr. Snehanjan Acharyya",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "A",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "EEL602",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EEL603": {
+    "status": "declared",
+    "instructor": "Dr. Sandeep Kumar Soni / New Faculty",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "F",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "EEL603",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EEL622/EE574": {
+    "status": "declared",
+    "instructor": "Dr. Shailendra",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "EEL622/EE574",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EEL626": {
+    "status": "declared",
+    "instructor": "Dr. Nitin Khanna",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "I",
+      "tutorial": null,
+      "lab": "W23"
+    },
+    "source_course_code": "EEL626",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EEL701": {
+    "status": "declared",
+    "instructor": "Dr. Shashank Kurm",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "M",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "EEL701",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EEP209": {
+    "status": "declared",
+    "instructor": "Dr. Snehanjan Acharyya",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "Q"
+    },
+    "source_course_code": "EEP209",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EEP210": {
+    "status": "declared",
+    "instructor": "Dr. Krishna Murari",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "S"
+    },
+    "source_course_code": "EEP210",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EEP306": {
+    "status": "declared",
+    "instructor": "Dr. Lalit Sahu",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "U"
+    },
+    "source_course_code": "EEP306",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EEP307": {
+    "status": "declared",
+    "instructor": "Dr. Avishek Adhikari",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "S"
+    },
+    "source_course_code": "EEP307",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EEP308": {
+    "status": "declared",
+    "instructor": "Dr. Sandeep Kumar Soni",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "R"
+    },
+    "source_course_code": "EEP308",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EEP309": {
+    "status": "declared",
+    "instructor": "Dr. Shailendra",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "W"
+    },
+    "source_course_code": "EEP309",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EEP522": {
+    "status": "declared",
+    "instructor": "Dr. Shashank Kurm",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "N"
+    },
+    "source_course_code": "EEP522",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EEP523": {
+    "status": "declared",
+    "instructor": "Dr. Krishna Murari",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "S"
+    },
+    "source_course_code": "EEP523",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EEQ401": {
+    "status": "declared",
+    "instructor": "Dr. Nitin / DUGC",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "EEQ401",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EET799": {
+    "status": "needs_review",
+    "instructor": "DPGC EE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "EET799",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EET895": {
+    "status": "needs_review",
+    "instructor": "DPGC EE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "EET895",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EET899": {
+    "status": "needs_review",
+    "instructor": "DPGC EE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "EET899",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EEL208": {
+    "status": "declared",
+    "instructor": "Dr. Avishek Adhikari",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "F",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "EEL208",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EEL205": {
+    "status": "declared",
+    "instructor": "Dr. Sandeep Kumar Soni",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": "H1",
+      "lab": null
+    },
+    "source_course_code": "EEL205",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EV799": {
+    "status": "needs_review",
+    "instructor": "DPGC EE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "NA"
+    },
+    "source_course_code": "EV799",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EVP506": {
+    "status": "declared",
+    "instructor": "Dr. Shashank Kurm",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": "N"
+    },
+    "source_course_code": "EVP506",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EVP602": {
+    "status": "declared",
+    "instructor": "Dr. Shailendra",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": "V"
+    },
+    "source_course_code": "EVP602",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EVT799": {
+    "status": "needs_review",
+    "instructor": "DPGC EE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "NA"
+    },
+    "source_course_code": "EVT799",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EVT899": {
+    "status": "needs_review",
+    "instructor": "DPGC EE",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "NA"
+    },
+    "source_course_code": "EVT899",
+    "source_page": 3,
+    "synthetic_offering_record": true
+  },
+  "EVL 506/EV508": {
+    "status": "declared",
+    "instructor": "Dr. Katchala Nanaji",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "I",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "EVL 506/EV508",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "LA799": {
+    "status": "needs_review",
+    "instructor": "DPGC LA",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "LA799",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "LAL020": {
+    "status": "declared",
+    "instructor": "Dr. Anubhav Pradhan Dr. Sruthi Vinayan",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "C12",
+      "tutorial": "C3",
+      "lab": null
+    },
+    "source_course_code": "LAL020",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "LAL101": {
+    "status": "declared",
+    "instructor": "Dr. Rekha Ravindran",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "H3",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "LAL101",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "LAL200/LA321": {
+    "status": "declared",
+    "instructor": "Dr. Rekha Ravindran",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "H12",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "LAL200/LA321",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "LAL227": {
+    "status": "declared",
+    "instructor": "Dr. Sruthi Vinayan",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "G2",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "LAL227",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "LAL228": {
+    "status": "declared",
+    "instructor": "Dr. Anubhav Pradhan",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "G3",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "LAL228",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "LAL229": {
+    "status": "declared",
+    "instructor": "Dr. Ritika Verma",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "L12",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "LAL229",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "LAL244/LA324": {
+    "status": "declared",
+    "instructor": "Dr. Anindita Ghosh",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "G1",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "LAL244/LA324",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "LAL3XX": {
+    "status": "declared",
+    "instructor": "Dr. Eslavath Rajkumar",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "L",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "LAL3XX",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "LAL621": {
+    "status": "declared",
+    "instructor": "Dr. Sreelakshmi R",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "J",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "LAL621",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "LAL622": {
+    "status": "declared",
+    "instructor": "Dr. Rekha Ravindran",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "LAL622",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "LAL711": {
+    "status": "declared",
+    "instructor": "Dr. Ritika Verma",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "K",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "LAL711",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "LAL712": {
+    "status": "declared",
+    "instructor": "Dr. Sruthi Vinayan",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "L",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "LAL712",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "LAL713": {
+    "status": "declared",
+    "instructor": "Dr. Anubhav Pradhan",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "A",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "LAL713",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "LAL715": {
+    "status": "declared",
+    "instructor": "Dr. Ritika Verma, Dr. Sruthi Vinayan",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "M",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "LAL715",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "LAL721": {
+    "status": "declared",
+    "instructor": "Dr. Rekha Ravindran",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "L",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "LAL721",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "LAL722": {
+    "status": "declared",
+    "instructor": "Dr. Sreelakshmi R",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "E",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "LAL722",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "LALxxx": {
+    "status": "declared",
+    "instructor": "Dr. Anubhav Pradhan",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "I",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "LALxxx",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "LALXXX": {
+    "status": "declared",
+    "instructor": "Dr. Sreelakshmi R",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "L",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "LALXXX",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "LAN103": {
+    "status": "needs_review",
+    "instructor": "Dr. Anindita Ghosh",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "G2, F1",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "LAN103",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "LAT795": {
+    "status": "needs_review",
+    "instructor": "DPGC LA",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "LAT795",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "LAT899": {
+    "status": "needs_review",
+    "instructor": "DPGC LA",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "LAT899",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "MA799": {
+    "status": "needs_review",
+    "instructor": "DPGC MA",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MA799",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "MAL 513": {
+    "status": "declared",
+    "instructor": "Dr. Asrifa Sultana",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "H",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MAL 513",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "MAL 516": {
+    "status": "declared",
+    "instructor": "Dr. Lakshmi Kanta Patra",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "I",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MAL 516",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "MAL 604": {
+    "status": "declared",
+    "instructor": "Dr. Kuldeep Kumar Kataria",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "A",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MAL 604",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "MAL020": {
+    "status": "declared",
+    "instructor": "Dr. Arnab Patra",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "G",
+      "tutorial": "H1",
+      "lab": null
+    },
+    "source_course_code": "MAL020",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "MAL101": {
+    "status": "declared",
+    "instructor": "Dr.Raj Kumar Mistri",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "C",
+      "tutorial": "G1",
+      "lab": null
+    },
+    "source_course_code": "MAL101",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "MAL405": {
+    "status": "declared",
+    "instructor": "Dr. Pawan Kumar Mishra",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "C",
+      "tutorial": "H3",
+      "lab": null
+    },
+    "source_course_code": "MAL405",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "MAL406": {
+    "status": "declared",
+    "instructor": "Dr. Swati Yadav",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "I",
+      "tutorial": "H2",
+      "lab": null
+    },
+    "source_course_code": "MAL406",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "MAL500": {
+    "status": "declared",
+    "instructor": "Dr. Anurag Singh",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "D",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MAL500",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "MAL501": {
+    "status": "declared",
+    "instructor": "Dr. Bharat Talwar",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "A",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MAL501",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "MAL502": {
+    "status": "declared",
+    "instructor": "Dr. Avijit Pal",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "E",
+      "tutorial": "H1",
+      "lab": null
+    },
+    "source_course_code": "MAL502",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "MAL510": {
+    "status": "declared",
+    "instructor": "Dr. Raj Kumar Mistri",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "L",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MAL510",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "MAL600": {
+    "status": "declared",
+    "instructor": "Dr. Arnab Patra",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "M",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MAL600",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "MAL605": {
+    "status": "declared",
+    "instructor": "Dr. Pawan Kumar Mishra",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "F",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MAL605",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "MAL6XX": {
+    "status": "declared",
+    "instructor": "Dr. Avijit Pal",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MAL6XX",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "MAQ699": {
+    "status": "needs_review",
+    "instructor": "DPGC MA",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MAQ699",
+    "source_page": 4,
+    "synthetic_offering_record": true
+  },
+  "MAT895": {
+    "status": "needs_review",
+    "instructor": "DPGC MA",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MAT895",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MAT899": {
+    "status": "needs_review",
+    "instructor": "DPGC MA",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MAT899",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "ME799": {
+    "status": "needs_review",
+    "instructor": "DPGC ME",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "ME799",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MEL212": {
+    "status": "declared",
+    "instructor": "Dr. Udayraj",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "C",
+      "tutorial": "X",
+      "lab": null
+    },
+    "source_course_code": "MEL212",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MEL214": {
+    "status": "declared",
+    "instructor": "Dr. Pravesh C Shukla",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "A12",
+      "tutorial": "A3",
+      "lab": null
+    },
+    "source_course_code": "MEL214",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MEL252": {
+    "status": "declared",
+    "instructor": "Dr. Purnendu Das, Dr. Kaushik Bandhopadhyay",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "D",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MEL252",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MEL304": {
+    "status": "declared",
+    "instructor": "Dr. Vijay S. Duryodhan, Dr. Balakrishna",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MEL304",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MEL558": {
+    "status": "needs_review",
+    "instructor": "Dr. Purnendu Das, Dr. Soumya Gangopadhyay",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "A",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MEL558",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MEL613": {
+    "status": "declared",
+    "instructor": "Dr. Sampad Laha",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "C",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MEL613",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MEL614": {
+    "status": "needs_review",
+    "instructor": "Dr. Vijay S. Duryodhan",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "D",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MEL614",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MEL622": {
+    "status": "needs_review",
+    "instructor": "Dr. Balakrishna",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "J",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MEL622",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MEL625": {
+    "status": "needs_review",
+    "instructor": "Dr. Sampad Laha",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "I",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MEL625",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MEL632": {
+    "status": "needs_review",
+    "instructor": "Dr. Anshul Faye",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "J",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MEL632",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MEL633": {
+    "status": "declared",
+    "instructor": "Dr. Anshul Faye",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "H12",
+      "tutorial": "H3",
+      "lab": null
+    },
+    "source_course_code": "MEL633",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MEL637": {
+    "status": "needs_review",
+    "instructor": "Dr. Ganesh Kolappan Geetha",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "C",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MEL637",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MEL651": {
+    "status": "declared",
+    "instructor": "Dr. Rahul Jain",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "I",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MEL651",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MEL656": {
+    "status": "needs_review",
+    "instructor": "Dr. Kaushik Bandyopadhyay",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MEL656",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MEP102": {
+    "status": "declared",
+    "instructor": "Dr. Purnendu Das",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "G3",
+      "tutorial": "H3",
+      "lab": "OWQSU"
+    },
+    "source_course_code": "MEP102",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MEP302": {
+    "status": "declared",
+    "instructor": "Dr. Jose Immanuel R",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "Q & K3"
+    },
+    "source_course_code": "MEP302",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MEP376": {
+    "status": "declared",
+    "instructor": "Dr. Anshul Faye, Dr. Ganesh Kolappan Geetha",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "O12"
+    },
+    "source_course_code": "MEP376",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MET799": {
+    "status": "needs_review",
+    "instructor": "DPGC ME",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MET799",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MET895": {
+    "status": "needs_review",
+    "instructor": "DPGC ME",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MET895",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MET899": {
+    "status": "needs_review",
+    "instructor": "DPGC ME",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MET899",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MEL232": {
+    "status": "declared",
+    "instructor": "Dr. Ganesh Kolappan Geetha",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "J12",
+      "tutorial": "J3",
+      "lab": null
+    },
+    "source_course_code": "MEL232",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MEL334": {
+    "status": "declared",
+    "instructor": "Offered by Dept. of MT",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "E",
+      "tutorial": "M1",
+      "lab": null
+    },
+    "source_course_code": "MEL334",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MML 561": {
+    "status": "declared",
+    "instructor": "Dr. Yagnesh Shadangi",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "I",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MML 561",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MML203": {
+    "status": "declared",
+    "instructor": "Dr. Amit Kumar Mishra, Dr. Sanjib Banerjee",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "E",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MML203",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MML251": {
+    "status": "declared",
+    "instructor": "Dr. Arvind Singh",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "F",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MML251",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MML252": {
+    "status": "declared",
+    "instructor": "Dr. Nithin B, Dr. Yagnesh Shadangi",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "D",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MML252",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MML253": {
+    "status": "declared",
+    "instructor": "Dr. Milan Kumar Jena",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "C",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MML253",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MML254": {
+    "status": "declared",
+    "instructor": "Dr. Shobhit Singh",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MML254",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MML351": {
+    "status": "declared",
+    "instructor": "Dr. Amit Kumar Mishra",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "C",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MML351",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MML401": {
+    "status": "declared",
+    "instructor": "Dr. Arvind Singh",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "A",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MML401",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MML554": {
+    "status": "declared",
+    "instructor": "Dr. Milan Kumar Jena",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "L",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MML554",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MML555": {
+    "status": "declared",
+    "instructor": "Dr. Nithin B",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MML555",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MML556": {
+    "status": "declared",
+    "instructor": "Dr. Ashutosh Kumar",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "H",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MML556",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MML557": {
+    "status": "declared",
+    "instructor": "Dr. Shobhit P. Singh",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "E",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MML557",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MMP251": {
+    "status": "declared",
+    "instructor": "Dr. Ashutosh Kumar, Dr. Arvind Singh",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "U"
+    },
+    "source_course_code": "MMP251",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MMP401": {
+    "status": "declared",
+    "instructor": "Dr. Arvind Singh, Dr. Amit Kumar Mishra",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "Q"
+    },
+    "source_course_code": "MMP401",
+    "source_page": 5,
+    "synthetic_offering_record": true
+  },
+  "MMP511": {
+    "status": "declared",
+    "instructor": "Dr. Nithin B, Dr. Yagnesh Shadangi",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "W"
+    },
+    "source_course_code": "MMP511",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "MMT799": {
+    "status": "needs_review",
+    "instructor": "DPGC_MSME",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MMT799",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "MMT895": {
+    "status": "needs_review",
+    "instructor": "DPGC_MSME",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MMT895",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "MMT899": {
+    "status": "needs_review",
+    "instructor": "DPGC_MSME",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MMT899",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "MT799": {
+    "status": "needs_review",
+    "instructor": "DPGC MT",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MT799",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "MT895": {
+    "status": "needs_review",
+    "instructor": "DPGC MT",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MT895",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "MTL202": {
+    "status": "declared",
+    "instructor": "Dr. Ashish Kumar Sahu",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "D",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MTL202",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "MTL563": {
+    "status": "declared",
+    "instructor": "Dr. Yogesh Pratap Singh",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "I",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MTL563",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "MTL564": {
+    "status": "declared",
+    "instructor": "Dr. Saikat Sahoo",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "K",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MTL564",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "MTL565": {
+    "status": "declared",
+    "instructor": "Dr. Kedarisetty Siddhardha",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "A",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MTL565",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "MTL602": {
+    "status": "declared",
+    "instructor": "Dr. Saikat Sahoo",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "C",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MTL602",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "MTL655": {
+    "status": "declared",
+    "instructor": "Dr. Ashish Kumar Sahu",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MTL655",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "MTP301": {
+    "status": "declared",
+    "instructor": "Dr. Saikat Sahoo",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "S"
+    },
+    "source_course_code": "MTP301",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "MTP302": {
+    "status": "declared",
+    "instructor": "Dr. Kedarisetty Siddardha",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "W"
+    },
+    "source_course_code": "MTP302",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "MTQ401": {
+    "status": "declared",
+    "instructor": "DUGC MT",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MTQ401",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "MTT799": {
+    "status": "needs_review",
+    "instructor": "DPGC MT",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MTT799",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "MTT899": {
+    "status": "needs_review",
+    "instructor": "DPGC MT",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "MTT899",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "PH799": {
+    "status": "needs_review",
+    "instructor": "DPGC PH",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "PH799",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "PHL020": {
+    "status": "declared",
+    "instructor": "Dr. Bhaskar Ghawri",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "E",
+      "tutorial": "H2",
+      "lab": null
+    },
+    "source_course_code": "PHL020",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "PHL401": {
+    "status": "declared",
+    "instructor": "Dr. Sabyasachi Ghosh",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "PHL401",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "PHL507": {
+    "status": "declared",
+    "instructor": "Dr. Mahavir Sharma",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "C",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "PHL507",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "PHL508": {
+    "status": "declared",
+    "instructor": "Dr. Sesha Vempati",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "D",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "PHL508",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "PHL509": {
+    "status": "declared",
+    "instructor": "Dr. Sudhanwa Patra",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "A",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "PHL509",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "PHL510": {
+    "status": "declared",
+    "instructor": "Dr. Avijit Saha",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "J",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "PHL510",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "PHL601": {
+    "status": "declared",
+    "instructor": "Dr. Ravi Kashikar",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "H",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "PHL601",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "PHL607": {
+    "status": "declared",
+    "instructor": "Dr. Dhruv Pratap Singh",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "F",
+      "tutorial": null,
+      "lab": null
+    },
+    "source_course_code": "PHL607",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "PHP021": {
+    "status": "declared",
+    "instructor": "Dr. Sesha Vempati",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": "W"
+    },
+    "source_course_code": "PHP021",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "PHP102": {
+    "status": "declared",
+    "instructor": "Dr. Praveen Kumar",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "OWQSU"
+    },
+    "source_course_code": "PHP102",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "PHP511": {
+    "status": "declared",
+    "instructor": "Dr. Dhruv Pratap Singh",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": "NA",
+      "lab": "O,Q"
+    },
+    "source_course_code": "PHP511",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "PHT699": {
+    "status": "needs_review",
+    "instructor": "DPGC PH",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": "NA",
+      "lab": "NA"
+    },
+    "source_course_code": "PHT699",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "PHT895": {
+    "status": "needs_review",
+    "instructor": "DPGC PH",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": "NA",
+      "lab": "NA"
+    },
+    "source_course_code": "PHT895",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  },
+  "PHT899": {
+    "status": "needs_review",
+    "instructor": "DPGC PH",
+    "venue": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": "NA",
+      "lab": "NA"
+    },
+    "source_course_code": "PHT899",
+    "source_page": 6,
+    "synthetic_offering_record": true
+  }
+}

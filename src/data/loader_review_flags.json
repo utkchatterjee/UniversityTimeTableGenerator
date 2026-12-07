@@ -1,0 +1,1264 @@
+[
+  {
+    "course": "NCN100",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "NCN101",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "NCN102",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "BMT895",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "BMT899",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "BMT799",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "CS799",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "CSL253",
+    "reason": "lecture headcount (142) exceeds the batch-sizing target (120, the smallest room's capacity); split into 2 parallel batches"
+  },
+  {
+    "course": "CSL253",
+    "reason": "tutorial headcount (142) exceeds the batch-sizing target (120, the smallest room's capacity); split into 2 parallel batches"
+  },
+  {
+    "course": "CSL351",
+    "reason": "lecture headcount (140) exceeds the batch-sizing target (120, the smallest room's capacity); split into 2 parallel batches"
+  },
+  {
+    "course": "CST799",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "CST895",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "CST899",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "CY799",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "CYT699",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "CYT895",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "CYT899",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "DS799",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "DSL253",
+    "reason": "lecture headcount (144) exceeds the batch-sizing target (120, the smallest room's capacity); split into 2 parallel batches"
+  },
+  {
+    "course": "DSL353",
+    "reason": "lecture headcount (138) exceeds the batch-sizing target (120, the smallest room's capacity); split into 2 parallel batches"
+  },
+  {
+    "course": "DST799",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "DST895",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "DST899",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "DSV501",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "ECL211",
+    "reason": "lecture headcount (130) exceeds the batch-sizing target (120, the smallest room's capacity); split into 2 parallel batches"
+  },
+  {
+    "course": "ECT499",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "ECT799",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "ECT895",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "ECT899",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "EE799",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "EEL101",
+    "reason": "lecture headcount (139) exceeds the batch-sizing target (120, the smallest room's capacity); split into 2 parallel batches"
+  },
+  {
+    "course": "EEL206/EE208",
+    "reason": "no historical enrollment data; used discipline-average fallback headcount",
+    "fallback_headcount": 41
+  },
+  {
+    "course": "EEL207",
+    "reason": "lecture headcount (139) exceeds the batch-sizing target (120, the smallest room's capacity); split into 2 parallel batches"
+  },
+  {
+    "course": "EEL622/EE574",
+    "reason": "no historical enrollment data; used discipline-average fallback headcount",
+    "fallback_headcount": 23
+  },
+  {
+    "course": "EET799",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "EET895",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "EET899",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "EV799",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "EVT799",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "EVT899",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "EVL 506/EV508",
+    "reason": "no historical enrollment data; used discipline-average fallback headcount",
+    "fallback_headcount": 47
+  },
+  {
+    "course": "LA799",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "LAL200/LA321",
+    "reason": "no historical enrollment data; used discipline-average fallback headcount",
+    "fallback_headcount": 57
+  },
+  {
+    "course": "LAL244/LA324",
+    "reason": "no historical enrollment data; used discipline-average fallback headcount",
+    "fallback_headcount": 57
+  },
+  {
+    "course": "LAN103",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "LAT795",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "LAT899",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "MA799",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "MAQ699",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "MAT895",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "MAT899",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "ME799",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "MEL212",
+    "reason": "lecture headcount (145) exceeds the batch-sizing target (120, the smallest room's capacity); split into 2 parallel batches"
+  },
+  {
+    "course": "MEL212",
+    "reason": "tutorial headcount (145) exceeds the batch-sizing target (120, the smallest room's capacity); split into 2 parallel batches"
+  },
+  {
+    "course": "MEL558",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "MEL614",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "MEL622",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "MEL625",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "MEL632",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "MEL637",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "MEL656",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "MEP102",
+    "reason": "lecture headcount (125) exceeds the batch-sizing target (120, the smallest room's capacity); split into 2 parallel batches"
+  },
+  {
+    "course": "MEP102",
+    "reason": "tutorial hours = 0.5 (fractional); modeled as 1 weekly period"
+  },
+  {
+    "course": "MEP102",
+    "reason": "tutorial headcount (125) exceeds the batch-sizing target (120, the smallest room's capacity); split into 2 parallel batches"
+  },
+  {
+    "course": "MET799",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "MET895",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "MET899",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "MEL232",
+    "reason": "lecture headcount (128) exceeds the batch-sizing target (120, the smallest room's capacity); split into 2 parallel batches"
+  },
+  {
+    "course": "MEL232",
+    "reason": "tutorial headcount (128) exceeds the batch-sizing target (120, the smallest room's capacity); split into 2 parallel batches"
+  },
+  {
+    "course": "MEL334",
+    "reason": "tutorial hours = 0.5 (fractional); modeled as 1 weekly period"
+  },
+  {
+    "course": "MML252",
+    "reason": "lecture headcount (125) exceeds the batch-sizing target (120, the smallest room's capacity); split into 2 parallel batches"
+  },
+  {
+    "course": "MML351",
+    "reason": "lecture headcount (143) exceeds the batch-sizing target (120, the smallest room's capacity); split into 2 parallel batches"
+  },
+  {
+    "course": "MMT799",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "MMT895",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "MMT899",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "MT799",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "MT895",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "MTT799",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "MTT899",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "PH799",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "PHT699",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "PHT895",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "PHT899",
+    "reason": "offering status is needs_review; excluded from scheduling"
+  },
+  {
+    "course": "NCN100",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "BTech"
+    ]
+  },
+  {
+    "course": "NCN101",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "BTech"
+    ]
+  },
+  {
+    "course": "NCN102",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "BTech"
+    ]
+  },
+  {
+    "course": "BML516",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "BSBM",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "BML602",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "BSBM",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "BML603",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "BSBM",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "BML604",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "BSBM",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "BMT895",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "BMT899",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "CS799",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "CSL505",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "CSE",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "CSL516",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "CSE",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "CSL601",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "CSE",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "CSL604",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "CSE",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "CSL609",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "CSE",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "CSL616",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "CSE",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "CST799",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "CSE",
+    "flat_categories": [
+      "TC"
+    ]
+  },
+  {
+    "course": "CST895",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "CST899",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "CSL522",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "CSE/DSAI",
+    "flat_categories": [
+      "PE",
+      "OE"
+    ]
+  },
+  {
+    "course": "CY799",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "CYL020",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "Prep"
+    ]
+  },
+  {
+    "course": "CYL507",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "CY",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "CYL508",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "CY",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "CYL510",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "CY",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "CYL602",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "CY",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "CYL603",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "CY",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "CYL606",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "CY",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "CYL612",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "CY",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "CYP021",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "Prep"
+    ]
+  },
+  {
+    "course": "CYT895",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "CYT899",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "DS799",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "DSL507",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "DSAI",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "DSL605",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "DSAI",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "DST799",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "DSAI",
+    "flat_categories": [
+      "TC"
+    ]
+  },
+  {
+    "course": "DST895",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "DST899",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "DSV501",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "DSAI",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "ECL529",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "ECE",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "ECL532",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "ECE",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "ECL550",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "ECE",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "ECL5XX-A",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "ECE",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "ECL5XX-B",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "ECE",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "ECL661",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "ECE",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "ECL614",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "ECE",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "ECP411",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "BTech"
+    ]
+  },
+  {
+    "course": "ECT499",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "BTech"
+    ]
+  },
+  {
+    "course": "ECT895",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "ECT899",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "EE371",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "BTech"
+    ]
+  },
+  {
+    "course": "EE799",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "EEL510",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "EE",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "EEL626",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "EE",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "EEL701",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "EE",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "EET895",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "EE",
+    "flat_categories": [
+      "TC"
+    ]
+  },
+  {
+    "course": "EET899",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "EV799",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "MTech"
+    ]
+  },
+  {
+    "course": "EVP602",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "MTech"
+    ]
+  },
+  {
+    "course": "EVT899",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "EVL 506/EV508",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "MTech"
+    ]
+  },
+  {
+    "course": "LA799",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "LAL020",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "Prep"
+    ]
+  },
+  {
+    "course": "LAL200/LA321",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "BTech"
+    ]
+  },
+  {
+    "course": "LAL227",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "BTech"
+    ]
+  },
+  {
+    "course": "LAL228",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "BTech"
+    ]
+  },
+  {
+    "course": "LAL229",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "BTech"
+    ]
+  },
+  {
+    "course": "LAL244/LA324",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "BTech"
+    ]
+  },
+  {
+    "course": "LAL3XX",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "BTech"
+    ]
+  },
+  {
+    "course": "LAL621",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "LAL622",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "LAL711",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "LAL712",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "LAL713",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "LAL715",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "LAL721",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "LAL722",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "LALxxx",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "LALXXX",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "BTech"
+    ]
+  },
+  {
+    "course": "LAN103",
+    "program": "BTech",
+    "reason": "no category found in master document or courses.json for this program"
+  },
+  {
+    "course": "LAN103",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "BTech"
+    ]
+  },
+  {
+    "course": "LAT795",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "LAT899",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "MA799",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "MAL 513",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "MA",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "MAL 516",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "MA",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "MAL 604",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "MA",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "MAL020",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "Prep"
+    ]
+  },
+  {
+    "course": "MAL510",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "MA",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "MAL600",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "MA",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "MAL605",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "MA",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "MAL6XX",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "MA",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "MAT895",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "MAT899",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "ME799",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "MEL558",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "ME",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "MEL614",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "ME",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "MEL622",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "ME",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "MEL625",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "ME",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "MEL632",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "ME",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "MEL637",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "ME",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "MEL656",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "ME",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "MET895",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "MET899",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "MML 561",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "MSME",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "MML555",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "MSME",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "MML556",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "MSME",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "MML557",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "MSME",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "MMT895",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "MMT899",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "MT799",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "MT895",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "MTL563",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "MT",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "MTL564",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "MT",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "MTL565",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "MT",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "MTT899",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "PH799",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "PHL020",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "Prep"
+    ]
+  },
+  {
+    "course": "PHL401",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "PH",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "PHL601",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "PH",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "PHL607",
+    "reason": "courses.json has no Program/Semester for this course; cannot place it in any hard curriculum group. Falling back to a discipline-keyed elective pool if its flat category is PE/OE/LA.",
+    "discipline": "PH",
+    "flat_categories": [
+      "PE"
+    ]
+  },
+  {
+    "course": "PHP021",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "Prep"
+    ]
+  },
+  {
+    "course": "PHT895",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  },
+  {
+    "course": "PHT899",
+    "reason": "course not found in master curriculum document at all (per handover S3.4, likely a placeholder or newly-added course)",
+    "programs": [
+      "PhD"
+    ]
+  }
+]

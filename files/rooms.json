@@ -1,0 +1,106 @@
+{
+  "L201": {
+    "capacity": 120,
+    "source": "user-specified rule: L-prefixed rooms default to 120"
+  },
+  "L202": {
+    "capacity": 120,
+    "source": "user-specified rule: L-prefixed rooms default to 120"
+  },
+  "L203": {
+    "capacity": 120,
+    "source": "user-specified rule: L-prefixed rooms default to 120"
+  },
+  "L204": {
+    "capacity": 120,
+    "source": "user-specified rule: L-prefixed rooms default to 120"
+  },
+  "L205": {
+    "capacity": 120,
+    "source": "user-specified rule: L-prefixed rooms default to 120"
+  },
+  "L206": {
+    "capacity": 120,
+    "source": "user-specified rule: L-prefixed rooms default to 120"
+  },
+  "L207": {
+    "capacity": 120,
+    "source": "user-specified rule: L-prefixed rooms default to 120"
+  },
+  "L208": {
+    "capacity": 120,
+    "source": "user-specified rule: L-prefixed rooms default to 120"
+  },
+  "L209": {
+    "capacity": 300,
+    "source": "user-specified"
+  },
+  "L210": {
+    "capacity": 120,
+    "source": "user-specified rule: L-prefixed rooms default to 120"
+  },
+  "L211": {
+    "capacity": 120,
+    "source": "user-specified rule: L-prefixed rooms default to 120"
+  },
+  "L212": {
+    "capacity": 120,
+    "source": "user-specified rule: L-prefixed rooms default to 120"
+  },
+  "L213": {
+    "capacity": 120,
+    "source": "user-specified rule: L-prefixed rooms default to 120"
+  },
+  "L214": {
+    "capacity": 120,
+    "source": "user-specified rule: L-prefixed rooms default to 120"
+  },
+  "L215": {
+    "capacity": 120,
+    "source": "user-specified rule: L-prefixed rooms default to 120"
+  },
+  "L216": {
+    "capacity": 120,
+    "source": "user-specified rule: L-prefixed rooms default to 120"
+  },
+  "L217": {
+    "capacity": 120,
+    "source": "user-specified rule: L-prefixed rooms default to 120"
+  },
+  "L218": {
+    "capacity": 120,
+    "source": "user-specified rule: L-prefixed rooms default to 120"
+  },
+  "L219": {
+    "capacity": 120,
+    "source": "user-specified rule: L-prefixed rooms default to 120"
+  },
+  "L220": {
+    "capacity": 120,
+    "source": "user-specified rule: L-prefixed rooms default to 120"
+  },
+  "LH300": {
+    "capacity": 300,
+    "source": "user-specified"
+  },
+  "ED": {
+    "capacity": 150,
+    "source": "user-specified"
+  },
+  "Seminar-1": {
+    "capacity": 120,
+    "source": "provisional capacity selected for testing; not present in PDF"
+  },
+  "Seminar-2": {
+    "capacity": 120,
+    "source": "provisional capacity selected for testing; not present in PDF"
+  },
+  "Tutorial-1": {
+    "capacity": 120,
+    "source": "provisional capacity selected for testing; not present in PDF"
+  },
+  "Tutorial-2": {
+    "capacity": 120,
+    "source": "provisional capacity selected for testing; not present in PDF"
+  }
+}

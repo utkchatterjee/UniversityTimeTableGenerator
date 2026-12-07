@@ -1,0 +1,8456 @@
+{
+  "NCN100": {
+    "name": "Practices for Comprehensive Wellbeing",
+    "ltp": null,
+    "credits": {
+      "value": 1.0,
+      "raw": "1"
+    },
+    "discipline": "All",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "NCN"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "NCN100",
+    "source_page": 1,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "NCN",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "NCN101": {
+    "name": "NATIONAL SERVICE SCHEME",
+    "ltp": null,
+    "credits": {
+      "value": 2.5,
+      "raw": "1 to 4"
+    },
+    "discipline": "All",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "NCN"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "NCN101",
+    "source_page": 1,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "",
+    "source_category_raw": "NCN",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "NCN102": {
+    "name": "National Sports Organization",
+    "ltp": null,
+    "credits": {
+      "value": 2.5,
+      "raw": "1 to 4"
+    },
+    "discipline": "All",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "NCN"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "NCN102",
+    "source_page": 1,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "",
+    "source_category_raw": "NCN",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "UGQ301": {
+    "name": "Interdisciplinary UG Project",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 6.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "All",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      6
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "UGQ301",
+    "source_page": 1,
+    "source_ltp_raw": "0-0-6",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "6",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "BML101": {
+    "name": "Biology for Engineers",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "BSBM",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "BML101",
+    "source_page": 1,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "A",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "BML516": {
+    "name": "Proteins, Prteostasis and Proteomics *",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "BSBM",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "BML516",
+    "source_page": 1,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "C",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "BML602": {
+    "name": "Immunological Principles and Diagnostic Technologies",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "BSBM",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "BML602",
+    "source_page": 1,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "J",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "BML603": {
+    "name": "Fundamentals of Genetics and Molecular Biology",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "BSBM",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "BML603",
+    "source_page": 1,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "A",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "BML604": {
+    "name": "Research Methodology and Biostatistics *",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "BSBM",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "BML604",
+    "source_page": 1,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "E",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "BMP582": {
+    "name": "Bioengineering Lab 2",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 1.0,
+      "raw": "1"
+    },
+    "discipline": "BSBM",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "BMP582",
+    "source_page": 1,
+    "source_ltp_raw": "0-0-2",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "U23"
+    },
+    "synthetic_unique_code": false
+  },
+  "BMT895": {
+    "name": "PhD Candidacy",
+    "ltp": null,
+    "credits": {
+      "value": 0.0,
+      "raw": "0"
+    },
+    "discipline": "BSBM",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "BMT895",
+    "source_page": 1,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "BMT899": {
+    "name": "PhD Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 12.0,
+      "raw": "12"
+    },
+    "discipline": "BSBM",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "BMT899",
+    "source_page": 1,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "BML551": {
+    "name": "Instrumentation in Biomedical Engineering",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "BSBM/BMD",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "BML551",
+    "source_page": 1,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "BML651": {
+    "name": "Magnetic Resonance Imaging and Contrast Agents",
+    "ltp": {
+      "l": 2.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 2.0,
+      "raw": "2"
+    },
+    "discipline": "BSBM/BMD",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "BML651",
+    "source_page": 1,
+    "source_ltp_raw": "2-0-0",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "G",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "BMP502": {
+    "name": "Biomedical Devices Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 1.0,
+      "raw": "1"
+    },
+    "discipline": "BSBM/BMD",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "BMP502",
+    "source_page": 1,
+    "source_ltp_raw": "0-0-2",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": "O12"
+    },
+    "synthetic_unique_code": false
+  },
+  "BMT799": {
+    "name": "MTech Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 15.0,
+      "raw": "15"
+    },
+    "discipline": "BSBM/BMD",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "BMT799",
+    "source_page": 1,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "CS799": {
+    "name": "PhD Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 18.0,
+      "raw": "6 to 30"
+    },
+    "discipline": "CSE",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CS799",
+    "source_page": 1,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "CSL253": {
+    "name": "Theory of Computation",
+    "ltp": {
+      "l": 3.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 4.0,
+      "raw": "4"
+    },
+    "discipline": "CSE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CSL253",
+    "source_page": 1,
+    "source_ltp_raw": "3-1-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "F",
+      "tutorial": "H1",
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "CSL351": {
+    "name": "Computer Networks",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 4.0,
+      "raw": "4"
+    },
+    "discipline": "CSE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      6
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CSL351",
+    "source_page": 1,
+    "source_ltp_raw": "3-0-2",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "6",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "F",
+      "tutorial": null,
+      "lab": "V23"
+    },
+    "synthetic_unique_code": false
+  },
+  "CSL505": {
+    "name": "Cryptography",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "CSE",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CSL505",
+    "source_page": 1,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "J",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "CSL516": {
+    "name": "Parallelization of Programs",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "CSE",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CSL516",
+    "source_page": 1,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "D",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "CSL601": {
+    "name": "Network Science",
+    "ltp": {
+      "l": 2.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "CSE",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CSL601",
+    "source_page": 1,
+    "source_ltp_raw": "2-1-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "K12",
+      "tutorial": "K3",
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "CSL604": {
+    "name": "Mobile and Wireless Networks",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "CSE",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CSL604",
+    "source_page": 1,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "M",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "CSL609": {
+    "name": "CAD for VLSI",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "CSE",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CSL609",
+    "source_page": 1,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "A",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "CSL616": {
+    "name": "Parameterized Algorithms",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "CSE",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CSL616",
+    "source_page": 1,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "E",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "CST799": {
+    "name": "MTech Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 9.0,
+      "raw": "3–15"
+    },
+    "discipline": "CSE",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CST799",
+    "source_page": 1,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "CST895": {
+    "name": "PhD Candidacy",
+    "ltp": null,
+    "credits": {
+      "value": 0.0,
+      "raw": "0"
+    },
+    "discipline": "CSE",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CST895",
+    "source_page": 1,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "CST899": {
+    "name": "PhD Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 13.5,
+      "raw": "12–15"
+    },
+    "discipline": "CSE",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CST899",
+    "source_page": 1,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "CSL251": {
+    "name": "Computer Organization & Architecture",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 4.0,
+      "raw": "4"
+    },
+    "discipline": "CSE/DSAI",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CSL251",
+    "source_page": 1,
+    "source_ltp_raw": "3-0-2",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "D",
+      "tutorial": null,
+      "lab": "O23"
+    },
+    "synthetic_unique_code": false
+  },
+  "CSL252": {
+    "name": "Design and Analysis of Algorithms",
+    "ltp": {
+      "l": 3.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 4.0,
+      "raw": "4"
+    },
+    "discipline": "CSE/DSAI",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CSL252",
+    "source_page": 1,
+    "source_ltp_raw": "3-1-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "E",
+      "tutorial": "H2",
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "CSL522": {
+    "name": "Applied Algorithms for Sustainable Systems",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 4.0,
+      "raw": "4"
+    },
+    "discipline": "CSE/DSAI",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE",
+      "OE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CSL522",
+    "source_page": 1,
+    "source_ltp_raw": "3-0-2",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE/OE for all",
+    "reference_slots": {
+      "lecture": "J",
+      "tutorial": null,
+      "lab": "N23"
+    },
+    "synthetic_unique_code": false
+  },
+  "CSP352": {
+    "name": "AI-Augmented Software Development",
+    "ltp": {
+      "l": 1.0,
+      "t": 0.0,
+      "p": 4.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "CSE/DSAI",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      6
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CSP352",
+    "source_page": 1,
+    "source_ltp_raw": "1-0-4",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "6",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "X",
+      "tutorial": null,
+      "lab": "T12 & R23"
+    },
+    "synthetic_unique_code": false
+  },
+  "CY799": {
+    "name": "PhD Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 18.0,
+      "raw": "6 to 30"
+    },
+    "discipline": "CY",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CY799",
+    "source_page": 1,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "CYL020": {
+    "name": "Chemistry-II",
+    "ltp": {
+      "l": 3.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 4.0,
+      "raw": "4"
+    },
+    "discipline": "CY",
+    "programs": [
+      "Prep"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CYL020",
+    "source_page": 1,
+    "source_ltp_raw": "3-1-0",
+    "source_program_raw": "Prep",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": "H3",
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "CYL504": {
+    "name": "Thermodynamics and Statistical Mechanics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "CY",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CYL504",
+    "source_page": 1,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "MSc",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "G",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "CYL505": {
+    "name": "Organic Reactions and Reagents",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "CY",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CYL505",
+    "source_page": 1,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "MSc",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "H",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "CYL506": {
+    "name": "Bioinorganic Chemistry",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "CY",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CYL506",
+    "source_page": 1,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "MSc",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "E",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "CYL507": {
+    "name": "Chemistry of Main Group Elements",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "CY",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CYL507",
+    "source_page": 1,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "C",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "CYL508": {
+    "name": "Organic Photochemistry and Pericyclic Reactions",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "CY",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CYL508",
+    "source_page": 1,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "A",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "CYL510": {
+    "name": "Physical Organic Chemistry",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "CY",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CYL510",
+    "source_page": 2,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "D",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "CYL602": {
+    "name": "INTERPRETATIVE MOLECULAR SPECTROSCOPY",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "CY",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CYL602",
+    "source_page": 2,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "J",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "CYL603": {
+    "name": "Chemistry of Heterocyclic Compounds and Natural Products",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "CY",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CYL603",
+    "source_page": 2,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "F",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "CYL606": {
+    "name": "Time-Dependent Quantum Chemistry",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "CY",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CYL606",
+    "source_page": 2,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "M",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "CYL612": {
+    "name": "Molecular Modeling and Drug Designing",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "CY",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CYL612",
+    "source_page": 2,
+    "source_ltp_raw": "3-0-2",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "K12",
+      "tutorial": null,
+      "lab": "O23"
+    },
+    "synthetic_unique_code": false
+  },
+  "CYP021": {
+    "name": "Chemistry Lab-II",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": "1.5"
+    },
+    "discipline": "CY",
+    "programs": [
+      "Prep"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CYP021",
+    "source_page": 2,
+    "source_ltp_raw": "0-0-3",
+    "source_program_raw": "Prep",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": "T"
+    },
+    "synthetic_unique_code": false
+  },
+  "CYP102": {
+    "name": "Chemistry lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": "1.5"
+    },
+    "discipline": "CY",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CYP102",
+    "source_page": 2,
+    "source_ltp_raw": "0-0-3",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "OWQSU"
+    },
+    "synthetic_unique_code": false
+  },
+  "CYT699": {
+    "name": "MSc Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 18.0,
+      "raw": "18"
+    },
+    "discipline": "CY",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CYT699",
+    "source_page": 2,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "MSc",
+    "source_semester_raw": "4",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": "NA",
+      "lab": "NA"
+    },
+    "synthetic_unique_code": false
+  },
+  "CYT895": {
+    "name": "PhD Candidacy",
+    "ltp": null,
+    "credits": {
+      "value": 0.0,
+      "raw": "0"
+    },
+    "discipline": "CY",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CYT895",
+    "source_page": 2,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "CYT899": {
+    "name": "PhD Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 13.5,
+      "raw": "12 to 15"
+    },
+    "discipline": "CY",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "CYT899",
+    "source_page": 2,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "DS799": {
+    "name": "PhD Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 18.0,
+      "raw": "6 to 30"
+    },
+    "discipline": "DSAI",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "DS799",
+    "source_page": 2,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "DSL251": {
+    "name": "Data Analytics and Visualization",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "DSAI",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "DSL251",
+    "source_page": 2,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "A",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "DSL253": {
+    "name": "Statistical Programming",
+    "ltp": {
+      "l": 1.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 2.0,
+      "raw": "2"
+    },
+    "discipline": "DSAI",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "DSL253",
+    "source_page": 2,
+    "source_ltp_raw": "1-0-2",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "X",
+      "tutorial": null,
+      "lab": "P23"
+    },
+    "synthetic_unique_code": false
+  },
+  "DSL351": {
+    "name": "Big Data Analytics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "DSAI",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      6
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "DSL351",
+    "source_page": 2,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "6",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "DSL353": {
+    "name": "Information Security",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "DSAI",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      6
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "DSL353",
+    "source_page": 2,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "6",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "C",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "DSL507": {
+    "name": "Data Science for Brain Connectivity",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 4.0,
+      "raw": "4"
+    },
+    "discipline": "DSAI",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "DSL507",
+    "source_page": 2,
+    "source_ltp_raw": "3-0-2",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "J",
+      "tutorial": null,
+      "lab": "Q12"
+    },
+    "synthetic_unique_code": false
+  },
+  "DSL605": {
+    "name": "Deep Learning for Low Resource NLP",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "DSAI",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "DSL605",
+    "source_page": 2,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "DSP252": {
+    "name": "Data Analytics and Visualization Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 1.0,
+      "raw": "1"
+    },
+    "discipline": "DSAI",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "DSP252",
+    "source_page": 2,
+    "source_ltp_raw": "0-0-2",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "S23"
+    },
+    "synthetic_unique_code": false
+  },
+  "DSP352": {
+    "name": "Big Data Analytics Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 1.0,
+      "raw": "1"
+    },
+    "discipline": "DSAI",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      6
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "DSP352",
+    "source_page": 2,
+    "source_ltp_raw": "0-0-2",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "6",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "N23"
+    },
+    "synthetic_unique_code": false
+  },
+  "DSQ401": {
+    "name": "BTech Project-I",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 6.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "DSAI",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      6
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "DSQ401",
+    "source_page": 2,
+    "source_ltp_raw": "0-0-6",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "6",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "DST799": {
+    "name": "MTech Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 9.0,
+      "raw": "3–15"
+    },
+    "discipline": "DSAI",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "DST799",
+    "source_page": 2,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "DST895": {
+    "name": "PhD Candidacy",
+    "ltp": null,
+    "credits": {
+      "value": 0.0,
+      "raw": "0"
+    },
+    "discipline": "DSAI",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "DST895",
+    "source_page": 2,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "DST899": {
+    "name": "PhD Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 13.5,
+      "raw": "12–15"
+    },
+    "discipline": "DSAI",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "DST899",
+    "source_page": 2,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "DSV501": {
+    "name": "AI for Forensics and Biometrics",
+    "ltp": null,
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "DSAI",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "DSV501",
+    "source_page": 2,
+    "source_ltp_raw": "TBD",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "TBD",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "ECL101": {
+    "name": "Basic Electronics Engineering",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 4.0,
+      "raw": "4"
+    },
+    "discipline": "ECE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "ECL101",
+    "source_page": 2,
+    "source_ltp_raw": "3-0-2",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": null,
+      "lab": "OWQSU"
+    },
+    "synthetic_unique_code": false
+  },
+  "ECL211": {
+    "name": "Microcontroller and Embedded Systems",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "ECE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "ECL211",
+    "source_page": 2,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "F",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "ECL212": {
+    "name": "Digital Signal Processing",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "ECE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "ECL212",
+    "source_page": 2,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "E",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "ECL213": {
+    "name": "Communication Systems",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "ECE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "ECL213",
+    "source_page": 2,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "ECL214": {
+    "name": "Solid State Devices",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "ECE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "ECL214",
+    "source_page": 2,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "D",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "ECL311": {
+    "name": "VLSI Technology",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "ECE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      6
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "ECL311",
+    "source_page": 2,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "6",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "A",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "ECL312": {
+    "name": "FPGA for Digital Design",
+    "ltp": {
+      "l": 2.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "ECE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      6
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "ECL312",
+    "source_page": 2,
+    "source_ltp_raw": "2-0-2",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "6",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "C",
+      "tutorial": null,
+      "lab": "O23"
+    },
+    "synthetic_unique_code": false
+  },
+  "ECL529": {
+    "name": "Fundamentals of wireless and cellular communications",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "ECE",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "ECL529",
+    "source_page": 2,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "L",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "ECL532": {
+    "name": "MOS Device Physics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "ECE",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "ECL532",
+    "source_page": 2,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "I",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "ECL550": {
+    "name": "Organic Electronic Devices",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "ECE",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "ECL550",
+    "source_page": 2,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "M",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "ECL5XX-A": {
+    "name": "Modern Multi Antenna Communication Systems",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "ECE",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "ECL5XX",
+    "source_page": 2,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "J",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": true
+  },
+  "ECL5XX-B": {
+    "name": "Digital Image Processing",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "ECE",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "ECL5XX",
+    "source_page": 2,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "K",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": true
+  },
+  "ECL661": {
+    "name": "Advanced Antenna Engineering",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "ECE",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "ECL661",
+    "source_page": 2,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "I",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "ECL614": {
+    "name": "VLSI signal processing",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "ECE",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "ECL614",
+    "source_page": 2,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "M",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "ECP211": {
+    "name": "Microcontroller and Embedded Systems Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": "1.5"
+    },
+    "discipline": "ECE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "ECP211",
+    "source_page": 2,
+    "source_ltp_raw": "0-0-3",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "O"
+    },
+    "synthetic_unique_code": false
+  },
+  "ECP212": {
+    "name": "Digital Signal Processing lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": "1.5"
+    },
+    "discipline": "ECE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "ECP212",
+    "source_page": 3,
+    "source_ltp_raw": "0-0-3",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "Q"
+    },
+    "synthetic_unique_code": false
+  },
+  "ECP411": {
+    "name": "Device Fabrication and VLSI Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": "1.5"
+    },
+    "discipline": "ECE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      6
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "ECP411",
+    "source_page": 3,
+    "source_ltp_raw": "0-0-3",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "6",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "U"
+    },
+    "synthetic_unique_code": false
+  },
+  "ECT499": {
+    "name": "Btech Thesis (Honours)",
+    "ltp": null,
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "ECE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      6
+    ],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "ECT499",
+    "source_page": 3,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "Btech",
+    "source_semester_raw": "6",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "ECT799": {
+    "name": "MTech Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 7.5,
+      "raw": "3 to 12"
+    },
+    "discipline": "ECE",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "ECT799",
+    "source_page": 3,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "ECT895": {
+    "name": "PhD Candidacy",
+    "ltp": null,
+    "credits": {
+      "value": 0.0,
+      "raw": "0"
+    },
+    "discipline": "ECE",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "ECT895",
+    "source_page": 3,
+    "source_ltp_raw": "",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "ECT899": {
+    "name": "PhD Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 12.0,
+      "raw": "12"
+    },
+    "discipline": "ECE",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "ECT899",
+    "source_page": 3,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "ECL574": {
+    "name": "Machine Learning for CSP",
+    "ltp": {
+      "l": 2.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "ECE - CSP",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "ECL574",
+    "source_page": 3,
+    "source_ltp_raw": "2-0-2",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "H12",
+      "tutorial": null,
+      "lab": "N23"
+    },
+    "synthetic_unique_code": false
+  },
+  "ECL531": {
+    "name": "Integrated Circuit Technology",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "ECE - MV",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "ECL531",
+    "source_page": 3,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "J",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "EE371": {
+    "name": "Independent Project",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": "1.5"
+    },
+    "discipline": "EE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EE371",
+    "source_page": 3,
+    "source_ltp_raw": "0-0-3",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "EE799": {
+    "name": "PhD Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 18.0,
+      "raw": "6 to 30"
+    },
+    "discipline": "EE",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EE799",
+    "source_page": 3,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "EEL101": {
+    "name": "Basic Electrical Engineering",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 4.0,
+      "raw": "4"
+    },
+    "discipline": "EE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EEL101",
+    "source_page": 3,
+    "source_ltp_raw": "3-0-2",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "D",
+      "tutorial": null,
+      "lab": "U12"
+    },
+    "synthetic_unique_code": false
+  },
+  "EEL206/EE208": {
+    "name": "Electrical Machines-I",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "EE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EEL206/EE208",
+    "source_page": 3,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "C",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "EEL207": {
+    "name": "Power System Analysis",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "EE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EEL207",
+    "source_page": 3,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "E",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "EEL510": {
+    "name": "Advanced Analog & Mixed Signal",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "EE",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EEL510",
+    "source_page": 3,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "J",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "EEL602": {
+    "name": "Advanced Sensing Techniques",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "EE",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC",
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EEL602",
+    "source_page": 3,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC/PE",
+    "reference_slots": {
+      "lecture": "A",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "EEL603": {
+    "name": "Optimal Control",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "EE",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC",
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EEL603",
+    "source_page": 3,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC/PE",
+    "reference_slots": {
+      "lecture": "F",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "EEL622/EE574": {
+    "name": "Power Quality",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 4.5,
+      "raw": "3/6"
+    },
+    "discipline": "EE",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC",
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EEL622/EE574",
+    "source_page": 3,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC/PE",
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "EEL626": {
+    "name": "Digital Image Processing",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 4.0,
+      "raw": "4"
+    },
+    "discipline": "EE",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EEL626",
+    "source_page": 3,
+    "source_ltp_raw": "3-0-2",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "I",
+      "tutorial": null,
+      "lab": "W23"
+    },
+    "synthetic_unique_code": false
+  },
+  "EEL701": {
+    "name": "Electrical Power Supplies",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "EE",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EEL701",
+    "source_page": 3,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "M",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "EEP209": {
+    "name": "Device and Circuit Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": "1.5"
+    },
+    "discipline": "EE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EEP209",
+    "source_page": 3,
+    "source_ltp_raw": "0-0-3",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "Q"
+    },
+    "synthetic_unique_code": false
+  },
+  "EEP210": {
+    "name": "Digital Electronics Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": "1.5"
+    },
+    "discipline": "EE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EEP210",
+    "source_page": 3,
+    "source_ltp_raw": "0-0-3",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "S"
+    },
+    "synthetic_unique_code": false
+  },
+  "EEP306": {
+    "name": "Machines Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": "1.5"
+    },
+    "discipline": "EE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      6
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EEP306",
+    "source_page": 3,
+    "source_ltp_raw": "0-0-3",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "6",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "U"
+    },
+    "synthetic_unique_code": false
+  },
+  "EEP307": {
+    "name": "Instrumentation Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": "1.5"
+    },
+    "discipline": "EE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      6
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EEP307",
+    "source_page": 3,
+    "source_ltp_raw": "0-0-3",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "6",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "S"
+    },
+    "synthetic_unique_code": false
+  },
+  "EEP308": {
+    "name": "Control Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": "1.5"
+    },
+    "discipline": "EE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      6
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EEP308",
+    "source_page": 3,
+    "source_ltp_raw": "0-0-3",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "6",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "R"
+    },
+    "synthetic_unique_code": false
+  },
+  "EEP309": {
+    "name": "Power Electronics Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": "1.5"
+    },
+    "discipline": "EE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      6
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EEP309",
+    "source_page": 3,
+    "source_ltp_raw": "0-0-3",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "6",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "W"
+    },
+    "synthetic_unique_code": false
+  },
+  "EEP522": {
+    "name": "Power Electronics Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": "1.5"
+    },
+    "discipline": "EE",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EEP522",
+    "source_page": 3,
+    "source_ltp_raw": "0-0-3",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "N"
+    },
+    "synthetic_unique_code": false
+  },
+  "EEP523": {
+    "name": "Power Systems Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": "1.5"
+    },
+    "discipline": "EE",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EEP523",
+    "source_page": 3,
+    "source_ltp_raw": "0-0-3",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "S"
+    },
+    "synthetic_unique_code": false
+  },
+  "EEQ401": {
+    "name": "Minor Project",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": "1.5"
+    },
+    "discipline": "EE",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      8
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EEQ401",
+    "source_page": 3,
+    "source_ltp_raw": "0-0-3",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "8",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "EET799": {
+    "name": "MTech Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 15.0,
+      "raw": "15"
+    },
+    "discipline": "EE",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EET799",
+    "source_page": 3,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "EET895": {
+    "name": "PhD Candidacy",
+    "ltp": null,
+    "credits": {
+      "value": 0.0,
+      "raw": "0"
+    },
+    "discipline": "EE",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EET895",
+    "source_page": 3,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "EET899": {
+    "name": "PhD Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 15.0,
+      "raw": "15"
+    },
+    "discipline": "EE",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EET899",
+    "source_page": 3,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "EEL208": {
+    "name": "Sensors and Instrumentation",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "EE/ME/MT",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EEL208",
+    "source_page": 3,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "F",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "EEL205": {
+    "name": "Control Systems",
+    "ltp": {
+      "l": 3.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 4.0,
+      "raw": "4"
+    },
+    "discipline": "EE/MT",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EEL205",
+    "source_page": 3,
+    "source_ltp_raw": "3-1-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": "H1",
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "EV799": {
+    "name": "PhD Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 18.0,
+      "raw": "6 to 30"
+    },
+    "discipline": "EVT",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EV799",
+    "source_page": 3,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "NA"
+    },
+    "synthetic_unique_code": false
+  },
+  "EVP506": {
+    "name": "Power Electronics for EV Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": "1.5"
+    },
+    "discipline": "EVT",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EVP506",
+    "source_page": 3,
+    "source_ltp_raw": "0-0-3",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": "N"
+    },
+    "synthetic_unique_code": false
+  },
+  "EVP602": {
+    "name": "Drives Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": "1.5"
+    },
+    "discipline": "EVT",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EVP602",
+    "source_page": 3,
+    "source_ltp_raw": "0-0-3",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": "V"
+    },
+    "synthetic_unique_code": false
+  },
+  "EVT799": {
+    "name": "MTech Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 13.5,
+      "raw": "12 to 15"
+    },
+    "discipline": "EVT",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EVT799",
+    "source_page": 3,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "NA"
+    },
+    "synthetic_unique_code": false
+  },
+  "EVT899": {
+    "name": "PhD Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 13.5,
+      "raw": "12 to 15"
+    },
+    "discipline": "EVT",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EVT899",
+    "source_page": 3,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "NA"
+    },
+    "synthetic_unique_code": false
+  },
+  "EVL 506/EV508": {
+    "name": "Energy Storage Technologies",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "EVT&EE&CY",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "EVL 506/EV508",
+    "source_page": 4,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "I",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "LA799": {
+    "name": "PhD Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 18.0,
+      "raw": "6 to 30"
+    },
+    "discipline": "LA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "LA799",
+    "source_page": 4,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "LAL020": {
+    "name": "English-II",
+    "ltp": {
+      "l": 2.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "LA",
+    "programs": [
+      "Prep"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "LAL020",
+    "source_page": 4,
+    "source_ltp_raw": "2-1_0",
+    "source_program_raw": "Preparatory",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "C12",
+      "tutorial": "C3",
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "LAL101": {
+    "name": "Introduction to Finance",
+    "ltp": {
+      "l": 1.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 1.0,
+      "raw": "1"
+    },
+    "discipline": "LA",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "LA"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "LAL101",
+    "source_page": 4,
+    "source_ltp_raw": "1-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "LA",
+    "reference_slots": {
+      "lecture": "H3",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "LAL200/LA321": {
+    "name": "Macroeconomics",
+    "ltp": {
+      "l": 2.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 2.0,
+      "raw": "2"
+    },
+    "discipline": "LA",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "LA"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "LAL200/LA321",
+    "source_page": 4,
+    "source_ltp_raw": "2-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "",
+    "source_category_raw": "LA",
+    "reference_slots": {
+      "lecture": "H12",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "LAL227": {
+    "name": "Women's Literature",
+    "ltp": {
+      "l": 1.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 1.0,
+      "raw": "1"
+    },
+    "discipline": "LA",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "LA"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "LAL227",
+    "source_page": 4,
+    "source_ltp_raw": "1-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "",
+    "source_category_raw": "LA",
+    "reference_slots": {
+      "lecture": "G2",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "LAL228": {
+    "name": "Travel in the pre-modern world",
+    "ltp": {
+      "l": 1.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 1.0,
+      "raw": "1"
+    },
+    "discipline": "LA",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "LA"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "LAL228",
+    "source_page": 4,
+    "source_ltp_raw": "1-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "",
+    "source_category_raw": "LA",
+    "reference_slots": {
+      "lecture": "G3",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "LAL229": {
+    "name": "Indian Literature in Translation",
+    "ltp": {
+      "l": 2.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 2.0,
+      "raw": "2"
+    },
+    "discipline": "LA",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "LA"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "LAL229",
+    "source_page": 4,
+    "source_ltp_raw": "2-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "",
+    "source_category_raw": "LA",
+    "reference_slots": {
+      "lecture": "L12",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "LAL244/LA324": {
+    "name": "Leadership: An Organizational Behaviour Perspective",
+    "ltp": {
+      "l": 1.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": "1/2"
+    },
+    "discipline": "LA",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "LA"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "LAL244/LA324",
+    "source_page": 4,
+    "source_ltp_raw": "1-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "",
+    "source_category_raw": "LA",
+    "reference_slots": {
+      "lecture": "G1",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "LAL3XX": {
+    "name": "Psychological Disorders",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "LA",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "LA"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "LAL3XX",
+    "source_page": 4,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "",
+    "source_category_raw": "LA",
+    "reference_slots": {
+      "lecture": "L",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "LAL621": {
+    "name": "Applied Econometrics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "LA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "LAL621",
+    "source_page": 4,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "J",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "LAL622": {
+    "name": "Advanced Macroeconomics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "LA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "LAL622",
+    "source_page": 4,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "LAL711": {
+    "name": "Modern Indian Literature: Currents and Countercurrents",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "LA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "LAL711",
+    "source_page": 4,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "K",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "LAL712": {
+    "name": "Cultural Studies: Theories and Practice",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "LA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "LAL712",
+    "source_page": 4,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "L",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "LAL713": {
+    "name": "Urban Writing in South Asia",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "LA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "LAL713",
+    "source_page": 4,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "A",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "LAL715": {
+    "name": "Foundational Theories in Memory Studies",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "LA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "LAL715",
+    "source_page": 4,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "M",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "LAL721": {
+    "name": "Development Economics-Theory and Policies",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "LA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "LAL721",
+    "source_page": 4,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "L",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "LAL722": {
+    "name": "Current Economic Issues",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "LA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "LAL722",
+    "source_page": 4,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "E",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "LALxxx": {
+    "name": "Urbanisms in Colonial South Asia",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "LA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "LA"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "LALxxx",
+    "source_page": 4,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "LA",
+    "reference_slots": {
+      "lecture": "I",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "LALXXX": {
+    "name": "Financial Econometrics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "LA",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "LA"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "LALXXX",
+    "source_page": 4,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "",
+    "source_category_raw": "LA",
+    "reference_slots": {
+      "lecture": "L",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "LAN103": {
+    "name": "Professional Ethics",
+    "ltp": null,
+    "credits": {
+      "value": 1.0,
+      "raw": "1"
+    },
+    "discipline": "LA",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "LAN103",
+    "source_page": 4,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "NAN",
+    "reference_slots": {
+      "lecture": "G2, F1",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "LAT795": {
+    "name": "PhD Candidacy",
+    "ltp": null,
+    "credits": {
+      "value": 0.0,
+      "raw": "0"
+    },
+    "discipline": "LA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "LAT795",
+    "source_page": 4,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "LAT899": {
+    "name": "PhD Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 12.0,
+      "raw": "12"
+    },
+    "discipline": "LA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "LAT899",
+    "source_page": 4,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MA799": {
+    "name": "PhD Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 18.0,
+      "raw": "6 to 30"
+    },
+    "discipline": "MA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MA799",
+    "source_page": 4,
+    "source_ltp_raw": "",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MAL 513": {
+    "name": "Topics in Fixed Point Theory",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "MA",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MAL 513",
+    "source_page": 4,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "H",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MAL 516": {
+    "name": "Multivariate Statistical Analysis",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "MA",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MAL 516",
+    "source_page": 4,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "I",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MAL 604": {
+    "name": "Stochastic Processes",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "MA",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MAL 604",
+    "source_page": 4,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "A",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MAL020": {
+    "name": "Mathematics-II",
+    "ltp": {
+      "l": 3.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 4.0,
+      "raw": "4"
+    },
+    "discipline": "MA",
+    "programs": [
+      "Prep"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MAL020",
+    "source_page": 4,
+    "source_ltp_raw": "3-1-0",
+    "source_program_raw": "Prep",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "G",
+      "tutorial": "H1",
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MAL101": {
+    "name": "Mathematics-II",
+    "ltp": {
+      "l": 3.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 4.0,
+      "raw": "4"
+    },
+    "discipline": "MA",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MAL101",
+    "source_page": 4,
+    "source_ltp_raw": "3-1-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "C",
+      "tutorial": "G1",
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MAL405": {
+    "name": "Differential Equations",
+    "ltp": {
+      "l": 3.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 4.0,
+      "raw": "4"
+    },
+    "discipline": "MA",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MAL405",
+    "source_page": 4,
+    "source_ltp_raw": "3-1-0",
+    "source_program_raw": "MSc",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "C",
+      "tutorial": "H3",
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MAL406": {
+    "name": "Numerical Analysis",
+    "ltp": {
+      "l": 3.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 4.0,
+      "raw": "4"
+    },
+    "discipline": "MA",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MAL406",
+    "source_page": 4,
+    "source_ltp_raw": "3-1-0",
+    "source_program_raw": "MSc",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "I",
+      "tutorial": "H2",
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MAL500": {
+    "name": "Topology",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "MA",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MAL500",
+    "source_page": 4,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "MSc",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "D",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MAL501": {
+    "name": "Complex Analysis",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "MA",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MAL501",
+    "source_page": 4,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "MSc",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "A",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MAL502": {
+    "name": "Functional Analysis",
+    "ltp": {
+      "l": 3.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 4.0,
+      "raw": "4"
+    },
+    "discipline": "MA",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MAL502",
+    "source_page": 4,
+    "source_ltp_raw": "3-1-0",
+    "source_program_raw": "MSc",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "E",
+      "tutorial": "H1",
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MAL510": {
+    "name": "Elementary Number Theory",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "MA",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MAL510",
+    "source_page": 4,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "L",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MAL600": {
+    "name": "Introduction to Spectral Theory",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "MA",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MAL600",
+    "source_page": 4,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "M",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MAL605": {
+    "name": "Topics in nonlinear analysis",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "MA",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MAL605",
+    "source_page": 4,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "F",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MAL6XX": {
+    "name": "Introduction to Differentiable Manifolds",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "MA",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MAL6XX",
+    "source_page": 4,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MAQ699": {
+    "name": "MSc Project",
+    "ltp": null,
+    "credits": {
+      "value": 18.0,
+      "raw": "18"
+    },
+    "discipline": "MA",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "Project"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MAQ699",
+    "source_page": 4,
+    "source_ltp_raw": "",
+    "source_program_raw": "MSc",
+    "source_semester_raw": "4",
+    "source_category_raw": "Project",
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MAT895": {
+    "name": "PhD Candidacy",
+    "ltp": null,
+    "credits": {
+      "value": 0.0,
+      "raw": "0"
+    },
+    "discipline": "MA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MAT895",
+    "source_page": 5,
+    "source_ltp_raw": "",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MAT899": {
+    "name": "PhD Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 13.5,
+      "raw": "12 to 15"
+    },
+    "discipline": "MA",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MAT899",
+    "source_page": 5,
+    "source_ltp_raw": "",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "ME799": {
+    "name": "PhD Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 18.0,
+      "raw": "6 to 30"
+    },
+    "discipline": "ME",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "ME799",
+    "source_page": 5,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MEL212": {
+    "name": "Fluid Mechanics",
+    "ltp": {
+      "l": 3.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 4.0,
+      "raw": "4"
+    },
+    "discipline": "ME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MEL212",
+    "source_page": 5,
+    "source_ltp_raw": "3-1-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "C",
+      "tutorial": "X",
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MEL214": {
+    "name": "Applied Thermal Engineering",
+    "ltp": {
+      "l": 2.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "ME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MEL214",
+    "source_page": 5,
+    "source_ltp_raw": "2-1-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "A12",
+      "tutorial": "A3",
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MEL252": {
+    "name": "Fundamentals of Industrial Engineering",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "ME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MEL252",
+    "source_page": 5,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "D",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MEL304": {
+    "name": "Applied Numerical Methods",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "ME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      6
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MEL304",
+    "source_page": 5,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "6",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MEL558": {
+    "name": "Surface Engineering",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": ""
+    },
+    "discipline": "ME",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MEL558",
+    "source_page": 5,
+    "source_ltp_raw": "",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "A",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MEL613": {
+    "name": "Convective Heat Transfer",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "ME",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MEL613",
+    "source_page": 5,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "C",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MEL614": {
+    "name": "Computational Fluid Dynamics",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": ""
+    },
+    "discipline": "ME",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MEL614",
+    "source_page": 5,
+    "source_ltp_raw": "",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "D",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MEL622": {
+    "name": "Experimental Methods in Fluids and Thermal Sciences",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": ""
+    },
+    "discipline": "ME",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MEL622",
+    "source_page": 5,
+    "source_ltp_raw": "",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "J",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MEL625": {
+    "name": "Vascular Fluid Mechanics",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": ""
+    },
+    "discipline": "ME",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MEL625",
+    "source_page": 5,
+    "source_ltp_raw": "",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "I",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MEL632": {
+    "name": "Fracture Mechanics",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": ""
+    },
+    "discipline": "ME",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MEL632",
+    "source_page": 5,
+    "source_ltp_raw": "",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "J",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MEL633": {
+    "name": "Finite Element Method",
+    "ltp": {
+      "l": 2.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "ME",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MEL633",
+    "source_page": 5,
+    "source_ltp_raw": "2-1-0",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "H12",
+      "tutorial": "H3",
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MEL637": {
+    "name": "Wave Propagation in Structures",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": ""
+    },
+    "discipline": "ME",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MEL637",
+    "source_page": 5,
+    "source_ltp_raw": "",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "C",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MEL651": {
+    "name": "Additive Manufacturing",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "ME",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MEL651",
+    "source_page": 5,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "I",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MEL656": {
+    "name": "LASER Materials Processing",
+    "ltp": null,
+    "credits": {
+      "value": null,
+      "raw": ""
+    },
+    "discipline": "ME",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MEL656",
+    "source_page": 5,
+    "source_ltp_raw": "",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MEP102": {
+    "name": "Digital fabrication",
+    "ltp": {
+      "l": 1.0,
+      "t": 0.5,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "ME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MEP102",
+    "source_page": 5,
+    "source_ltp_raw": "1-0.5-3",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "G3",
+      "tutorial": "H3",
+      "lab": "OWQSU"
+    },
+    "synthetic_unique_code": false
+  },
+  "MEP302": {
+    "name": "Engineering and Machine Drawing",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 4.0
+    },
+    "credits": {
+      "value": 2.0,
+      "raw": "2"
+    },
+    "discipline": "ME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      6
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MEP302",
+    "source_page": 5,
+    "source_ltp_raw": "0-0-4",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "6",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "Q & K3"
+    },
+    "synthetic_unique_code": false
+  },
+  "MEP376": {
+    "name": "Solid Mechanics and Dynamics Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 2.0
+    },
+    "credits": {
+      "value": 1.0,
+      "raw": "1"
+    },
+    "discipline": "ME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      6
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MEP376",
+    "source_page": 5,
+    "source_ltp_raw": "0-0-2",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "6",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "O12"
+    },
+    "synthetic_unique_code": false
+  },
+  "MET799": {
+    "name": "MTech Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 12.0,
+      "raw": "9 to 15"
+    },
+    "discipline": "ME",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MET799",
+    "source_page": 5,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MET895": {
+    "name": "PhD Candidacy",
+    "ltp": null,
+    "credits": {
+      "value": 0.0,
+      "raw": "0"
+    },
+    "discipline": "ME",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MET895",
+    "source_page": 5,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MET899": {
+    "name": "PhD Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 13.5,
+      "raw": "12 to 15"
+    },
+    "discipline": "ME",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MET899",
+    "source_page": 5,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MEL232": {
+    "name": "Mechanics of Solids",
+    "ltp": {
+      "l": 2.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "ME/MT",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MEL232",
+    "source_page": 5,
+    "source_ltp_raw": "2-1-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "J12",
+      "tutorial": "J3",
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MEL334": {
+    "name": "Theory of Mechanisms and Machine",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.5,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.5,
+      "raw": "3.5"
+    },
+    "discipline": "ME/MT",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      6
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MEL334",
+    "source_page": 5,
+    "source_ltp_raw": "3-0.5-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "6",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "E",
+      "tutorial": "M1",
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MML 561": {
+    "name": "Industrial Metallurgical Processing",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "MSME",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MML 561",
+    "source_page": 5,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "I",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MML203": {
+    "name": "Chemical synthesis of Materials",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "MSME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MML203",
+    "source_page": 5,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "E",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MML251": {
+    "name": "Physical Properties of Materials",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "MSME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MML251",
+    "source_page": 5,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "F",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MML252": {
+    "name": "Materials Characterization-Scattering and Imaging",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "MSME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MML252",
+    "source_page": 5,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "D",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MML253": {
+    "name": "Computational Materials Science and Engineering",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "MSME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MML253",
+    "source_page": 5,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "C",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MML254": {
+    "name": "Mechanical behavior of Materials",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "MSME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MML254",
+    "source_page": 5,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MML351": {
+    "name": "Technologies of Thin-film Fabrication",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "MSME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      6
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MML351",
+    "source_page": 5,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "6",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "C",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MML401": {
+    "name": "Enviornmental Degradation of Materials",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "MSME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      6
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MML401",
+    "source_page": 5,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "6",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "A",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MML554": {
+    "name": "Computational methods in Materials science",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "MSME",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MML554",
+    "source_page": 5,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "L",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MML555": {
+    "name": "Microstructural Engineering of Structural Materials",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "MSME",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MML555",
+    "source_page": 5,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MML556": {
+    "name": "Physics of Materials",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "MSME",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MML556",
+    "source_page": 5,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "H",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MML557": {
+    "name": "Deformation Behavior of Materials",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "MSME",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MML557",
+    "source_page": 5,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "E",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MMP251": {
+    "name": "Chemical synthesis and characterization Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": "1.5"
+    },
+    "discipline": "MSME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MMP251",
+    "source_page": 5,
+    "source_ltp_raw": "0-0-3",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "U"
+    },
+    "synthetic_unique_code": false
+  },
+  "MMP401": {
+    "name": "Thin Film Fabrication and Characterization Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": "1.5"
+    },
+    "discipline": "MSME",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      6
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MMP401",
+    "source_page": 5,
+    "source_ltp_raw": "0-0-3",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "6",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "Q"
+    },
+    "synthetic_unique_code": false
+  },
+  "MMP511": {
+    "name": "Material Processing, Testing and characterization laboratory",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": "1.5"
+    },
+    "discipline": "MSME",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MMP511",
+    "source_page": 6,
+    "source_ltp_raw": "0-0-3",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "W"
+    },
+    "synthetic_unique_code": false
+  },
+  "MMT799": {
+    "name": "MTech Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 15.0,
+      "raw": "15"
+    },
+    "discipline": "MSME",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MMT799",
+    "source_page": 6,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MMT895": {
+    "name": "PhD Candidacy",
+    "ltp": null,
+    "credits": {
+      "value": 0.0,
+      "raw": "0"
+    },
+    "discipline": "MSME",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MMT895",
+    "source_page": 6,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MMT899": {
+    "name": "PhD Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 12.0,
+      "raw": "12"
+    },
+    "discipline": "MSME",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MMT899",
+    "source_page": 6,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MT799": {
+    "name": "PhD Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 18.0,
+      "raw": "6 to 30"
+    },
+    "discipline": "MT",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MT799",
+    "source_page": 6,
+    "source_ltp_raw": "",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MT895": {
+    "name": "PhD Candidacy",
+    "ltp": null,
+    "credits": {
+      "value": 0.0,
+      "raw": "0"
+    },
+    "discipline": "MT",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MT895",
+    "source_page": 6,
+    "source_ltp_raw": "",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MTL202": {
+    "name": "Industry 4.0",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "MT",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MTL202",
+    "source_page": 6,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "4",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "D",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MTL563": {
+    "name": "Multibody Dynamics with Applications in Robotics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "MT",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MTL563",
+    "source_page": 6,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "I",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MTL564": {
+    "name": "Optimization Techniques for Engineering Systems",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "MT",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MTL564",
+    "source_page": 6,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "K",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MTL565": {
+    "name": "Advanced UAV Systems",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "MT",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MTL565",
+    "source_page": 6,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "A",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MTL602": {
+    "name": "Design and Analysis of Robotic System",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "MT",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MTL602",
+    "source_page": 6,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "C",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MTL655": {
+    "name": "Automation in Production Systems",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "MT",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MTL655",
+    "source_page": 6,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MTP301": {
+    "name": "Mechanism Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": "1.5"
+    },
+    "discipline": "MT",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      6
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MTP301",
+    "source_page": 6,
+    "source_ltp_raw": "0-0-3",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "6",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "S"
+    },
+    "synthetic_unique_code": false
+  },
+  "MTP302": {
+    "name": "Mechatronics Lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": "1.5"
+    },
+    "discipline": "MT",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      6
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MTP302",
+    "source_page": 6,
+    "source_ltp_raw": "0-0-3",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "6",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "W"
+    },
+    "synthetic_unique_code": false
+  },
+  "MTQ401": {
+    "name": "Minor Project",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": "1.5"
+    },
+    "discipline": "MT",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      8
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MTQ401",
+    "source_page": 6,
+    "source_ltp_raw": "0-0-3",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "8",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MTT799": {
+    "name": "MTech Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 9.0,
+      "raw": "3 to 15"
+    },
+    "discipline": "MT",
+    "programs": [
+      "MTech"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MTT799",
+    "source_page": 6,
+    "source_ltp_raw": "",
+    "source_program_raw": "MTech",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "MTT899": {
+    "name": "PhD Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 12.0,
+      "raw": "12"
+    },
+    "discipline": "MT",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "MTT899",
+    "source_page": 6,
+    "source_ltp_raw": "",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "PH799": {
+    "name": "PhD Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 18.0,
+      "raw": "6 to 30"
+    },
+    "discipline": "PH",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "PH799",
+    "source_page": 6,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "PHL020": {
+    "name": "(Prep course) Physics-II",
+    "ltp": {
+      "l": 3.0,
+      "t": 1.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 4.0,
+      "raw": "4"
+    },
+    "discipline": "PH",
+    "programs": [
+      "Prep"
+    ],
+    "semesters": [],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "PHL020",
+    "source_page": 6,
+    "source_ltp_raw": "3-1-0",
+    "source_program_raw": "Prep BTech",
+    "source_semester_raw": "Prep",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "E",
+      "tutorial": "H2",
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "PHL401": {
+    "name": "Classical to Relativistic World",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "PH",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "PHL401",
+    "source_page": 6,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "B",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "PHL507": {
+    "name": "Statistical Mechanics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "PH",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "PHL507",
+    "source_page": 6,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "MSc",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "C",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "PHL508": {
+    "name": "Solid State Physics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "PH",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "PHL508",
+    "source_page": 6,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "MSc",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "D",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "PHL509": {
+    "name": "Nuclear and Particle Physics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "PH",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "PHL509",
+    "source_page": 6,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "MSc",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "A",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "PHL510": {
+    "name": "Atomic and Molecular Physics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "PH",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "PHL510",
+    "source_page": 6,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "MSc",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "J",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "PHL601": {
+    "name": "Computational Physics",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "PH",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "PHL601",
+    "source_page": 6,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "H",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "PHL607": {
+    "name": "Experimental and Measurement Techniques",
+    "ltp": {
+      "l": 3.0,
+      "t": 0.0,
+      "p": 0.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "PH",
+    "programs": [],
+    "semesters": [],
+    "categories": [
+      "PE"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "PHL607",
+    "source_page": 6,
+    "source_ltp_raw": "3-0-0",
+    "source_program_raw": "",
+    "source_semester_raw": "",
+    "source_category_raw": "PE",
+    "reference_slots": {
+      "lecture": "F",
+      "tutorial": null,
+      "lab": null
+    },
+    "synthetic_unique_code": false
+  },
+  "PHP021": {
+    "name": "Physics lab-II",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": "1.5"
+    },
+    "discipline": "PH",
+    "programs": [
+      "Prep"
+    ],
+    "semesters": [],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "PHP021",
+    "source_page": 6,
+    "source_ltp_raw": "0-0-3",
+    "source_program_raw": "Prep BTech",
+    "source_semester_raw": "Prep",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": "W"
+    },
+    "synthetic_unique_code": false
+  },
+  "PHP102": {
+    "name": "Physics lab",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 3.0
+    },
+    "credits": {
+      "value": 1.5,
+      "raw": "1.5"
+    },
+    "discipline": "PH",
+    "programs": [
+      "BTech"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "PHP102",
+    "source_page": 6,
+    "source_ltp_raw": "0-0-3",
+    "source_program_raw": "BTech",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": null,
+      "lab": "OWQSU"
+    },
+    "synthetic_unique_code": false
+  },
+  "PHP511": {
+    "name": "General Physics Laboratory",
+    "ltp": {
+      "l": 0.0,
+      "t": 0.0,
+      "p": 6.0
+    },
+    "credits": {
+      "value": 3.0,
+      "raw": "3"
+    },
+    "discipline": "PH",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      2
+    ],
+    "categories": [
+      "PC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "PHP511",
+    "source_page": 6,
+    "source_ltp_raw": "0-0-6",
+    "source_program_raw": "MSc",
+    "source_semester_raw": "2",
+    "source_category_raw": "PC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": "NA",
+      "lab": "O,Q"
+    },
+    "synthetic_unique_code": false
+  },
+  "PHT699": {
+    "name": "Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 18.0,
+      "raw": "18"
+    },
+    "discipline": "PH",
+    "programs": [
+      "MSc"
+    ],
+    "semesters": [
+      4
+    ],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "PHT699",
+    "source_page": 6,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "MSc",
+    "source_semester_raw": "4",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": "NA",
+      "lab": "NA"
+    },
+    "synthetic_unique_code": false
+  },
+  "PHT895": {
+    "name": "PhD Candidacy",
+    "ltp": null,
+    "credits": {
+      "value": 0.0,
+      "raw": "0"
+    },
+    "discipline": "PH",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "PHT895",
+    "source_page": 6,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": "NA",
+      "lab": "NA"
+    },
+    "synthetic_unique_code": false
+  },
+  "PHT899": {
+    "name": "PhD Thesis",
+    "ltp": null,
+    "credits": {
+      "value": 12.0,
+      "raw": "12"
+    },
+    "discipline": "PH",
+    "programs": [
+      "PhD"
+    ],
+    "semesters": [],
+    "categories": [
+      "TC"
+    ],
+    "code_fields": {
+      "valid_format": false,
+      "discipline_prefix": null,
+      "nature": null,
+      "level_digit": null
+    },
+    "source_course_code": "PHT899",
+    "source_page": 6,
+    "source_ltp_raw": "X-X-X",
+    "source_program_raw": "PhD",
+    "source_semester_raw": "",
+    "source_category_raw": "TC",
+    "reference_slots": {
+      "lecture": "NA",
+      "tutorial": "NA",
+      "lab": "NA"
+    },
+    "synthetic_unique_code": false
+  }
+}

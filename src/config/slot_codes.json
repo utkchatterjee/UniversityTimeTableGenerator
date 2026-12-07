@@ -1,0 +1,42 @@
+{
+  "_comment": "Decode table transcribed from handover doc §4. Single letters recur 3x/week (X is a 1-occurrence singleton); combined-block letters are a single contiguous block on one day. Suffix rule differs between the two kinds -- see slot_codes.py:decode().",
+  "periods": [
+    {"index": 1, "start": "08:30", "end": "09:25"},
+    {"index": 2, "start": "09:30", "end": "10:25"},
+    {"index": 3, "start": "10:30", "end": "11:25"},
+    {"index": 4, "start": "11:30", "end": "12:25"},
+    {"index": 5, "start": "12:30", "end": "13:25"},
+    {"index": 6, "start": "14:30", "end": "15:25"},
+    {"index": 7, "start": "15:30", "end": "16:25"},
+    {"index": 8, "start": "16:30", "end": "17:25"}
+  ],
+  "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+  "single_letter_codes": {
+    "A": [["Monday", "08:30", "09:25"], ["Wednesday", "09:30", "10:25"], ["Friday", "09:30", "10:25"]],
+    "B": [["Monday", "09:30", "10:25"], ["Tuesday", "08:30", "09:25"], ["Thursday", "09:30", "10:25"]],
+    "C": [["Monday", "10:30", "11:25"], ["Tuesday", "10:30", "11:25"], ["Thursday", "10:30", "11:25"]],
+    "D": [["Tuesday", "09:30", "10:25"], ["Wednesday", "10:30", "11:25"], ["Friday", "10:30", "11:25"]],
+    "E": [["Monday", "11:30", "12:25"], ["Wednesday", "08:30", "09:25"], ["Thursday", "11:30", "12:25"]],
+    "F": [["Wednesday", "11:30", "12:25"], ["Thursday", "08:30", "09:25"], ["Friday", "11:30", "12:25"]],
+    "G": [["Monday", "12:30", "13:25"], ["Wednesday", "12:30", "13:25"], ["Friday", "08:30", "09:25"]],
+    "H": [["Tuesday", "12:30", "13:25"], ["Thursday", "12:30", "13:25"], ["Friday", "12:30", "13:25"]],
+    "I": [["Monday", "16:30", "17:25"], ["Wednesday", "16:30", "17:25"], ["Friday", "16:30", "17:25"]],
+    "J": [["Tuesday", "15:30", "16:25"], ["Thursday", "16:30", "17:25"], ["Friday", "15:30", "16:25"]],
+    "K": [["Monday", "14:30", "15:25"], ["Wednesday", "14:30", "15:25"], ["Friday", "14:30", "15:25"]],
+    "L": [["Monday", "15:30", "16:25"], ["Tuesday", "14:30", "15:25"], ["Thursday", "14:30", "15:25"]],
+    "M": [["Tuesday", "16:30", "17:25"], ["Wednesday", "15:30", "16:25"], ["Thursday", "15:30", "16:25"]],
+    "X": [["Tuesday", "11:30", "12:25"]]
+  },
+  "combined_block_codes": {
+    "N": {"day": "Monday", "start": "09:30", "end": "12:25"},
+    "O": {"day": "Monday", "start": "14:30", "end": "17:25"},
+    "V": {"day": "Tuesday", "start": "09:30", "end": "12:25"},
+    "W": {"day": "Tuesday", "start": "14:30", "end": "17:25"},
+    "P": {"day": "Wednesday", "start": "09:30", "end": "12:25"},
+    "Q": {"day": "Wednesday", "start": "14:30", "end": "17:25"},
+    "R": {"day": "Thursday", "start": "09:30", "end": "12:25"},
+    "S": {"day": "Thursday", "start": "14:30", "end": "17:25"},
+    "T": {"day": "Friday", "start": "09:30", "end": "12:25"},
+    "U": {"day": "Friday", "start": "14:30", "end": "17:25"}
+  }
+}
