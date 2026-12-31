@@ -605,6 +605,16 @@ For this reason, the generated timetable and review reports should be inspected 
 
 This is a collaborative academic software project.
 
+### Team
+
+| Member | Contribution |
+|---|---|
+| Samarth Goyal ([@samarthgoyal787](https://github.com/samarthgoyal787)) | Implementation of the timetable engine (CP-SAT model, room matching, diverse solutions, validation), curriculum parsers, HTML timetable viewer and Flask web app (`src/`) |
+| Utkarsh ([@utkchatterjee](https://github.com/utkchatterjee)) | System design (two-phase CP-SAT architecture, constraints and priorities); course, offering and room data backend (`Backend/`) |
+| Adarsh Satyam ([@adarsh-7-satyam](https://github.com/adarsh-7-satyam)) | Repository integration, documentation and launcher updates |
+| Moguluri Sai Siddhardha | Planning and research |
+| Yash Bhardwaj | Planning and research |
+
 The application has been organized into modules so that team members can work on separate areas of the system.
 
 Possible areas of contribution include:
