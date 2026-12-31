@@ -1,0 +1,12 @@
+{
+  "source_pdf": "List_of_courses_V.2.pdf",
+  "course_records": 226,
+  "course_records_with_numeric_ltp": 166,
+  "course_records_needing_review": 60,
+  "duplicate_source_code_rows": 2,
+  "room_count": 26,
+  "enrollment_rows": 9897,
+  "synthetic_enrollment_course_count": 166,
+  "synthetic_backlog_course_count": 166,
+  "warning": "All enrollment/backlog data and all room names other than L209/LH300/ED are synthetic/provisional. PDF source slots are reference metadata only."
+}

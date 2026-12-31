@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>IIT Bhilai Master Timetable</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, Arial, sans-serif; margin: 0; padding: 20px 28px 48px; background: #f8fafc; color: #1e293b; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  h2 { font-size: 16px; margin: 0 0 10px; color: #0f172a; }
+  .intro { color: #475569; margin-bottom: 20px; font-size: 14px; max-width: 760px; }
+  .panel { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px 18px; margin-bottom: 18px; }
+  .generate-row { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+  button { cursor: pointer; border-radius: 6px; border: 1px solid #cbd5e1; background: #fff; color: #334155; font-size: 13px; padding: 8px 16px; }
+  button:hover { background: #f1f5f9; }
+  button.primary { background: #2563eb; border-color: #2563eb; color: #fff; font-weight: 600; padding: 10px 20px; font-size: 14px; }
+  button.primary:hover { background: #1d4ed8; }
+  button.primary:disabled { background: #93c5fd; border-color: #93c5fd; cursor: wait; }
+  button.danger { color: #b91c1c; border-color: #fecaca; }
+  button.danger:hover { background: #fef2f2; }
+  #genStatus { font-size: 13px; color: #64748b; }
+  #genStatus.error { color: #b91c1c; }
+  .toggle-link { font-size: 13px; color: #2563eb; cursor: pointer; text-decoration: underline; background: none; border: none; padding: 0; }
+  #managePanel { display: none; }
+  .form-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px 14px; margin-bottom: 10px; }
+  .form-grid .wide { grid-column: span 2; }
+  .form-grid label { display: block; font-size: 11.5px; color: #64748b; margin-bottom: 3px; }
+  .form-grid input, .form-grid select { width: 100%; padding: 6px 8px; border: 1px solid #cbd5e1; border-radius: 5px; font-size: 13px; box-sizing: border-box; }
+  .checkbox-row { display: flex; gap: 10px; flex-wrap: wrap; font-size: 12.5px; color: #334155; }
+  .checkbox-row label { display: flex; align-items: center; gap: 4px; font-size: 12.5px; color: #334155; }
+  #addStatus { font-size: 13px; margin-top: 6px; }
+  #addStatus.error { color: #b91c1c; }
+  #addStatus.ok { color: #15803d; }
+  .course-search { margin: 10px 0; }
+  .course-search input { width: 280px; padding: 6px 10px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 13px; }
+  table.course-table { border-collapse: collapse; width: 100%; font-size: 12.5px; }
+  table.course-table th, table.course-table td { border-bottom: 1px solid #e2e8f0; padding: 6px 8px; text-align: left; }
+  table.course-table th { color: #64748b; font-weight: 600; background: #f8fafc; position: sticky; top: 0; }
+  table.course-table tbody tr:hover { background: #f8fafc; }
+  .course-table-wrap { max-height: 360px; overflow-y: auto; border: 1px solid #e2e8f0; border-radius: 6px; }
+  .pending-badge { font-size: 10px; background: #fef3c7; color: #92400e; border-radius: 3px; padding: 1px 5px; margin-left: 4px; }
+  iframe#resultFrame { width: 100%; height: 900px; border: 1px solid #e2e8f0; border-radius: 8px; background: #fff; }
+  .placeholder-note { color: #94a3b8; font-size: 13px; padding: 30px; text-align: center; }
+</style>
+</head>
+<body>
+<h1>IIT Bhilai Master Timetable</h1>
+<p class="intro">
+  Click <b>Generate Timetables</b> to run the real scheduling pipeline against whatever course
+  data is currently on disk. If you don't add or remove anything below, that's the data
+  already fed into the project -- nothing changes until you edit it.
+</p>
+
+<div class="panel">
+  <div class="generate-row">
+    <button class="primary" id="generateBtn">Generate Timetables</button>
+    <span id="genStatus"></span>
+  </div>
+  <iframe id="resultFrame" src="/timetable"></iframe>
+</div>
+
+<div class="panel">
+  <button class="toggle-link" id="toggleManage">Manage courses (add / remove) &#9660;</button>
+
+  <div id="managePanel" style="margin-top:14px">
+    <h2>Add a course</h2>
+    <form id="addForm">
+      <div class="form-grid">
+        <div><label>Code *</label><input name="code" placeholder="e.g. CSL399" required></div>
+        <div class="wide"><label>Name *</label><input name="name" placeholder="Course title" required></div>
+        <div><label>Category *</label>
+          <select name="category" required>
+            <option value="">-- select --</option>
+            <option>IC</option><option>PL</option><option>PC</option>
+            <option>PE</option><option>OE</option><option>LA</option>
+            <option>NC</option><option>NCN</option><option>TC</option><option>Prep</option>
+          </select>
+        </div>
+
+        <div><label>L (lecture hrs/wk)</label><input name="l" type="number" step="0.5" value="0"></div>
+        <div><label>T (tutorial hrs/wk)</label><input name="t" type="number" step="0.5" value="0"></div>
+        <div><label>P (lab hrs/wk)</label><input name="p" type="number" step="0.5" value="0"></div>
+        <div><label>Credits</label><input name="credits" type="number" step="0.5" placeholder="auto: L+T+P/2"></div>
+
+        <div class="wide"><label>Discipline (e.g. CSE, or CSE & DSAI)</label><input name="discipline" placeholder="CSE"></div>
+        <div><label>Semesters (comma-separated)</label><input name="semesters" placeholder="e.g. 5 or 3,5"></div>
+        <div><label>Offering status</label>
+          <select name="status">
+            <option value="confirmed">confirmed</option>
+            <option value="declared">declared</option>
+            <option value="needs_review">needs_review</option>
+          </select>
+        </div>
+
+        <div class="wide"><label>Instructor</label><input name="instructor" placeholder="Dr. ..."></div>
+        <div class="wide">
+          <label>Programs</label>
+          <div class="checkbox-row">
+            <label><input type="checkbox" name="programs" value="BTech"> BTech</label>
+            <label><input type="checkbox" name="programs" value="MSc"> MSc</label>
+            <label><input type="checkbox" name="programs" value="MTech"> MTech</label>
+            <label><input type="checkbox" name="programs" value="PhD"> PhD</label>
+          </div>
+        </div>
+      </div>
+      <button class="primary" type="submit">Add course</button>
+      <span id="addStatus"></span>
+    </form>
+
+    <h2 style="margin-top:22px">Existing courses</h2>
+    <div class="course-search"><input id="courseSearch" placeholder="Filter by code, name or discipline..."></div>
+    <div class="course-table-wrap">
+      <table class="course-table">
+        <thead>
+          <tr><th>Code</th><th>Name</th><th>Discipline</th><th>Category</th><th>Programs</th><th>Sem</th><th>Instructor</th><th></th></tr>
+        </thead>
+        <tbody id="courseTableBody"></tbody>
+      </table>
+    </div>
+    <div style="margin-top:12px">
+      <button class="danger" id="resetBtn">Reset to original data</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const genBtn = document.getElementById('generateBtn');
+const genStatus = document.getElementById('genStatus');
+const resultFrame = document.getElementById('resultFrame');
+const toggleManage = document.getElementById('toggleManage');
+const managePanel = document.getElementById('managePanel');
+const addForm = document.getElementById('addForm');
+const addStatus = document.getElementById('addStatus');
+const courseTableBody = document.getElementById('courseTableBody');
+const courseSearch = document.getElementById('courseSearch');
+const resetBtn = document.getElementById('resetBtn');
+
+let allCourses = [];
+
+toggleManage.addEventListener('click', () => {
+  const open = managePanel.style.display === 'block';
+  managePanel.style.display = open ? 'none' : 'block';
+  toggleManage.innerHTML = 'Manage courses (add / remove) ' + (open ? '&#9660;' : '&#9650;');
+  if (!open) loadCourses();
+});
+
+async function loadCourses() {
+  const res = await fetch('/api/courses');
+  allCourses = await res.json();
+  renderCourseTable();
+}
+
+function renderCourseTable() {
+  const q = courseSearch.value.trim().toLowerCase();
+  const rows = allCourses.filter(c =>
+    !q || (c.code + ' ' + (c.name||'') + ' ' + (c.discipline||'')).toLowerCase().includes(q)
+  );
+  courseTableBody.innerHTML = rows.map(c => `
+    <tr>
+      <td>${c.code}${c.placeholder_pending_approval ? '<span class="pending-badge">added here</span>' : ''}</td>
+      <td>${c.name || ''}</td>
+      <td>${c.discipline || ''}</td>
+      <td>${(c.categories||[]).join(', ')}</td>
+      <td>${(c.programs||[]).join('/')}</td>
+      <td>${(c.semesters||[]).join('/')}</td>
+      <td>${c.instructor || ''}</td>
+      <td><button class="danger" data-code="${c.code}">Remove</button></td>
+    </tr>
+  `).join('');
+  courseTableBody.querySelectorAll('button[data-code]').forEach(btn => {
+    btn.addEventListener('click', () => removeCourse(btn.dataset.code));
+  });
+}
+
+courseSearch.addEventListener('input', renderCourseTable);
+
+async function removeCourse(code) {
+  if (!confirm(`Remove ${code} from courses.json and offerings.json? (Reversible with "Reset to original data" until any further edit.)`)) return;
+  const res = await fetch('/api/courses/' + encodeURIComponent(code), { method: 'DELETE' });
+  const body = await res.json();
+  if (!res.ok) { alert(body.error || 'Failed to remove course.'); return; }
+  loadCourses();
+}
+
+addForm.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const fd = new FormData(addForm);
+  const payload = {
+    code: fd.get('code'), name: fd.get('name'), category: fd.get('category'),
+    l: fd.get('l'), t: fd.get('t'), p: fd.get('p'), credits: fd.get('credits'),
+    discipline: fd.get('discipline'), instructor: fd.get('instructor'), status: fd.get('status'),
+    semesters: (fd.get('semesters') || '').split(',').map(s => s.trim()).filter(Boolean),
+    programs: fd.getAll('programs'),
+  };
+  addStatus.textContent = 'Adding...';
+  addStatus.className = '';
+  const res = await fetch('/api/courses', {
+    method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload),
+  });
+  const body = await res.json();
+  if (!res.ok) {
+    addStatus.textContent = body.error || 'Failed to add course.';
+    addStatus.className = 'error';
+    return;
+  }
+  addStatus.textContent = `Added ${body.code}.`;
+  addStatus.className = 'ok';
+  addForm.reset();
+  loadCourses();
+});
+
+resetBtn.addEventListener('click', async () => {
+  if (!confirm('Restore courses.json and offerings.json to the original data (discarding every add/remove made here)?')) return;
+  const res = await fetch('/api/reset', { method: 'POST' });
+  const body = await res.json();
+  if (!res.ok) { alert(body.error || 'Nothing to reset.'); return; }
+  loadCourses();
+});
+
+genBtn.addEventListener('click', async () => {
+  genBtn.disabled = true;
+  genStatus.textContent = 'Generating timetables (this project\'s own run takes well under a minute)...';
+  genStatus.className = '';
+  try {
+    const res = await fetch('/api/generate', { method: 'POST' });
+    const body = await res.json();
+    if (!res.ok) throw new Error(body.error || 'Generation failed.');
+    genStatus.textContent = 'Done.';
+    resultFrame.src = '/timetable?t=' + Date.now();
+  } catch (err) {
+    genStatus.textContent = err.message;
+    genStatus.className = 'error';
+  } finally {
+    genBtn.disabled = false;
+  }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,6248 @@
+{
+  "_meta": {
+    "source": "files/IIT_Bhilai_Courses_of_Study_Canonical.md",
+    "generated_by": "scripts/parse_curriculum_md.py",
+    "note": "Point-in-time markdown snapshot, not a repeatable PDF pipeline -- see README 'What's still needed'."
+  },
+  "BTech::Computer Science and Engineering": {
+    "degree": "BTech",
+    "program_name": "Computer Science and Engineering",
+    "overall_category_credits": {
+      "IC": 40.5,
+      "PL": 4.0,
+      "PC": 52.0,
+      "PE": 22.5,
+      "OE": 15.0,
+      "LA": 10.0,
+      "NC": 12.0
+    },
+    "overall_minimum_total": 144.0,
+    "named_courses_by_category": {
+      "IC": [
+        {
+          "code": "CSL100",
+          "name": "Introduction to Programming",
+          "credits": 4.5
+        },
+        {
+          "code": "CYP102",
+          "name": "Chemistry Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "PHP102",
+          "name": "Physics Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "MAL100",
+          "name": "Mathematics-I",
+          "credits": 4.0
+        },
+        {
+          "code": "CYL100",
+          "name": "Applied Chemistry",
+          "credits": 3.0
+        },
+        {
+          "code": "PHL101",
+          "name": "Physics for Engineers",
+          "credits": 4.0
+        },
+        {
+          "code": "CYL101",
+          "name": "Environmental Science",
+          "credits": 1.0
+        },
+        {
+          "code": "MEP102",
+          "name": "Digital Fabrication",
+          "credits": 3.0
+        },
+        {
+          "code": "EEL101",
+          "name": "Basic Electrical Engineering",
+          "credits": 4.0
+        },
+        {
+          "code": "MAL101",
+          "name": "Mathematics-II",
+          "credits": 4.0
+        },
+        {
+          "code": "ECL101",
+          "name": "Basic Electronics Engineering",
+          "credits": 4.0
+        },
+        {
+          "code": "BML101",
+          "name": "Biology for Engineers",
+          "credits": 3.0
+        },
+        {
+          "code": "LAL100",
+          "name": "Introduction to Communication Skills",
+          "credits": 2.0
+        },
+        {
+          "code": "LAL101",
+          "name": "Introduction to Finance",
+          "credits": 1.0
+        }
+      ],
+      "PL": [
+        {
+          "code": "MAL403",
+          "name": "Probability & Statistics",
+          "credits": 4.0
+        }
+      ],
+      "PC": [
+        {
+          "code": "CSP203",
+          "name": "Software Tools & Technologies Lab",
+          "credits": 3.0
+        },
+        {
+          "code": "CSL201",
+          "name": "Discrete Mathematics",
+          "credits": 4.0
+        },
+        {
+          "code": "CSL202",
+          "name": "Data Structures",
+          "credits": 4.0
+        },
+        {
+          "code": "CSL251",
+          "name": "Computer Organization and Architecture",
+          "credits": 4.0
+        },
+        {
+          "code": "CSL252",
+          "name": "Design and Analysis of Algorithms",
+          "credits": 4.0
+        },
+        {
+          "code": "CSL253",
+          "name": "Theory of Computation",
+          "credits": 4.0
+        },
+        {
+          "code": "CSL301",
+          "name": "Operating Systems",
+          "credits": 4.0
+        },
+        {
+          "code": "CSL302",
+          "name": "Compiler Design",
+          "credits": 4.0
+        },
+        {
+          "code": "CSL303",
+          "name": "Database Management Systems",
+          "credits": 4.0
+        },
+        {
+          "code": "CSL304",
+          "name": "Artificial Intelligence",
+          "credits": 4.0
+        },
+        {
+          "code": "CSL351",
+          "name": "Computer Networks",
+          "credits": 4.0
+        },
+        {
+          "code": "CSP352",
+          "name": "AI-Augmented Software Development",
+          "credits": 3.0
+        },
+        {
+          "code": "UGQ301",
+          "name": "Interdisciplinary Undergraduate Project",
+          "credits": 3.0
+        },
+        {
+          "code": "CSQ401",
+          "name": "BTech Project-I",
+          "credits": 3.0
+        }
+      ]
+    },
+    "semesters": [
+      {
+        "semester": 1,
+        "slots": [
+          {
+            "code": "CSL100",
+            "label": "",
+            "credits": 4.5
+          },
+          {
+            "code": "PHP102",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "MAL100",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CYL100",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "PHL101",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CYL101",
+            "label": "",
+            "credits": 1.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 2,
+        "slots": [
+          {
+            "code": "MEP102",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "EEL101",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CYP102",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "MAL101",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "ECL101",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "BML101",
+            "label": "",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 19.5,
+        "printed_total_raw": "19.5",
+        "computed_total": 19.5,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 3,
+        "slots": [
+          {
+            "code": "MAL403",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CSL201",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CSL202",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CSP203",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "LAL100",
+            "label": "",
+            "credits": 2.0
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 2.0
+          }
+        ],
+        "printed_total": 19.0,
+        "printed_total_raw": "19",
+        "computed_total": 19.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 4,
+        "slots": [
+          {
+            "code": "CSL251",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CSL252",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CSL253",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "LAL101",
+            "label": "",
+            "credits": 1.0
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 4.0
+          }
+        ],
+        "printed_total": 17.0,
+        "printed_total_raw": "17",
+        "computed_total": 17.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 5,
+        "slots": [
+          {
+            "code": "CSL301",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CSL302",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CSL303",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CSL304",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 2.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 6,
+        "slots": [
+          {
+            "code": "CSL351",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": null,
+            "label": "CSLXXX",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "OE",
+            "credits": 3.0
+          },
+          {
+            "code": "UGQ301",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 2.0
+          },
+          {
+            "code": "CSP352",
+            "label": "",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 7,
+        "slots": [
+          {
+            "code": "CSQ401",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "CSLXXX",
+            "credits": 8.5
+          },
+          {
+            "code": null,
+            "label": "OE",
+            "credits": 6.0
+          }
+        ],
+        "printed_total": 17.5,
+        "printed_total_raw": "17.5",
+        "computed_total": 17.5,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 8,
+        "slots": [
+          {
+            "code": null,
+            "label": "CSLXXX",
+            "credits": 11.0
+          },
+          {
+            "code": null,
+            "label": "OE",
+            "credits": 6.0
+          }
+        ],
+        "printed_total": 17.0,
+        "printed_total_raw": "17",
+        "computed_total": 17.0,
+        "ambiguous_items": []
+      }
+    ]
+  },
+  "BTech::Data Science and Artificial Intelligence": {
+    "degree": "BTech",
+    "program_name": "Data Science and Artificial Intelligence",
+    "overall_category_credits": {
+      "IC": 40.5,
+      "PL": 4.0,
+      "PC": 51.5,
+      "PE": 23.0,
+      "OE": 15.0,
+      "LA": 10.0,
+      "NC": 12.0
+    },
+    "overall_minimum_total": 144.0,
+    "named_courses_by_category": {
+      "IC": [
+        {
+          "code": "CSL100",
+          "name": "Introduction to Programming",
+          "credits": 4.5
+        },
+        {
+          "code": "CYP102",
+          "name": "Chemistry Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "PHP102",
+          "name": "Physics Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "MAL100",
+          "name": "Mathematics-I",
+          "credits": 4.0
+        },
+        {
+          "code": "CYL100",
+          "name": "Applied Chemistry",
+          "credits": 3.0
+        },
+        {
+          "code": "PHL101",
+          "name": "Physics for Engineers",
+          "credits": 4.0
+        },
+        {
+          "code": "CYL101",
+          "name": "Environmental Science",
+          "credits": 1.0
+        },
+        {
+          "code": "MEP102",
+          "name": "Digital Fabrication",
+          "credits": 3.0
+        },
+        {
+          "code": "EEL101",
+          "name": "Basic Electrical Engineering",
+          "credits": 4.0
+        },
+        {
+          "code": "MAL101",
+          "name": "Mathematics-II",
+          "credits": 4.0
+        },
+        {
+          "code": "ECL101",
+          "name": "Basic Electronics Engineering",
+          "credits": 4.0
+        },
+        {
+          "code": "BML101",
+          "name": "Biology for Engineers",
+          "credits": 3.0
+        },
+        {
+          "code": "LAL100",
+          "name": "Introduction to Communication Skills",
+          "credits": 2.0
+        },
+        {
+          "code": "LAL101",
+          "name": "Introduction to Finance",
+          "credits": 1.0
+        }
+      ],
+      "PL": [
+        {
+          "code": "MAL403",
+          "name": "Probability & Statistics",
+          "credits": 4.0
+        }
+      ],
+      "PC": [
+        {
+          "code": "CSL201",
+          "name": "Discrete Mathematics",
+          "credits": 4.0
+        },
+        {
+          "code": "CSL202",
+          "name": "Data Structures",
+          "credits": 4.0
+        },
+        {
+          "code": "CSL251",
+          "name": "Computer Organization and Architecture",
+          "credits": 4.0
+        },
+        {
+          "code": "CSL252",
+          "name": "Design and Analysis of Algorithms",
+          "credits": 4.0
+        },
+        {
+          "code": "CSL303",
+          "name": "Database Management Systems",
+          "credits": 4.0
+        },
+        {
+          "code": "CSL304",
+          "name": "Artificial Intelligence",
+          "credits": 4.0
+        },
+        {
+          "code": "CSP352",
+          "name": "AI-Augmented Software Development",
+          "credits": 3.0
+        },
+        {
+          "code": "DSL201",
+          "name": "Mathematical Foundations for Data Science",
+          "credits": 4.0
+        },
+        {
+          "code": "DSL251",
+          "name": "Data Analytics and Visualization",
+          "credits": 3.0
+        },
+        {
+          "code": "DSP252",
+          "name": "Data Analytics and Visualization Lab",
+          "credits": 1.0
+        },
+        {
+          "code": "DSL253",
+          "name": "Statistical Programming",
+          "credits": 2.0
+        },
+        {
+          "code": "DSP301",
+          "name": "AI and ML Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "DSL351",
+          "name": "Bigdata Analytics",
+          "credits": 3.0
+        },
+        {
+          "code": "DSP352",
+          "name": "Bigdata Analytics Lab",
+          "credits": 1.0
+        },
+        {
+          "code": "DSL353",
+          "name": "Information Security",
+          "credits": 3.0
+        },
+        {
+          "code": "UGQ301",
+          "name": "Interdisciplinary Undergraduate Project",
+          "credits": 3.0
+        },
+        {
+          "code": "DSQ401",
+          "name": "BTech Project-I",
+          "credits": 3.0
+        }
+      ]
+    },
+    "semesters": [
+      {
+        "semester": 1,
+        "slots": [
+          {
+            "code": "CSL100",
+            "label": "",
+            "credits": 4.5
+          },
+          {
+            "code": "PHP102",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "MAL100",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CYL100",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "PHL101",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CYL101",
+            "label": "",
+            "credits": 1.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 2,
+        "slots": [
+          {
+            "code": "MEP102",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "EEL101",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CYP102",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "MAL101",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "ECL101",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "BML101",
+            "label": "",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 19.5,
+        "printed_total_raw": "19.5",
+        "computed_total": 19.5,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 3,
+        "slots": [
+          {
+            "code": "MAL403",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CSL201",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CSL202",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "DSL201",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "LAL100",
+            "label": "",
+            "credits": 2.0
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 1.0
+          }
+        ],
+        "printed_total": 19.0,
+        "printed_total_raw": "19",
+        "computed_total": 19.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 4,
+        "slots": [
+          {
+            "code": "CSL251",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CSL252",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "DSL251",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "DSP252",
+            "label": "",
+            "credits": 1.0
+          },
+          {
+            "code": "DSL253",
+            "label": "",
+            "credits": 2.0
+          },
+          {
+            "code": "LAL101",
+            "label": "",
+            "credits": 1.0
+          }
+        ],
+        "printed_total": null,
+        "printed_total_raw": "17 or 18",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 5,
+        "slots": [
+          {
+            "code": "DSP301",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "CSL303",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CSL304",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 7.0
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 2.0
+          }
+        ],
+        "printed_total": 18.5,
+        "printed_total_raw": "18.5",
+        "computed_total": 18.5,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 6,
+        "slots": [
+          {
+            "code": "DSL351",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "DSP352",
+            "label": "",
+            "credits": 1.0
+          },
+          {
+            "code": "DSL353",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "DSQ401",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "UGQ301",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "CSP352",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 2.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 7,
+        "slots": [
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 11.0
+          },
+          {
+            "code": null,
+            "label": "OE",
+            "credits": 6.0
+          }
+        ],
+        "printed_total": 17.0,
+        "printed_total_raw": "17",
+        "computed_total": 17.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 8,
+        "slots": [
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 5.0
+          },
+          {
+            "code": null,
+            "label": "OE",
+            "credits": 9.0
+          }
+        ],
+        "printed_total": null,
+        "printed_total_raw": "16 or 17",
+        "computed_total": 14.0,
+        "ambiguous_items": []
+      }
+    ]
+  },
+  "BTech::Electrical Engineering": {
+    "degree": "BTech",
+    "program_name": "Electrical Engineering",
+    "overall_category_credits": {
+      "IC": 40.5,
+      "PL": 3.0,
+      "PC": 51.5,
+      "PE": 24.0,
+      "OE": 15.0,
+      "LA": 10.0,
+      "NC": 12.0
+    },
+    "overall_minimum_total": 144.0,
+    "named_courses_by_category": {
+      "IC": [
+        {
+          "code": "CSL100",
+          "name": "Introduction to Programming",
+          "credits": 4.5
+        },
+        {
+          "code": "CYP102",
+          "name": "Chemistry Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "PHP102",
+          "name": "Physics Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "MAL100",
+          "name": "Mathematics-I",
+          "credits": 4.0
+        },
+        {
+          "code": "CYL100",
+          "name": "Applied Chemistry",
+          "credits": 3.0
+        },
+        {
+          "code": "PHL101",
+          "name": "Physics for Engineers",
+          "credits": 4.0
+        },
+        {
+          "code": "CYL101",
+          "name": "Environmental Science",
+          "credits": 1.0
+        },
+        {
+          "code": "MEP102",
+          "name": "Digital Fabrication",
+          "credits": 3.0
+        },
+        {
+          "code": "EEL101",
+          "name": "Basic Electrical Engineering",
+          "credits": 4.0
+        },
+        {
+          "code": "MAL101",
+          "name": "Mathematics-II",
+          "credits": 4.0
+        },
+        {
+          "code": "ECL101",
+          "name": "Basic Electronics Engineering",
+          "credits": 4.0
+        },
+        {
+          "code": "BML101",
+          "name": "Biology for Engineers",
+          "credits": 3.0
+        },
+        {
+          "code": "LAL100",
+          "name": "Introduction to Communication Skills",
+          "credits": 2.0
+        },
+        {
+          "code": "LAL101",
+          "name": "Introduction to Finance",
+          "credits": 1.0
+        }
+      ],
+      "PL": [
+        {
+          "code": "MAL403",
+          "name": "Probability & Statistics",
+          "credits": 3.0
+        }
+      ],
+      "PC": [
+        {
+          "code": "EEL201",
+          "name": "Circuit and System",
+          "credits": 4.0
+        },
+        {
+          "code": "EEL202",
+          "name": "Analog Circuits",
+          "credits": 4.0
+        },
+        {
+          "code": "EEL203",
+          "name": "Digital Circuits",
+          "credits": 2.0
+        },
+        {
+          "code": "EEL204",
+          "name": "Engineering Electromagnetics",
+          "credits": 3.0
+        },
+        {
+          "code": "EEL205",
+          "name": "Control Systems",
+          "credits": 4.0
+        },
+        {
+          "code": "EEL206",
+          "name": "Electrical Machines-I",
+          "credits": 3.0
+        },
+        {
+          "code": "EEL207",
+          "name": "Power System Analysis",
+          "credits": 3.0
+        },
+        {
+          "code": "EEL208",
+          "name": "Sensors and Instrumentation",
+          "credits": 3.0
+        },
+        {
+          "code": "EEP209",
+          "name": "Device and Circuit Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "EEP210",
+          "name": "Digital Electronics Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "EEL301",
+          "name": "Electrical Machines-II",
+          "credits": 2.0
+        },
+        {
+          "code": "EEL302",
+          "name": "Digital Control",
+          "credits": 4.0
+        },
+        {
+          "code": "EEL303",
+          "name": "Power Electronics",
+          "credits": 3.0
+        },
+        {
+          "code": "EEP304",
+          "name": "Sensor Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "EEP305",
+          "name": "Power System Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "EEP306",
+          "name": "Machines Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "EEP307",
+          "name": "Instrumentation Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "EEP308",
+          "name": "Control Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "EEP309",
+          "name": "Power Electronics Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "UGQ301",
+          "name": "Interdisciplinary Undergraduate Project",
+          "credits": 3.0
+        },
+        {
+          "code": "EEQ401",
+          "name": "Minor Project",
+          "credits": 1.5
+        }
+      ]
+    },
+    "semesters": [
+      {
+        "semester": 1,
+        "slots": [
+          {
+            "code": "CSL100",
+            "label": "",
+            "credits": 4.5
+          },
+          {
+            "code": "PHP102",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "MAL100",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CYL100",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "PHL101",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CYL101",
+            "label": "",
+            "credits": 1.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 2,
+        "slots": [
+          {
+            "code": "MEP102",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "EEL101",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CYP102",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "MAL101",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "ECL101",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "BML101",
+            "label": "",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 19.5,
+        "printed_total_raw": "19.5",
+        "computed_total": 19.5,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 3,
+        "slots": [
+          {
+            "code": "EEL201",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "EEL202",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "EEL203",
+            "label": "",
+            "credits": 2.0
+          },
+          {
+            "code": "EEL204",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MAL403",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "LAL100",
+            "label": "",
+            "credits": 2.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 4,
+        "slots": [
+          {
+            "code": "EEL205",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "EEL206",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "EEL207",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "EEL208",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "EEP209",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "EEP210",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "LAL101",
+            "label": "",
+            "credits": 1.0
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 1.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 5,
+        "slots": [
+          {
+            "code": "EEL301",
+            "label": "",
+            "credits": 2.0
+          },
+          {
+            "code": "EEL302",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "EEL303",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "EEP304",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "EEP305",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": null,
+            "label": "OE",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 6,
+        "slots": [
+          {
+            "code": "EEP306",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "EEP307",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "EEP308",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "EEP309",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 6.0
+          },
+          {
+            "code": "UGQ301",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "OE",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 7,
+        "slots": [
+          {
+            "code": "EEQ401",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": null,
+            "label": "EELXXX",
+            "credits": 9.0
+          },
+          {
+            "code": null,
+            "label": "OE",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 4.0
+          }
+        ],
+        "printed_total": 17.5,
+        "printed_total_raw": "17.5",
+        "computed_total": 17.5,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 8,
+        "slots": [
+          {
+            "code": null,
+            "label": "EELXXX",
+            "credits": 9.0
+          },
+          {
+            "code": null,
+            "label": "OE",
+            "credits": 6.0
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 2.0
+          }
+        ],
+        "printed_total": 17.0,
+        "printed_total_raw": "17",
+        "computed_total": 17.0,
+        "ambiguous_items": []
+      }
+    ]
+  },
+  "BTech::Electronics & Communication Engineering": {
+    "degree": "BTech",
+    "program_name": "Electronics & Communication Engineering",
+    "overall_category_credits": {
+      "IC": 40.5,
+      "PL": 4.0,
+      "PC": 53.5,
+      "PE": 21.0,
+      "OE": 15.0,
+      "LA": 10.0,
+      "NC": 12.0
+    },
+    "overall_minimum_total": 144.0,
+    "named_courses_by_category": {
+      "IC": [
+        {
+          "code": "CSL100",
+          "name": "Introduction to Programming",
+          "credits": 4.5
+        },
+        {
+          "code": "CYP102",
+          "name": "Chemistry Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "PHP102",
+          "name": "Physics Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "MAL100",
+          "name": "Mathematics-I",
+          "credits": 4.0
+        },
+        {
+          "code": "CYL100",
+          "name": "Applied Chemistry",
+          "credits": 3.0
+        },
+        {
+          "code": "PHL101",
+          "name": "Physics for Engineers",
+          "credits": 4.0
+        },
+        {
+          "code": "CYL101",
+          "name": "Environmental Science",
+          "credits": 1.0
+        },
+        {
+          "code": "MEP102",
+          "name": "Digital Fabrication",
+          "credits": 3.0
+        },
+        {
+          "code": "EEL101",
+          "name": "Basic Electrical Engineering",
+          "credits": 4.0
+        },
+        {
+          "code": "MAL101",
+          "name": "Mathematics-II",
+          "credits": 4.0
+        },
+        {
+          "code": "ECL101",
+          "name": "Basic Electronics Engineering",
+          "credits": 4.0
+        },
+        {
+          "code": "BML101",
+          "name": "Biology for Engineers",
+          "credits": 3.0
+        },
+        {
+          "code": "LAL100",
+          "name": "Introduction to Communication Skills",
+          "credits": 2.0
+        },
+        {
+          "code": "LAL101",
+          "name": "Introduction to Finance",
+          "credits": 1.0
+        }
+      ],
+      "PL": [
+        {
+          "code": "MAL403",
+          "name": "Probability & Statistics",
+          "credits": 4.0
+        }
+      ],
+      "PC": [
+        {
+          "code": "ECL201",
+          "name": "Digital Design",
+          "credits": 3.0
+        },
+        {
+          "code": "ECL202",
+          "name": "Signals and Systems",
+          "credits": 3.0
+        },
+        {
+          "code": "ECL203",
+          "name": "Introduction to Electronics",
+          "credits": 3.0
+        },
+        {
+          "code": "ECL204",
+          "name": "Network Theory",
+          "credits": 3.0
+        },
+        {
+          "code": "ECL211",
+          "name": "Microcontroller and Embedded Systems",
+          "credits": 3.0
+        },
+        {
+          "code": "ECL212",
+          "name": "Digital Signal Processing",
+          "credits": 3.0
+        },
+        {
+          "code": "ECL213",
+          "name": "Communication Systems",
+          "credits": 3.0
+        },
+        {
+          "code": "ECL214",
+          "name": "Solid State Devices",
+          "credits": 3.0
+        },
+        {
+          "code": "ECP211",
+          "name": "Microcontroller and Embedded Systems Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "ECP212",
+          "name": "Digital Signal Processing Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "ECL301",
+          "name": "Digital Communication",
+          "credits": 3.0
+        },
+        {
+          "code": "ECL302",
+          "name": "Electromagnetic Theory",
+          "credits": 3.0
+        },
+        {
+          "code": "ECL303",
+          "name": "Control System Engineering",
+          "credits": 3.0
+        },
+        {
+          "code": "ECL304",
+          "name": "Analog Electronic Circuits",
+          "credits": 3.0
+        },
+        {
+          "code": "ECL311",
+          "name": "VLSI Technology",
+          "credits": 3.0
+        },
+        {
+          "code": "ECL312",
+          "name": "FPGA for Digital Design",
+          "credits": 3.0
+        },
+        {
+          "code": "ECP301",
+          "name": "Communication Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "ECP304",
+          "name": "Analog Electronics Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "ECP305",
+          "name": "Digital Electronics Lab",
+          "credits": 1.0
+        },
+        {
+          "code": "ECP306",
+          "name": "Device Fabrication and VLSI Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "UGQ301",
+          "name": "Interdisciplinary Undergraduate Project",
+          "credits": 3.0
+        }
+      ]
+    },
+    "semesters": [
+      {
+        "semester": 1,
+        "slots": [
+          {
+            "code": "CSL100",
+            "label": "",
+            "credits": 4.5
+          },
+          {
+            "code": "PHP102",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "MAL100",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CYL100",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "PHL101",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CYL101",
+            "label": "",
+            "credits": 1.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 2,
+        "slots": [
+          {
+            "code": "MEP102",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "EEL101",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CYP102",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "MAL101",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "ECL101",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "BML101",
+            "label": "",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 19.5,
+        "printed_total_raw": "19.5",
+        "computed_total": 19.5,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 3,
+        "slots": [
+          {
+            "code": "ECL201",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "ECL202",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "ECL203",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "ECL204",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 1.0
+          },
+          {
+            "code": "MAL403",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "LAL100",
+            "label": "",
+            "credits": 2.0
+          }
+        ],
+        "printed_total": 19.0,
+        "printed_total_raw": "19",
+        "computed_total": 19.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 4,
+        "slots": [
+          {
+            "code": "ECL211",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "ECL212",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "ECL213",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "ECL214",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 3.0
+          },
+          {
+            "code": "ECP211",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "LAL101",
+            "label": "",
+            "credits": 1.0
+          },
+          {
+            "code": "ECP212",
+            "label": "",
+            "credits": 1.5
+          }
+        ],
+        "printed_total": 19.0,
+        "printed_total_raw": "19",
+        "computed_total": 19.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 5,
+        "slots": [
+          {
+            "code": "ECL301",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "ECL302",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "ECL303",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "ECL304",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 2.0
+          },
+          {
+            "code": "ECP304",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "ECP301",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "ECP305",
+            "label": "",
+            "credits": 1.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 6,
+        "slots": [
+          {
+            "code": "ECL311",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "ECL312",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "ECLXXX",
+            "credits": 6.0
+          },
+          {
+            "code": "UGQ301",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 1.0
+          },
+          {
+            "code": "ECP306",
+            "label": "",
+            "credits": 1.5
+          }
+        ],
+        "printed_total": 17.5,
+        "printed_total_raw": "17.5",
+        "computed_total": 17.5,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 7,
+        "slots": [
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "OE",
+            "credits": 9.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 8,
+        "slots": [
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 6.0
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "OE",
+            "credits": 6.0
+          }
+        ],
+        "printed_total": 15.0,
+        "printed_total_raw": "15",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      }
+    ]
+  },
+  "BTech::Materials Science and Metallurgical Engineering": {
+    "degree": "BTech",
+    "program_name": "Materials Science and Metallurgical Engineering",
+    "overall_category_credits": {
+      "IC": 40.5,
+      "PL": 3.0,
+      "PC": 51.5,
+      "PE": 24.0,
+      "OE": 15.0,
+      "LA": 10.0,
+      "NC": 12.0
+    },
+    "overall_minimum_total": 144.0,
+    "named_courses_by_category": {
+      "IC": [
+        {
+          "code": "CSL100",
+          "name": "Introduction to Programming",
+          "credits": 4.5
+        },
+        {
+          "code": "CYP102",
+          "name": "Chemistry Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "PHP102",
+          "name": "Physics Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "MAL100",
+          "name": "Mathematics-I",
+          "credits": 4.0
+        },
+        {
+          "code": "CYL100",
+          "name": "Applied Chemistry",
+          "credits": 3.0
+        },
+        {
+          "code": "PHL101",
+          "name": "Physics for Engineers",
+          "credits": 4.0
+        },
+        {
+          "code": "CYL101",
+          "name": "Environmental Science",
+          "credits": 1.0
+        },
+        {
+          "code": "MEP102",
+          "name": "Digital Fabrication",
+          "credits": 3.0
+        },
+        {
+          "code": "EEL101",
+          "name": "Basic Electrical Engineering",
+          "credits": 4.0
+        },
+        {
+          "code": "MAL101",
+          "name": "Mathematics-II",
+          "credits": 4.0
+        },
+        {
+          "code": "ECL101",
+          "name": "Basic Electronics Engineering",
+          "credits": 4.0
+        },
+        {
+          "code": "BML101",
+          "name": "Biology for Engineers",
+          "credits": 3.0
+        },
+        {
+          "code": "LAL100",
+          "name": "Introduction to Communication Skills",
+          "credits": 2.0
+        },
+        {
+          "code": "LAL101",
+          "name": "Introduction to Finance",
+          "credits": 1.0
+        }
+      ],
+      "PL": [
+        {
+          "code": "MEL251",
+          "name": "Casting, Forming and Welding",
+          "credits": 3.0
+        }
+      ],
+      "PC": [
+        {
+          "code": "MML201",
+          "name": "Thermodynamics of Materials",
+          "credits": 3.0
+        },
+        {
+          "code": "MML202",
+          "name": "Structure of Materials",
+          "credits": 3.0
+        },
+        {
+          "code": "MML203",
+          "name": "Chemical Synthesis of Materials",
+          "credits": 3.0
+        },
+        {
+          "code": "MML204",
+          "name": "Properties and Phase Transformation of Materials",
+          "credits": 3.0
+        },
+        {
+          "code": "MML205",
+          "name": "Principles of Extractive Metallurgy",
+          "credits": 3.0
+        },
+        {
+          "code": "MML251",
+          "name": "Physical Properties of Materials",
+          "credits": 3.0
+        },
+        {
+          "code": "MML252",
+          "name": "Materials Characterization – Scattering and Imaging",
+          "credits": 3.0
+        },
+        {
+          "code": "MML253",
+          "name": "Computational Materials Science and Engineering",
+          "credits": 3.0
+        },
+        {
+          "code": "MML254",
+          "name": "Mechanical Behavior of Materials",
+          "credits": 3.0
+        },
+        {
+          "code": "MMP251",
+          "name": "Chemical Synthesis and Characterization Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "MML301",
+          "name": "Materials Characterization – Spectroscopy and Other Analytical Tools",
+          "credits": 3.0
+        },
+        {
+          "code": "MML302",
+          "name": "Iron Making and Steelmaking",
+          "credits": 3.0
+        },
+        {
+          "code": "MML303",
+          "name": "Polymeric Materials and Engineering",
+          "credits": 3.0
+        },
+        {
+          "code": "MMP301",
+          "name": "Computational Materials Science and Engineering Lab",
+          "credits": 1.0
+        },
+        {
+          "code": "MMP302",
+          "name": "Industrial Exposure to Metals Processing",
+          "credits": 1.0
+        },
+        {
+          "code": "MMP303",
+          "name": "Metallurgical/Metallography Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "MML351",
+          "name": "Technologies of Thin-Film Fabrication",
+          "credits": 3.0
+        },
+        {
+          "code": "MML401",
+          "name": "Environmental Degradation of Materials",
+          "credits": 3.0
+        },
+        {
+          "code": "MMP401",
+          "name": "Thin Film Fabrication and Characterization Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "UGQ301",
+          "name": "Interdisciplinary Undergraduate Project",
+          "credits": 3.0
+        }
+      ]
+    },
+    "semesters": [
+      {
+        "semester": 1,
+        "slots": [
+          {
+            "code": "CSL100",
+            "label": "",
+            "credits": 4.5
+          },
+          {
+            "code": "PHP102",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "MAL100",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CYL100",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "PHL101",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CYL101",
+            "label": "",
+            "credits": 1.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 2,
+        "slots": [
+          {
+            "code": "MEP102",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "EEL101",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CYP102",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "MAL101",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "ECL101",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "BML101",
+            "label": "",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 19.5,
+        "printed_total_raw": "19.5",
+        "computed_total": 19.5,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 3,
+        "slots": [
+          {
+            "code": "MML201",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MML202",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MEL251",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MML204",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MML205",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "LAL100",
+            "label": "",
+            "credits": 2.0
+          },
+          {
+            "code": null,
+            "label": "LALXXX",
+            "credits": 1.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 4,
+        "slots": [
+          {
+            "code": "MML251",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MML252",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MML253",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MML254",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MMP251",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "MML203",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "LAL101",
+            "label": "",
+            "credits": 1.0
+          },
+          {
+            "code": null,
+            "label": "LALXXX",
+            "credits": 1.0
+          }
+        ],
+        "printed_total": 18.5,
+        "printed_total_raw": "18.5",
+        "computed_total": 18.5,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 5,
+        "slots": [
+          {
+            "code": "MML301",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MML302",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MML303",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MMP301",
+            "label": "",
+            "credits": 1.0
+          },
+          {
+            "code": "MMP302",
+            "label": "",
+            "credits": 1.0
+          },
+          {
+            "code": "MMP303",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": null,
+            "label": "OE",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 2.0
+          }
+        ],
+        "printed_total": 17.5,
+        "printed_total_raw": "17.5",
+        "computed_total": 17.5,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 6,
+        "slots": [
+          {
+            "code": "MML351",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MML401",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 3.0
+          },
+          {
+            "code": "UGQ301",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 3.0
+          },
+          {
+            "code": "MMP401",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 2.0
+          }
+        ],
+        "printed_total": 18.5,
+        "printed_total_raw": "18.5",
+        "computed_total": 18.5,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 7,
+        "slots": [
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 6.0
+          },
+          {
+            "code": null,
+            "label": "OE",
+            "credits": 6.0
+          },
+          {
+            "code": null,
+            "label": "LALXXX",
+            "credits": 2.0
+          }
+        ],
+        "printed_total": 17.0,
+        "printed_total_raw": "17",
+        "computed_total": 17.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 8,
+        "slots": [
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 9.0
+          },
+          {
+            "code": null,
+            "label": "OE",
+            "credits": 6.0
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 2.0
+          }
+        ],
+        "printed_total": 17.0,
+        "printed_total_raw": "17",
+        "computed_total": 17.0,
+        "ambiguous_items": []
+      }
+    ]
+  },
+  "BTech::Mechanical Engineering": {
+    "degree": "BTech",
+    "program_name": "Mechanical Engineering",
+    "overall_category_credits": {
+      "IC": 40.5,
+      "PL": 6.0,
+      "PC": 48.5,
+      "PE": 24.0,
+      "OE": 15.0,
+      "LA": 10.0,
+      "NC": 12.0
+    },
+    "overall_minimum_total": 144.0,
+    "named_courses_by_category": {
+      "IC": [
+        {
+          "code": "CSL100",
+          "name": "Introduction to Programming",
+          "credits": 4.5
+        },
+        {
+          "code": "CYP102",
+          "name": "Chemistry Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "PHP102",
+          "name": "Physics Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "MAL100",
+          "name": "Mathematics-I",
+          "credits": 4.0
+        },
+        {
+          "code": "CYL100",
+          "name": "Applied Chemistry",
+          "credits": 3.0
+        },
+        {
+          "code": "PHL101",
+          "name": "Physics for Engineers",
+          "credits": 4.0
+        },
+        {
+          "code": "CYL101",
+          "name": "Environmental Science",
+          "credits": 1.0
+        },
+        {
+          "code": "MEP102",
+          "name": "Digital Fabrication",
+          "credits": 3.0
+        },
+        {
+          "code": "EEL101",
+          "name": "Basic Electrical Engineering",
+          "credits": 4.0
+        },
+        {
+          "code": "MAL101",
+          "name": "Mathematics-II",
+          "credits": 4.0
+        },
+        {
+          "code": "ECL101",
+          "name": "Basic Electronics Engineering",
+          "credits": 4.0
+        },
+        {
+          "code": "BML101",
+          "name": "Biology for Engineers",
+          "credits": 3.0
+        },
+        {
+          "code": "LAL100",
+          "name": "Introduction to Communication Skills",
+          "credits": 2.0
+        },
+        {
+          "code": "LAL101",
+          "name": "Introduction to Finance",
+          "credits": 1.0
+        }
+      ],
+      "PL": [
+        {
+          "code": "MML204",
+          "name": "Properties and Phase Transformation of Materials",
+          "credits": 3.0
+        },
+        {
+          "code": "EEL208",
+          "name": "Sensors & Instrumentation",
+          "credits": 3.0
+        }
+      ],
+      "PC": [
+        {
+          "code": "MEL211",
+          "name": "Thermodynamics",
+          "credits": 3.0
+        },
+        {
+          "code": "MEL212",
+          "name": "Fluid Mechanics",
+          "credits": 4.0
+        },
+        {
+          "code": "MEL214",
+          "name": "Applied Thermal Engineering",
+          "credits": 3.0
+        },
+        {
+          "code": "MEL231",
+          "name": "Engineering Mechanics",
+          "credits": 3.0
+        },
+        {
+          "code": "MEL232",
+          "name": "Mechanics of Solids",
+          "credits": 3.0
+        },
+        {
+          "code": "MEL251",
+          "name": "Casting, Forming & Welding",
+          "credits": 3.0
+        },
+        {
+          "code": "MEL252",
+          "name": "Fundamentals of Industrial Engineering",
+          "credits": 3.0
+        },
+        {
+          "code": "MEP302",
+          "name": "Engineering and Machine Drawing",
+          "credits": 2.0
+        },
+        {
+          "code": "MEL304",
+          "name": "Applied Numerical Methods",
+          "credits": 3.5
+        },
+        {
+          "code": "MEL313",
+          "name": "Heat and Mass Transfer",
+          "credits": 3.5
+        },
+        {
+          "code": "MEL333",
+          "name": "Design of Machine Elements",
+          "credits": 3.5
+        },
+        {
+          "code": "MEL334",
+          "name": "Theory of Mechanisms and Machines",
+          "credits": 3.5
+        },
+        {
+          "code": "MEL351",
+          "name": "Machining and Machine Tools",
+          "credits": 3.0
+        },
+        {
+          "code": "MEP371",
+          "name": "Thermal and Fluid Engineering Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "MEP376",
+          "name": "Solid Mechanics and Dynamics Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "MEP381",
+          "name": "Manufacturing and Metrology Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "UGQ301",
+          "name": "Interdisciplinary Undergraduate Project",
+          "credits": 3.0
+        }
+      ]
+    },
+    "semesters": [
+      {
+        "semester": 1,
+        "slots": [
+          {
+            "code": "CSL100",
+            "label": "",
+            "credits": 4.5
+          },
+          {
+            "code": "PHP102",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "MAL100",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CYL100",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "PHL101",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CYL101",
+            "label": "",
+            "credits": 1.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 2,
+        "slots": [
+          {
+            "code": "MEP102",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "EEL101",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CYP102",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "MAL101",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "ECL101",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "BML101",
+            "label": "",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 19.5,
+        "printed_total_raw": "19.5",
+        "computed_total": 19.5,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 3,
+        "slots": [
+          {
+            "code": "MEL231",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MEL211",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MML204",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MEL251",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "LAL100",
+            "label": "",
+            "credits": 2.0
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 4.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 4,
+        "slots": [
+          {
+            "code": "MEL232",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MEL214",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MEL212",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "MEL252",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "LAL101",
+            "label": "",
+            "credits": 1.0
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 1.0
+          },
+          {
+            "code": null,
+            "label": "OE",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 5,
+        "slots": [
+          {
+            "code": "MEL333",
+            "label": "",
+            "credits": 3.5
+          },
+          {
+            "code": "MEL313",
+            "label": "",
+            "credits": 3.5
+          },
+          {
+            "code": "MEL351",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MEP381",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "MEP371",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": null,
+            "label": "PE/OE",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 2.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 6,
+        "slots": [
+          {
+            "code": "MEL334",
+            "label": "",
+            "credits": 3.5
+          },
+          {
+            "code": "EEL208",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MEL304",
+            "label": "",
+            "credits": 3.5
+          },
+          {
+            "code": "MEP302",
+            "label": "",
+            "credits": 2.0
+          },
+          {
+            "code": "MEP376",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "UGQ301",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 1.0
+          }
+        ],
+        "printed_total": 17.5,
+        "printed_total_raw": "17.5",
+        "computed_total": 17.5,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 7,
+        "slots": [
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 6.0
+          },
+          {
+            "code": null,
+            "label": "PE/OE",
+            "credits": 12.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 8,
+        "slots": [
+          {
+            "code": null,
+            "label": "PE/OE",
+            "credits": 15.0
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 2.0
+          }
+        ],
+        "printed_total": 17.0,
+        "printed_total_raw": "17",
+        "computed_total": 17.0,
+        "ambiguous_items": []
+      }
+    ]
+  },
+  "BTech::Mechatronics Engineering": {
+    "degree": "BTech",
+    "program_name": "Mechatronics Engineering",
+    "overall_category_credits": {
+      "IC": 40.5,
+      "PL": 7.0,
+      "PC": 46.5,
+      "PE": 25.0,
+      "OE": 15.0,
+      "LA": 10.0,
+      "NC": 12.0
+    },
+    "overall_minimum_total": 144.0,
+    "named_courses_by_category": {
+      "IC": [
+        {
+          "code": "CSL100",
+          "name": "Introduction to Programming",
+          "credits": 4.5
+        },
+        {
+          "code": "CYP102",
+          "name": "Chemistry Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "PHP102",
+          "name": "Physics Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "MAL100",
+          "name": "Mathematics-I",
+          "credits": 4.0
+        },
+        {
+          "code": "CYL100",
+          "name": "Applied Chemistry",
+          "credits": 3.0
+        },
+        {
+          "code": "PHL101",
+          "name": "Physics for Engineers",
+          "credits": 4.0
+        },
+        {
+          "code": "CYL101",
+          "name": "Environmental Science",
+          "credits": 1.0
+        },
+        {
+          "code": "MEP102",
+          "name": "Digital Fabrication",
+          "credits": 3.0
+        },
+        {
+          "code": "EEL101",
+          "name": "Basic Electrical Engineering",
+          "credits": 4.0
+        },
+        {
+          "code": "MAL101",
+          "name": "Mathematics-II",
+          "credits": 4.0
+        },
+        {
+          "code": "ECL101",
+          "name": "Basic Electronics Engineering",
+          "credits": 4.0
+        },
+        {
+          "code": "BML101",
+          "name": "Biology for Engineers",
+          "credits": 3.0
+        },
+        {
+          "code": "LAL100",
+          "name": "Introduction to Communication Skills",
+          "credits": 2.0
+        },
+        {
+          "code": "LAL101",
+          "name": "Introduction to Finance",
+          "credits": 1.0
+        }
+      ],
+      "PL": [
+        {
+          "code": "MAL403",
+          "name": "Probability & Statistics",
+          "credits": 4.0
+        },
+        {
+          "code": "EEL208",
+          "name": "Sensors & Instrumentation",
+          "credits": 3.0
+        }
+      ],
+      "PC": [
+        {
+          "code": "EEL201/MTL203",
+          "name": "Circuit and Systems",
+          "credits": 4.0
+        },
+        {
+          "code": "EEL205",
+          "name": "Control Systems",
+          "credits": 4.0
+        },
+        {
+          "code": "EEL302",
+          "name": "Digital Control",
+          "credits": 4.0
+        },
+        {
+          "code": "MEL231",
+          "name": "Engineering Mechanics",
+          "credits": 3.0
+        },
+        {
+          "code": "MEL232",
+          "name": "Mechanics of Solids",
+          "credits": 3.0
+        },
+        {
+          "code": "MEL333",
+          "name": "Design of Machine Elements",
+          "credits": 3.5
+        },
+        {
+          "code": "MEL334",
+          "name": "Theory of Mechanisms and Machine",
+          "credits": 3.5
+        },
+        {
+          "code": "CSL304",
+          "name": "Artificial Intelligence",
+          "credits": 4.0
+        },
+        {
+          "code": "MTL201",
+          "name": "Fluid Power System",
+          "credits": 4.0
+        },
+        {
+          "code": "MTL202",
+          "name": "Industry 4.0",
+          "credits": 3.0
+        },
+        {
+          "code": "MTL301",
+          "name": "Fundamental of Robotics",
+          "credits": 3.0
+        },
+        {
+          "code": "MTP301",
+          "name": "Mechanism Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "MTP302",
+          "name": "Mechatronics Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "MTQ401",
+          "name": "Minor Project",
+          "credits": 1.5
+        },
+        {
+          "code": "UGQ301",
+          "name": "Interdisciplinary Undergraduate Project",
+          "credits": 3.0
+        }
+      ]
+    },
+    "semesters": [
+      {
+        "semester": 1,
+        "slots": [
+          {
+            "code": "CSL100",
+            "label": "",
+            "credits": 4.5
+          },
+          {
+            "code": "PHP102",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "MAL100",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CYL100",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "PHL101",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CYL101",
+            "label": "",
+            "credits": 1.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 2,
+        "slots": [
+          {
+            "code": "MEP102",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "EEL101",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CYP102",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "MAL101",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "ECL101",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "BML101",
+            "label": "",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 19.5,
+        "printed_total_raw": "19.5",
+        "computed_total": 19.5,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 3,
+        "slots": [
+          {
+            "code": "MTL203",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "MEL231",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MTL201",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "MAL403",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "LAL100",
+            "label": "",
+            "credits": 2.0
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 1.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 4,
+        "slots": [
+          {
+            "code": "EEL205",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "MEL232",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MEL334",
+            "label": "",
+            "credits": 3.5
+          },
+          {
+            "code": "MTL202",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "EEL208",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "LAL101",
+            "label": "",
+            "credits": 1.0
+          }
+        ],
+        "printed_total": 17.5,
+        "printed_total_raw": "17.5",
+        "computed_total": 17.5,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 5,
+        "slots": [
+          {
+            "code": "MEL333",
+            "label": "",
+            "credits": 3.5
+          },
+          {
+            "code": "EEL302",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "MTL301",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "CSL304",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": null,
+            "label": "OE",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 1.0
+          }
+        ],
+        "printed_total": 18.5,
+        "printed_total_raw": "18.5",
+        "computed_total": 18.5,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 6,
+        "slots": [
+          {
+            "code": "MTP302",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "MTP301",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 9.0
+          },
+          {
+            "code": "UGQ301",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 7,
+        "slots": [
+          {
+            "code": "MTQ401",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 12.0
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 4.0
+          }
+        ],
+        "printed_total": 17.5,
+        "printed_total_raw": "17.5",
+        "computed_total": 17.5,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 8,
+        "slots": [
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 4.0
+          },
+          {
+            "code": null,
+            "label": "OE",
+            "credits": 12.0
+          },
+          {
+            "code": null,
+            "label": "LA",
+            "credits": 1.0
+          }
+        ],
+        "printed_total": 17.0,
+        "printed_total_raw": "17",
+        "computed_total": 17.0,
+        "ambiguous_items": []
+      }
+    ]
+  },
+  "MSc::Chemistry": {
+    "degree": "MSc",
+    "program_name": "Chemistry",
+    "overall_category_credits": {
+      "PC": 33.0,
+      "PE": 15.0,
+      "Thesis": 24.0
+    },
+    "overall_minimum_total": 72.0,
+    "named_courses_by_category": {
+      "PC": [
+        {
+          "code": "CYL400",
+          "name": "Chemical Kinetics and Surface Science",
+          "credits": 3.0
+        },
+        {
+          "code": "CYL401",
+          "name": "Coordination Chemistry",
+          "credits": 3.0
+        },
+        {
+          "code": "CYL500",
+          "name": "Quantum Chemistry",
+          "credits": 3.0
+        },
+        {
+          "code": "CYL501",
+          "name": "Stereochemistry and Reaction Mechanism",
+          "credits": 3.0
+        },
+        {
+          "code": "CYP502",
+          "name": "Organic and Inorganic Laboratory",
+          "credits": 3.0
+        },
+        {
+          "code": "CYP503",
+          "name": "Physical and Computational Laboratory",
+          "credits": 3.0
+        },
+        {
+          "code": "CYL504",
+          "name": "Thermodynamics and Statistical Mechanics",
+          "credits": 3.0
+        },
+        {
+          "code": "CYL505",
+          "name": "Organic Reactions and Reagents",
+          "credits": 3.0
+        },
+        {
+          "code": "CYL506",
+          "name": "Bioinorganic Chemistry",
+          "credits": 3.0
+        },
+        {
+          "code": "CYL600",
+          "name": "Advanced Organic Chemistry",
+          "credits": 3.0
+        },
+        {
+          "code": "CYL601",
+          "name": "Organometallic Chemistry",
+          "credits": 3.0
+        }
+      ],
+      "THESIS": [
+        {
+          "code": "CYT699",
+          "name": "Thesis",
+          "credits": null
+        }
+      ]
+    },
+    "semesters": [
+      {
+        "semester": 1,
+        "slots": [
+          {
+            "code": "CYL500",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "CYL400",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "CYL401",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "CYL501",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "CYP502",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "CYP503",
+            "label": "",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 2,
+        "slots": [
+          {
+            "code": "CYL504",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "CYL505",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "CYL506",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 9.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 3,
+        "slots": [
+          {
+            "code": "CYL600",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "CYL601",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "CYT699",
+            "label": "Thesis",
+            "credits": 6.0
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 6.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 4,
+        "slots": [
+          {
+            "code": "CYT699",
+            "label": "Thesis",
+            "credits": 18.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      }
+    ]
+  },
+  "MSc::Mathematics and Computing": {
+    "degree": "MSc",
+    "program_name": "Mathematics and Computing",
+    "overall_category_credits": {
+      "PC": 48.0,
+      "PE": 3.0,
+      "PE/OE": 3.0,
+      "Project/PE/OE": 18.0
+    },
+    "overall_minimum_total": 72.0,
+    "named_courses_by_category": {
+      "PC": [
+        {
+          "code": "MAL400",
+          "name": "Introduction to Programming",
+          "credits": 4.5
+        },
+        {
+          "code": "MAL401",
+          "name": "Linear Algebra",
+          "credits": 3.0
+        },
+        {
+          "code": "MAL402",
+          "name": "Real Analysis",
+          "credits": 3.5
+        },
+        {
+          "code": "MAL403",
+          "name": "Probability and Statistics",
+          "credits": 4.0
+        },
+        {
+          "code": "MAL404",
+          "name": "Modern Algebra",
+          "credits": 3.0
+        },
+        {
+          "code": "MAL405",
+          "name": "Differential Equations",
+          "credits": 4.0
+        },
+        {
+          "code": "MAL406",
+          "name": "Numerical Analysis",
+          "credits": 4.0
+        },
+        {
+          "code": "MAL500",
+          "name": "Topology",
+          "credits": 3.0
+        },
+        {
+          "code": "MAL501",
+          "name": "Complex Analysis",
+          "credits": 3.0
+        },
+        {
+          "code": "MAL502",
+          "name": "Functional Analysis",
+          "credits": 4.0
+        },
+        {
+          "code": "MAL503",
+          "name": "Discrete Mathematics",
+          "credits": 4.0
+        },
+        {
+          "code": "MAL504",
+          "name": "Data Structure",
+          "credits": 4.0
+        },
+        {
+          "code": "MAL505",
+          "name": "Database Management Systems",
+          "credits": 4.0
+        },
+        {
+          "code": "MAQ699",
+          "name": "Project",
+          "credits": null
+        }
+      ]
+    },
+    "semesters": [
+      {
+        "semester": 1,
+        "slots": [
+          {
+            "code": "MAL400",
+            "label": "",
+            "credits": 4.5
+          },
+          {
+            "code": "MAL401",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MAL402",
+            "label": "",
+            "credits": 3.5
+          },
+          {
+            "code": "MAL403",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "MAL404",
+            "label": "",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 2,
+        "slots": [
+          {
+            "code": "MAL405",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "MAL406",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "MAL500",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MAL501",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MAL502",
+            "label": "",
+            "credits": 4.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 3,
+        "slots": [
+          {
+            "code": "MAL503",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "MAL504",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "MAL505",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "PE/OE",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 4,
+        "slots": [
+          {
+            "code": null,
+            "label": "Project/PE/OE",
+            "credits": 18.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      }
+    ]
+  },
+  "MSc::Physics": {
+    "degree": "MSc",
+    "program_name": "Physics",
+    "overall_category_credits": {
+      "PC": 33.0,
+      "PE": 15.0,
+      "Thesis": 24.0
+    },
+    "overall_minimum_total": 72.0,
+    "named_courses_by_category": {
+      "PC": [
+        {
+          "code": "PHL403",
+          "name": "Mathematical Physics",
+          "credits": 3.0
+        },
+        {
+          "code": "PHL404",
+          "name": "Electronics",
+          "credits": 3.0
+        },
+        {
+          "code": "PHL501",
+          "name": "Classical Mechanics",
+          "credits": 3.0
+        },
+        {
+          "code": "PHL502",
+          "name": "Quantum Mechanics",
+          "credits": 3.0
+        },
+        {
+          "code": "PHL505",
+          "name": "Electrodynamics",
+          "credits": 3.0
+        },
+        {
+          "code": "PHP506",
+          "name": "Electronics Laboratory",
+          "credits": 3.0
+        },
+        {
+          "code": "PHL507",
+          "name": "Statistical Mechanics",
+          "credits": 3.0
+        },
+        {
+          "code": "PHL508",
+          "name": "Solid State Physics",
+          "credits": 3.0
+        },
+        {
+          "code": "PHL509",
+          "name": "Nuclear and Particle Physics",
+          "credits": 3.0
+        },
+        {
+          "code": "PHL510",
+          "name": "Atomic and Molecular Physics",
+          "credits": 3.0
+        },
+        {
+          "code": "PHP511",
+          "name": "General Physics Laboratory",
+          "credits": 3.0
+        }
+      ],
+      "THESIS": [
+        {
+          "code": "PHT699",
+          "name": "Thesis",
+          "credits": null
+        }
+      ]
+    },
+    "semesters": [
+      {
+        "semester": 1,
+        "slots": [
+          {
+            "code": "PHL501",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "PHL502",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "PHL403",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "PHL404",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "PHL505",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "PHP506",
+            "label": "",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 2,
+        "slots": [
+          {
+            "code": "PHL507",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "PHL508",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "PHL509",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "PHL510",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "PHP511",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 3,
+        "slots": [
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 12.0
+          },
+          {
+            "code": "PHT699",
+            "label": "Thesis",
+            "credits": 6.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 4,
+        "slots": [
+          {
+            "code": "PHT699",
+            "label": "Thesis",
+            "credits": 18.0
+          }
+        ],
+        "printed_total": 18.0,
+        "printed_total_raw": "18",
+        "computed_total": 18.0,
+        "ambiguous_items": []
+      }
+    ]
+  },
+  "MTech::Bioengineering": {
+    "degree": "MTech",
+    "program_name": "Bioengineering",
+    "overall_category_credits": {
+      "PC": 12.0,
+      "PE": 9.0,
+      "PE/OE": 3.0,
+      "Thesis/OE/PE": 6.0,
+      "Thesis": 24.0
+    },
+    "overall_minimum_total": 54.0,
+    "named_courses_by_category": {
+      "PC": [
+        {
+          "code": "BML511",
+          "name": "Physiology",
+          "credits": 2.0
+        },
+        {
+          "code": "BML512",
+          "name": "Molecular Biology",
+          "credits": 3.0
+        },
+        {
+          "code": "BML513",
+          "name": "Biochemistry",
+          "credits": 2.0
+        },
+        {
+          "code": "BML551",
+          "name": "Instrumentation in Biomedical Engineering",
+          "credits": 3.0
+        },
+        {
+          "code": "BMP581",
+          "name": "Bioengineering Lab 1",
+          "credits": 1.0
+        },
+        {
+          "code": "BMP582",
+          "name": "Bioengineering Lab 2",
+          "credits": 1.0
+        }
+      ],
+      "THESIS": [
+        {
+          "code": "BMT799",
+          "name": "Thesis",
+          "credits": null
+        }
+      ]
+    },
+    "semesters": [
+      {
+        "semester": 1,
+        "slots": [
+          {
+            "code": "BML511",
+            "label": "",
+            "credits": 2.0
+          },
+          {
+            "code": "BML512",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "BML513",
+            "label": "",
+            "credits": 2.0
+          },
+          {
+            "code": "BMP581",
+            "label": "",
+            "credits": 1.0
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 11.0,
+        "printed_total_raw": "11",
+        "computed_total": 11.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 2,
+        "slots": [
+          {
+            "code": "BML551",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "BMP582",
+            "label": "",
+            "credits": 1.0
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 6.0
+          },
+          {
+            "code": null,
+            "label": "PE/OE",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 13.0,
+        "printed_total_raw": "13",
+        "computed_total": 13.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 3,
+        "slots": [
+          {
+            "code": null,
+            "label": "PE/OE/Thesis",
+            "credits": 6.0
+          },
+          {
+            "code": "BMT799",
+            "label": "Thesis",
+            "credits": 9.0
+          }
+        ],
+        "printed_total": 15.0,
+        "printed_total_raw": "15",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 4,
+        "slots": [
+          {
+            "code": "BMT799",
+            "label": "Thesis",
+            "credits": 15.0
+          }
+        ],
+        "printed_total": 15.0,
+        "printed_total_raw": "15",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      }
+    ]
+  },
+  "MTech::Biomedical Devices": {
+    "degree": "MTech",
+    "program_name": "Biomedical Devices",
+    "overall_category_credits": {
+      "PC": 12.0,
+      "PE": 9.0,
+      "PE/OE": 3.0,
+      "Thesis/OE/PE": 6.0,
+      "Thesis": 24.0
+    },
+    "overall_minimum_total": 54.0,
+    "named_courses_by_category": {
+      "PC": [
+        {
+          "code": "BMP501",
+          "name": "Biomedical Engineering Lab",
+          "credits": 1.0
+        },
+        {
+          "code": "BMP502",
+          "name": "Biomedical Devices Lab",
+          "credits": 1.0
+        },
+        {
+          "code": "BML511",
+          "name": "Physiology",
+          "credits": 2.0
+        },
+        {
+          "code": "BML551",
+          "name": "Instrumentation in Biomedical Engineering",
+          "credits": 3.0
+        },
+        {
+          "code": "BML617",
+          "name": "Biomedical Imaging and Signal Analysis",
+          "credits": 3.0
+        },
+        {
+          "code": "BML651",
+          "name": "Magnetic Resonance Imaging (MRI) and Contrast Agents",
+          "credits": 2.0
+        }
+      ],
+      "THESIS": [
+        {
+          "code": "BMT799",
+          "name": "Thesis",
+          "credits": null
+        }
+      ]
+    },
+    "semesters": [
+      {
+        "semester": 1,
+        "slots": [
+          {
+            "code": "BML511",
+            "label": "",
+            "credits": 2.0
+          },
+          {
+            "code": "BML617",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "BMP501",
+            "label": "",
+            "credits": 1.0
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 12.0,
+        "printed_total_raw": "12",
+        "computed_total": 12.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 2,
+        "slots": [
+          {
+            "code": "BML551",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "BML651",
+            "label": "",
+            "credits": 2.0
+          },
+          {
+            "code": "BMP502",
+            "label": "",
+            "credits": 1.0
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "OE",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 12.0,
+        "printed_total_raw": "12",
+        "computed_total": 12.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 3,
+        "slots": [
+          {
+            "code": null,
+            "label": "PE/OE/Thesis",
+            "credits": 6.0
+          },
+          {
+            "code": "BMT799",
+            "label": "Thesis",
+            "credits": 9.0
+          }
+        ],
+        "printed_total": 15.0,
+        "printed_total_raw": "15",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 4,
+        "slots": [
+          {
+            "code": "BMT799",
+            "label": "Thesis",
+            "credits": 15.0
+          }
+        ],
+        "printed_total": 15.0,
+        "printed_total_raw": "15",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      }
+    ]
+  },
+  "MTech::Computer Science and Engineering": {
+    "degree": "MTech",
+    "program_name": "Computer Science and Engineering",
+    "overall_category_credits": {
+      "PC": 12.0,
+      "PE": 9.0,
+      "PE/OE": 3.0,
+      "Thesis/OE/PE": 6.0,
+      "Thesis": 24.0
+    },
+    "overall_minimum_total": 54.0,
+    "named_courses_by_category": {
+      "PC": [
+        {
+          "code": "CSL502",
+          "name": "Foundation of Computer Science",
+          "credits": 3.0
+        },
+        {
+          "code": "CSL503",
+          "name": "Computer Systems Engineering",
+          "credits": 3.0
+        },
+        {
+          "code": "CSL606",
+          "name": "Advance Data Structures and Algorithms",
+          "credits": 3.0
+        },
+        {
+          "code": "CSL605",
+          "name": "Computer Networks and Cyber Security",
+          "credits": 3.0
+        }
+      ],
+      "THESIS": [
+        {
+          "code": "CST799",
+          "name": "Thesis",
+          "credits": null
+        }
+      ]
+    },
+    "semesters": [
+      {
+        "semester": 1,
+        "slots": [
+          {
+            "code": "CSL502",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "CSL503",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "CSL606",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "CSL605",
+            "label": "",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 12.0,
+        "printed_total_raw": "12",
+        "computed_total": 12.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 2,
+        "slots": [
+          {
+            "code": null,
+            "label": "CSLXXX",
+            "credits": 9.0
+          },
+          {
+            "code": null,
+            "label": "CSXXXX",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 12.0,
+        "printed_total_raw": "12",
+        "computed_total": 12.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 3,
+        "slots": [
+          {
+            "code": null,
+            "label": "PE/OE/Thesis",
+            "credits": 6.0
+          },
+          {
+            "code": "CST799",
+            "label": "Thesis",
+            "credits": 9.0
+          }
+        ],
+        "printed_total": 15.0,
+        "printed_total_raw": "15",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 4,
+        "slots": [
+          {
+            "code": "CST799",
+            "label": "Thesis",
+            "credits": 15.0
+          }
+        ],
+        "printed_total": 15.0,
+        "printed_total_raw": "15",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      }
+    ]
+  },
+  "MTech::Communications and Signal Processing": {
+    "degree": "MTech",
+    "program_name": "Communications and Signal Processing",
+    "overall_category_credits": {
+      "PC": 15.0,
+      "PE": 6.0,
+      "PE/OE": 3.0,
+      "Thesis/OE/PE": 6.0,
+      "Thesis": 24.0
+    },
+    "overall_minimum_total": 54.0,
+    "named_courses_by_category": {
+      "PC": [
+        {
+          "code": "ECL570",
+          "name": "Matrix Theory",
+          "credits": 3.0
+        },
+        {
+          "code": "ECL571",
+          "name": "Random Variables and Stochastic Processes",
+          "credits": 3.0
+        },
+        {
+          "code": "ECL572",
+          "name": "Advanced Topics in Signal Processing",
+          "credits": 3.0
+        },
+        {
+          "code": "ECL573",
+          "name": "Advanced Communication Systems",
+          "credits": 3.0
+        },
+        {
+          "code": "ECL574",
+          "name": "Machine Learning for CSP",
+          "credits": 3.0
+        }
+      ],
+      "THESIS": [
+        {
+          "code": "ECT799",
+          "name": "Thesis",
+          "credits": 24.0
+        }
+      ]
+    },
+    "semesters": [
+      {
+        "semester": 1,
+        "slots": [
+          {
+            "code": "ECL570",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "ECL571",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "ECL572",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "ECL573",
+            "label": "",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 12.0,
+        "printed_total_raw": "12",
+        "computed_total": 12.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 2,
+        "slots": [
+          {
+            "code": null,
+            "label": "ECLXXX",
+            "credits": 6.0
+          },
+          {
+            "code": null,
+            "label": "PE/OE",
+            "credits": 3.0
+          },
+          {
+            "code": "ECL574",
+            "label": "",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 12.0,
+        "printed_total_raw": "12",
+        "computed_total": 12.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 3,
+        "slots": [
+          {
+            "code": "ECT799",
+            "label": "PE/OE/Thesis",
+            "credits": 12.0
+          },
+          {
+            "code": null,
+            "label": "PE/OE/Thesis",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 15.0,
+        "printed_total_raw": "15",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 4,
+        "slots": [
+          {
+            "code": "ECT799",
+            "label": "Thesis",
+            "credits": 12.0
+          },
+          {
+            "code": null,
+            "label": "PE/OE/Thesis",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 15.0,
+        "printed_total_raw": "15",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      }
+    ]
+  },
+  "MTech::Control and Instrumentation": {
+    "degree": "MTech",
+    "program_name": "Control and Instrumentation",
+    "overall_category_credits": {
+      "PC": 12.0,
+      "PE": 9.0,
+      "Thesis/PE": 9.0,
+      "Thesis": 24.0
+    },
+    "overall_minimum_total": 54.0,
+    "named_courses_by_category": {
+      "PC": [
+        {
+          "code": "EEP501",
+          "name": "Control Systems Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "EEP502",
+          "name": "Sensors and Instrumentation Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "EEL601",
+          "name": "Advanced Control Theory",
+          "credits": 3.0
+        },
+        {
+          "code": "EEL602",
+          "name": "Advanced Sensing Techniques",
+          "credits": 3.0
+        },
+        {
+          "code": "EEL603",
+          "name": "Optimal Control",
+          "credits": 3.0
+        }
+      ],
+      "THESIS": [
+        {
+          "code": "EET799",
+          "name": "Thesis",
+          "credits": null
+        }
+      ]
+    },
+    "semesters": [
+      {
+        "semester": 1,
+        "slots": [
+          {
+            "code": "EEL601",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "EEP501",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "EEP502",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 6.0
+          }
+        ],
+        "printed_total": 12.0,
+        "printed_total_raw": "12",
+        "computed_total": 12.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 2,
+        "slots": [
+          {
+            "code": "EEL602",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "EEL603",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "PE/Thesis",
+            "credits": 6.0
+          }
+        ],
+        "printed_total": 12.0,
+        "printed_total_raw": "12",
+        "computed_total": 12.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 3,
+        "slots": [
+          {
+            "code": "EET799",
+            "label": "Thesis",
+            "credits": 9.0
+          },
+          {
+            "code": null,
+            "label": "PE/Thesis",
+            "credits": 6.0
+          }
+        ],
+        "printed_total": 15.0,
+        "printed_total_raw": "15",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 4,
+        "slots": [
+          {
+            "code": "EET799",
+            "label": "Thesis",
+            "credits": 15.0
+          }
+        ],
+        "printed_total": 15.0,
+        "printed_total_raw": "15",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      }
+    ]
+  },
+  "MTech::Data Science and Artificial Intelligence": {
+    "degree": "MTech",
+    "program_name": "Data Science and Artificial Intelligence",
+    "overall_category_credits": {
+      "PC": 12.0,
+      "PE": 9.0,
+      "PE/OE": 3.0,
+      "Thesis/OE/PE": 6.0,
+      "Thesis": 24.0
+    },
+    "overall_minimum_total": 54.0,
+    "named_courses_by_category": {
+      "PC": [
+        {
+          "code": "DSL502",
+          "name": "Basic Mathematics for Data Science and Artificial Intelligence",
+          "credits": 3.0
+        },
+        {
+          "code": "DSP505",
+          "name": "Programming Lab for Data Science and Artificial Intelligence",
+          "credits": 2.0
+        },
+        {
+          "code": "DSL501",
+          "name": "Machine Learning",
+          "credits": 4.0
+        },
+        {
+          "code": "CSL606",
+          "name": "Advance Data Structures and Algorithm",
+          "credits": 3.0
+        }
+      ],
+      "THESIS": [
+        {
+          "code": "DST799",
+          "name": "Thesis",
+          "credits": null
+        }
+      ]
+    },
+    "semesters": [
+      {
+        "semester": 1,
+        "slots": [
+          {
+            "code": "DSL502",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "DSP505",
+            "label": "",
+            "credits": 2.0
+          },
+          {
+            "code": "DSL501",
+            "label": "",
+            "credits": 4.0
+          },
+          {
+            "code": "CSL606",
+            "label": "",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 12.0,
+        "printed_total_raw": "12",
+        "computed_total": 12.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 2,
+        "slots": [
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 9.0
+          },
+          {
+            "code": null,
+            "label": "PE/OE",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 12.0,
+        "printed_total_raw": "12",
+        "computed_total": 12.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 3,
+        "slots": [
+          {
+            "code": null,
+            "label": "PE/OE/Thesis",
+            "credits": 3.0
+          },
+          {
+            "code": "DST799",
+            "label": "Thesis",
+            "credits": 12.0
+          }
+        ],
+        "printed_total": 15.0,
+        "printed_total_raw": "15",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 4,
+        "slots": [
+          {
+            "code": "DST799",
+            "label": "Thesis",
+            "credits": 12.0
+          },
+          {
+            "code": null,
+            "label": "PE/OE/Thesis",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 15.0,
+        "printed_total_raw": "15",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      }
+    ]
+  },
+  "MTech::Design and Manufacturing": {
+    "degree": "MTech",
+    "program_name": "Design and Manufacturing",
+    "overall_category_credits": {
+      "PC": 12.0,
+      "PE": 9.0,
+      "PE/OE": 3.0,
+      "Thesis/OE/PE": 6.0,
+      "Thesis": 24.0
+    },
+    "overall_minimum_total": 54.0,
+    "named_courses_by_category": {
+      "PC": [
+        {
+          "code": "MEL501",
+          "name": "Advanced Engineering Mathematics",
+          "credits": 3.0
+        },
+        {
+          "code": "MEL631",
+          "name": "Continuum Mechanics",
+          "credits": 3.0
+        },
+        {
+          "code": "MEL651",
+          "name": "Additive Manufacturing",
+          "credits": 3.0
+        },
+        {
+          "code": "MEL633",
+          "name": "Finite Element Method",
+          "credits": 3.0
+        }
+      ],
+      "THESIS": [
+        {
+          "code": "MET799",
+          "name": "Thesis",
+          "credits": null
+        }
+      ]
+    },
+    "semesters": [
+      {
+        "semester": 1,
+        "slots": [
+          {
+            "code": "MEL501",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MEL631",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 6.0
+          }
+        ],
+        "printed_total": 12.0,
+        "printed_total_raw": "12",
+        "computed_total": 12.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 2,
+        "slots": [
+          {
+            "code": "MEL651",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MEL633",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "PE/OE/Thesis",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 12.0,
+        "printed_total_raw": "12",
+        "computed_total": 12.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 3,
+        "slots": [
+          {
+            "code": "MET799",
+            "label": "Thesis",
+            "credits": 9.0
+          },
+          {
+            "code": null,
+            "label": "PE/OE/Thesis",
+            "credits": 6.0
+          }
+        ],
+        "printed_total": 15.0,
+        "printed_total_raw": "15",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 4,
+        "slots": [
+          {
+            "code": "MET799",
+            "label": "Thesis",
+            "credits": 15.0
+          }
+        ],
+        "printed_total": 15.0,
+        "printed_total_raw": "15",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      }
+    ]
+  },
+  "MTech::Electric Vehicle Technology": {
+    "degree": "MTech",
+    "program_name": "Electric Vehicle Technology",
+    "overall_category_credits": {
+      "PC": 12.0,
+      "PE": 9.0,
+      "PE/OE": 3.0,
+      "Thesis/OE/PE": 6.0,
+      "Thesis": 24.0
+    },
+    "overall_minimum_total": 54.0,
+    "named_courses_by_category": {
+      "PC": [
+        {
+          "code": "EVL501",
+          "name": "Introduction to EV and HEV",
+          "credits": 3.0
+        },
+        {
+          "code": "EVL503",
+          "name": "Motor Drives for EV",
+          "credits": 3.0
+        },
+        {
+          "code": "EVL506",
+          "name": "Energy Storage Technologies",
+          "credits": 3.0
+        },
+        {
+          "code": "EVP506",
+          "name": "Power Electronics for EV Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "EVP600",
+          "name": "Drives Lab",
+          "credits": 1.5
+        }
+      ],
+      "THESIS": [
+        {
+          "code": "EVT799",
+          "name": "Thesis",
+          "credits": null
+        }
+      ]
+    },
+    "semesters": [
+      {
+        "semester": 1,
+        "slots": [
+          {
+            "code": "EVL501",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "EVL503",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "PE/OE",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 12.0,
+        "printed_total_raw": "12",
+        "computed_total": 12.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 2,
+        "slots": [
+          {
+            "code": "EVL506",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "EVP506",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "EVP600",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "PE/OE/Thesis",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 12.0,
+        "printed_total_raw": "12",
+        "computed_total": 12.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 3,
+        "slots": [
+          {
+            "code": null,
+            "label": "OE/PE",
+            "credits": 3.0
+          },
+          {
+            "code": "EVT799",
+            "label": "Thesis",
+            "credits": 12.0
+          }
+        ],
+        "printed_total": 15.0,
+        "printed_total_raw": "15",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 4,
+        "slots": [
+          {
+            "code": null,
+            "label": "OE/PE",
+            "credits": 3.0
+          },
+          {
+            "code": "EVT799",
+            "label": "Thesis",
+            "credits": 12.0
+          }
+        ],
+        "printed_total": 15.0,
+        "printed_total_raw": "15",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      }
+    ]
+  },
+  "MTech::Electronics & Communication Engineering": {
+    "degree": "MTech",
+    "program_name": "Electronics & Communication Engineering",
+    "overall_category_credits": {
+      "PC": 12.0,
+      "PE": 9.0,
+      "PE/OE": 3.0,
+      "Thesis/OE/PE": 6.0,
+      "Thesis": 24.0
+    },
+    "overall_minimum_total": 54.0,
+    "named_courses_by_category": {
+      "PC": [
+        {
+          "code": "ECL501",
+          "name": "Computer Communications",
+          "credits": 3.0
+        },
+        {
+          "code": "ECL502",
+          "name": "Advanced Digital Communication",
+          "credits": 3.0
+        },
+        {
+          "code": "ECL503",
+          "name": "Digital IC Design",
+          "credits": 3.0
+        },
+        {
+          "code": "ECL504",
+          "name": "Semiconductor Devices",
+          "credits": 3.0
+        }
+      ],
+      "THESIS": [
+        {
+          "code": "ECT799",
+          "name": "Thesis",
+          "credits": null
+        }
+      ]
+    },
+    "semesters": [
+      {
+        "semester": 1,
+        "slots": [
+          {
+            "code": "ECL502",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "ECL503",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "ECL504",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 12.0,
+        "printed_total_raw": "12",
+        "computed_total": 12.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 2,
+        "slots": [
+          {
+            "code": "ECL501",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "PE/OE",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "PE/OE/Thesis",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 12.0,
+        "printed_total_raw": "12",
+        "computed_total": 12.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 3,
+        "slots": [
+          {
+            "code": "ECT799",
+            "label": "Thesis",
+            "credits": 12.0
+          },
+          {
+            "code": null,
+            "label": "PE/OE/Thesis",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 15.0,
+        "printed_total_raw": "15",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 4,
+        "slots": [
+          {
+            "code": "ECT799",
+            "label": "Thesis",
+            "credits": 12.0
+          },
+          {
+            "code": null,
+            "label": "PE/OE/Thesis",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 15.0,
+        "printed_total_raw": "15",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      }
+    ]
+  },
+  "MTech::Materials Science and Metallurgical Engineering": {
+    "degree": "MTech",
+    "program_name": "Materials Science and Metallurgical Engineering",
+    "overall_category_credits": {
+      "PC": 15.0,
+      "PE": 12.0,
+      "Thesis/OE/PE": 3.0,
+      "Thesis": 24.0
+    },
+    "overall_minimum_total": 54.0,
+    "named_courses_by_category": {
+      "PC": [
+        {
+          "code": "MML501",
+          "name": "Characterization and Testing of Materials",
+          "credits": 3.0
+        },
+        {
+          "code": "MML502",
+          "name": "Thermodynamics and Phase Equilibria",
+          "credits": 3.0
+        },
+        {
+          "code": "MML504",
+          "name": "Materials Synthesis and Processing",
+          "credits": 3.0
+        },
+        {
+          "code": "MMP510",
+          "name": "Materials Synthesis and Characterization Laboratory",
+          "credits": 1.5
+        },
+        {
+          "code": "MMP511",
+          "name": "Materials Processing, Testing, and Characterization Laboratory",
+          "credits": 1.5
+        },
+        {
+          "code": "MML554",
+          "name": "Computational Methods in Materials Science",
+          "credits": 3.0
+        }
+      ],
+      "THESIS": [
+        {
+          "code": "MMT799",
+          "name": "Thesis",
+          "credits": null
+        }
+      ]
+    },
+    "semesters": [
+      {
+        "semester": 1,
+        "slots": [
+          {
+            "code": "MML501",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MML502",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MML504",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MMP510",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 13.5,
+        "printed_total_raw": "13.5",
+        "computed_total": 13.5,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 2,
+        "slots": [
+          {
+            "code": "MML554",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MMP511",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 6.0
+          },
+          {
+            "code": null,
+            "label": "PE/OE/Thesis",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 13.5,
+        "printed_total_raw": "13.5",
+        "computed_total": 13.5,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 3,
+        "slots": [
+          {
+            "code": "MMT799",
+            "label": "Thesis",
+            "credits": 12.0
+          },
+          {
+            "code": null,
+            "label": "PE/OE/Thesis",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 15.0,
+        "printed_total_raw": "15",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 4,
+        "slots": [
+          {
+            "code": "MMT799",
+            "label": "Thesis",
+            "credits": 12.0
+          }
+        ],
+        "printed_total": 12.0,
+        "printed_total_raw": "12",
+        "computed_total": 12.0,
+        "ambiguous_items": []
+      }
+    ]
+  },
+  "MTech::Mechatronics Engineering": {
+    "degree": "MTech",
+    "program_name": "Mechatronics Engineering",
+    "overall_category_credits": {
+      "PC": 12.0,
+      "PE": 9.0,
+      "Thesis/PE": 9.0,
+      "Thesis": 24.0
+    },
+    "overall_minimum_total": 54.0,
+    "named_courses_by_category": {
+      "PC": [
+        {
+          "code": "MTL501",
+          "name": "Fundamental of Mechatronics",
+          "credits": 3.0
+        },
+        {
+          "code": "EEL601",
+          "name": "Advance Control Theory",
+          "credits": 3.0
+        },
+        {
+          "code": "MTL602",
+          "name": "Design and Analysis of Robotic System",
+          "credits": 3.0
+        },
+        {
+          "code": "MTL655",
+          "name": "Automation in Production Systems",
+          "credits": 3.0
+        }
+      ],
+      "THESIS": [
+        {
+          "code": "MTT799",
+          "name": "Thesis",
+          "credits": null
+        }
+      ]
+    },
+    "semesters": [
+      {
+        "semester": 1,
+        "slots": [
+          {
+            "code": "MTL501",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "EEL601",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 6.0
+          }
+        ],
+        "printed_total": 12.0,
+        "printed_total_raw": "12",
+        "computed_total": 12.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 2,
+        "slots": [
+          {
+            "code": "MTL602",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MTL655",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "PE/Thesis",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 12.0,
+        "printed_total_raw": "12",
+        "computed_total": 12.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 3,
+        "slots": [
+          {
+            "code": "MTT799",
+            "label": "Thesis",
+            "credits": 12.0
+          },
+          {
+            "code": null,
+            "label": "PE/Thesis",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 15.0,
+        "printed_total_raw": "15",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 4,
+        "slots": [
+          {
+            "code": "MTT799",
+            "label": "Thesis",
+            "credits": 12.0
+          },
+          {
+            "code": null,
+            "label": "PE/Thesis",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 15.0,
+        "printed_total_raw": "15",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      }
+    ]
+  },
+  "MTech::Microelectronics and VLSI": {
+    "degree": "MTech",
+    "program_name": "Microelectronics and VLSI",
+    "overall_category_credits": {
+      "PC": 15.0,
+      "PE": 9.0,
+      "PE/OE": 3.0,
+      "Thesis/OE/PE": 3.0,
+      "Thesis": 24.0
+    },
+    "overall_minimum_total": 54.0,
+    "named_courses_by_category": {
+      "PC": [
+        {
+          "code": "ECL503",
+          "name": "Digital Integrated Circuit Design",
+          "credits": 3.0
+        },
+        {
+          "code": "ECL530",
+          "name": "Semiconductor Device Modeling",
+          "credits": 3.0
+        },
+        {
+          "code": "ECL531",
+          "name": "Integrated Circuit Technology",
+          "credits": 3.0
+        },
+        {
+          "code": "ECP540",
+          "name": "Microfabrication Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "ECP541",
+          "name": "VLSI Design Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "ECL551",
+          "name": "CMOS Analog IC Design",
+          "credits": 3.0
+        }
+      ],
+      "THESIS": [
+        {
+          "code": "ECT799",
+          "name": "Thesis",
+          "credits": null
+        }
+      ]
+    },
+    "semesters": [
+      {
+        "semester": 1,
+        "slots": [
+          {
+            "code": "ECP540",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "ECP541",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "ECL530",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "ECL551",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "ECL503",
+            "label": "",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 12.0,
+        "printed_total_raw": "12",
+        "computed_total": 12.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 2,
+        "slots": [
+          {
+            "code": "ECL531",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 9.0
+          },
+          {
+            "code": null,
+            "label": "PE/OE/Thesis",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 15.0,
+        "printed_total_raw": "15",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 3,
+        "slots": [
+          {
+            "code": "ECT799",
+            "label": "Thesis",
+            "credits": 12.0
+          },
+          {
+            "code": null,
+            "label": "PE/OE/Thesis",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 15.0,
+        "printed_total_raw": "15",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 4,
+        "slots": [
+          {
+            "code": "ECT799",
+            "label": "Thesis",
+            "credits": 12.0
+          }
+        ],
+        "printed_total": 12.0,
+        "printed_total_raw": "12",
+        "computed_total": 12.0,
+        "ambiguous_items": []
+      }
+    ]
+  },
+  "MTech::Power Systems and Power Electronics": {
+    "degree": "MTech",
+    "program_name": "Power Systems and Power Electronics",
+    "overall_category_credits": {
+      "PC": 12.0,
+      "PE": 9.0,
+      "Thesis/PE": 9.0,
+      "Thesis": 24.0
+    },
+    "overall_minimum_total": 54.0,
+    "named_courses_by_category": {
+      "PC": [
+        {
+          "code": "EEP522",
+          "name": "Power Electronics Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "EEL521",
+          "name": "Renewable and Distributed Energy Systems",
+          "credits": 3.0
+        },
+        {
+          "code": "EEP523",
+          "name": "Power Systems Lab",
+          "credits": 1.5
+        },
+        {
+          "code": "EEL621",
+          "name": "Advanced Power Electronics",
+          "credits": 3.0
+        },
+        {
+          "code": "EEL622",
+          "name": "Power Quality",
+          "credits": 3.0
+        }
+      ],
+      "THESIS": [
+        {
+          "code": "EET799",
+          "name": "Thesis",
+          "credits": null
+        }
+      ]
+    },
+    "semesters": [
+      {
+        "semester": 1,
+        "slots": [
+          {
+            "code": "EEL521",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "EEL621",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 6.0
+          }
+        ],
+        "printed_total": 12.0,
+        "printed_total_raw": "12",
+        "computed_total": 12.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 2,
+        "slots": [
+          {
+            "code": "EEP522",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "EEP523",
+            "label": "",
+            "credits": 1.5
+          },
+          {
+            "code": "EEL622",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "PE/Thesis",
+            "credits": 6.0
+          }
+        ],
+        "printed_total": 12.0,
+        "printed_total_raw": "12",
+        "computed_total": 12.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 3,
+        "slots": [
+          {
+            "code": "EET799",
+            "label": "Thesis",
+            "credits": 9.0
+          },
+          {
+            "code": null,
+            "label": "PE/Thesis",
+            "credits": 6.0
+          }
+        ],
+        "printed_total": 15.0,
+        "printed_total_raw": "15",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 4,
+        "slots": [
+          {
+            "code": "EET799",
+            "label": "Thesis",
+            "credits": 15.0
+          }
+        ],
+        "printed_total": 15.0,
+        "printed_total_raw": "15",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      }
+    ]
+  },
+  "MTech::Thermal and Fluids Engineering": {
+    "degree": "MTech",
+    "program_name": "Thermal and Fluids Engineering",
+    "overall_category_credits": {
+      "PC": 12.0,
+      "PE": 9.0,
+      "PE/OE": 3.0,
+      "Thesis/OE/PE": 6.0,
+      "Thesis": 24.0
+    },
+    "overall_minimum_total": 54.0,
+    "named_courses_by_category": {
+      "PC": [
+        {
+          "code": "MEL501",
+          "name": "Advanced Engineering Mathematics",
+          "credits": 3.0
+        },
+        {
+          "code": "MEL611",
+          "name": "Advanced Fluid Mechanics",
+          "credits": 3.0
+        },
+        {
+          "code": "MEL612",
+          "name": "Conduction and Radiation Heat Transfer",
+          "credits": 3.0
+        },
+        {
+          "code": "MEL613",
+          "name": "Convective Heat Transfer",
+          "credits": 3.0
+        }
+      ],
+      "THESIS": [
+        {
+          "code": "MET799",
+          "name": "Thesis",
+          "credits": null
+        }
+      ]
+    },
+    "semesters": [
+      {
+        "semester": 1,
+        "slots": [
+          {
+            "code": "MEL501",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MEL611",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": "MEL612",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "MELXXX",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 12.0,
+        "printed_total_raw": "12",
+        "computed_total": 12.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 2,
+        "slots": [
+          {
+            "code": "MEL613",
+            "label": "",
+            "credits": 3.0
+          },
+          {
+            "code": null,
+            "label": "PE",
+            "credits": 6.0
+          },
+          {
+            "code": null,
+            "label": "PE/OE/Thesis",
+            "credits": 3.0
+          }
+        ],
+        "printed_total": 12.0,
+        "printed_total_raw": "12",
+        "computed_total": 12.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 3,
+        "slots": [
+          {
+            "code": "MET799",
+            "label": "Thesis",
+            "credits": 9.0
+          },
+          {
+            "code": null,
+            "label": "PE/OE/Thesis",
+            "credits": 6.0
+          }
+        ],
+        "printed_total": 15.0,
+        "printed_total_raw": "15",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      },
+      {
+        "semester": 4,
+        "slots": [
+          {
+            "code": "MET799",
+            "label": "Thesis",
+            "credits": 15.0
+          }
+        ],
+        "printed_total": 15.0,
+        "printed_total_raw": "15",
+        "computed_total": 15.0,
+        "ambiguous_items": []
+      }
+    ]
+  },
+  "PhD::Bioscience and Biomedical Engineering": {
+    "degree": "PhD",
+    "program_name": "Bioscience and Biomedical Engineering",
+    "overall_category_credits": {},
+    "overall_minimum_total": null,
+    "named_courses_by_category": {},
+    "semesters": [],
+    "entry_qualification_variants": {
+      "PG_Engg": {
+        "entry_qualification_label": "PG in Engineering",
+        "overall_category_credits": {
+          "PE/OE": 12.0,
+          "Thesis/PE/OE": 6.0,
+          "Thesis": 54.0
+        },
+        "overall_minimum_total": 72.0
+      },
+      "UG_Engg_or_PG_Sci": {
+        "entry_qualification_label": "UG in Engg / PG in Science",
+        "overall_category_credits": {
+          "PE": 12.0,
+          "PE/OE": 12.0,
+          "Thesis/PE/OE": 6.0,
+          "Thesis": 54.0
+        },
+        "overall_minimum_total": 84.0
+      }
+    }
+  },
+  "PhD::Computer Science and Engineering": {
+    "degree": "PhD",
+    "program_name": "Computer Science and Engineering",
+    "overall_category_credits": {},
+    "overall_minimum_total": null,
+    "named_courses_by_category": {},
+    "semesters": [],
+    "entry_qualification_variants": {
+      "PG_Engg": {
+        "entry_qualification_label": "PG in Engineering",
+        "overall_category_credits": {
+          "PE/OE": 12.0,
+          "Thesis/PE/OE": 6.0,
+          "Thesis": 54.0
+        },
+        "overall_minimum_total": 72.0
+      },
+      "UG_Engg_or_PG_Sci": {
+        "entry_qualification_label": "UG in Engg / PG in Science",
+        "overall_category_credits": {
+          "PE": 12.0,
+          "PE/OE": 12.0,
+          "Thesis/PE/OE": 6.0,
+          "Thesis": 54.0
+        },
+        "overall_minimum_total": 84.0
+      }
+    }
+  },
+  "PhD::Data Science and Artificial Intelligence": {
+    "degree": "PhD",
+    "program_name": "Data Science and Artificial Intelligence",
+    "overall_category_credits": {},
+    "overall_minimum_total": null,
+    "named_courses_by_category": {},
+    "semesters": [],
+    "entry_qualification_variants": {
+      "PG_Engg": {
+        "entry_qualification_label": "PG in Engineering",
+        "overall_category_credits": {
+          "PE/OE": 12.0,
+          "Thesis/PE/OE": 6.0,
+          "Thesis": 54.0
+        },
+        "overall_minimum_total": 72.0
+      },
+      "UG_Engg_or_PG_Sci": {
+        "entry_qualification_label": "UG in Engg / PG in Science",
+        "overall_category_credits": {
+          "PE": 12.0,
+          "PE/OE": 12.0,
+          "Thesis/PE/OE": 6.0,
+          "Thesis": 54.0
+        },
+        "overall_minimum_total": 84.0
+      }
+    }
+  },
+  "PhD::Electric Vehicle Technology": {
+    "degree": "PhD",
+    "program_name": "Electric Vehicle Technology",
+    "overall_category_credits": {},
+    "overall_minimum_total": null,
+    "named_courses_by_category": {},
+    "semesters": [],
+    "entry_qualification_variants": {
+      "PG_Engg": {
+        "entry_qualification_label": "PG in Engineering",
+        "overall_category_credits": {
+          "PE/OE": 12.0,
+          "Thesis/PE/OE": 6.0,
+          "Thesis": 54.0
+        },
+        "overall_minimum_total": 72.0
+      },
+      "UG_Engg_or_PG_Sci": {
+        "entry_qualification_label": "UG in Engg / PG in Science",
+        "overall_category_credits": {
+          "PE": 12.0,
+          "PE/OE": 12.0,
+          "Thesis/PE/OE": 6.0,
+          "Thesis": 54.0
+        },
+        "overall_minimum_total": 84.0
+      }
+    }
+  },
+  "PhD::Electrical Engineering": {
+    "degree": "PhD",
+    "program_name": "Electrical Engineering",
+    "overall_category_credits": {},
+    "overall_minimum_total": null,
+    "named_courses_by_category": {},
+    "semesters": [],
+    "entry_qualification_variants": {
+      "PG_Engg": {
+        "entry_qualification_label": "PG in Engineering",
+        "overall_category_credits": {
+          "PE": 12.0,
+          "Thesis/PE": 6.0,
+          "Thesis": 54.0
+        },
+        "overall_minimum_total": 72.0
+      },
+      "UG_Engg_or_PG_Sci": {
+        "entry_qualification_label": "UG in Engg / PG in Science",
+        "overall_category_credits": {
+          "PE": 24.0,
+          "Thesis/PE": 6.0,
+          "Thesis": 54.0
+        },
+        "overall_minimum_total": 84.0
+      }
+    }
+  },
+  "PhD::Electronics & Communication Engineering": {
+    "degree": "PhD",
+    "program_name": "Electronics & Communication Engineering",
+    "overall_category_credits": {},
+    "overall_minimum_total": null,
+    "named_courses_by_category": {},
+    "semesters": [],
+    "entry_qualification_variants": {
+      "PG_Engg": {
+        "entry_qualification_label": "PG in Engineering",
+        "overall_category_credits": {
+          "PE/OE": 12.0,
+          "Thesis/PE/OE": 6.0,
+          "Thesis": 54.0
+        },
+        "overall_minimum_total": 72.0
+      },
+      "UG_Engg_or_PG_Sci": {
+        "entry_qualification_label": "UG in Engg / PG in Science",
+        "overall_category_credits": {
+          "PE": 12.0,
+          "PE/OE": 12.0,
+          "Thesis/PE/OE": 6.0,
+          "Thesis": 54.0
+        },
+        "overall_minimum_total": 84.0
+      }
+    }
+  },
+  "PhD::Materials Science and Metallurgical Engineering": {
+    "degree": "PhD",
+    "program_name": "Materials Science and Metallurgical Engineering",
+    "overall_category_credits": {},
+    "overall_minimum_total": null,
+    "named_courses_by_category": {},
+    "semesters": [],
+    "entry_qualification_variants": {
+      "PG_Engg": {
+        "entry_qualification_label": "PG in Engineering",
+        "overall_category_credits": {
+          "PE/OE": 12.0,
+          "Thesis/PE/OE": 6.0,
+          "Thesis": 54.0
+        },
+        "overall_minimum_total": 72.0
+      },
+      "UG_Engg_or_PG_Sci": {
+        "entry_qualification_label": "UG in Engg / PG in Science",
+        "overall_category_credits": {
+          "PE": 12.0,
+          "PE/OE": 12.0,
+          "Thesis/PE/OE": 6.0,
+          "Thesis": 54.0
+        },
+        "overall_minimum_total": 84.0
+      }
+    }
+  },
+  "PhD::Mechanical Engineering": {
+    "degree": "PhD",
+    "program_name": "Mechanical Engineering",
+    "overall_category_credits": {},
+    "overall_minimum_total": null,
+    "named_courses_by_category": {},
+    "semesters": [],
+    "entry_qualification_variants": {
+      "PG_Engg": {
+        "entry_qualification_label": "PG in Engineering",
+        "overall_category_credits": {
+          "PE": 9.0,
+          "PE/OE": 3.0,
+          "Thesis/PE/OE": 6.0,
+          "Thesis": 54.0
+        },
+        "overall_minimum_total": 72.0
+      },
+      "UG_Engg_or_PG_Sci": {
+        "entry_qualification_label": "UG in Engg / PG in Science",
+        "overall_category_credits": {
+          "PE": 18.0,
+          "PE/OE": 6.0,
+          "Thesis/PE/OE": 6.0,
+          "Thesis": 54.0
+        },
+        "overall_minimum_total": 84.0
+      }
+    }
+  },
+  "PhD::Mechatronics Engineering": {
+    "degree": "PhD",
+    "program_name": "Mechatronics Engineering",
+    "overall_category_credits": {},
+    "overall_minimum_total": null,
+    "named_courses_by_category": {},
+    "semesters": [],
+    "entry_qualification_variants": {
+      "PG_Engg": {
+        "entry_qualification_label": "PG in Engineering",
+        "overall_category_credits": {
+          "PE/OE": 12.0,
+          "Thesis/PE/OE": 6.0,
+          "Thesis": 54.0
+        },
+        "overall_minimum_total": 72.0
+      },
+      "UG_Engg_or_PG_Sci": {
+        "entry_qualification_label": "UG in Engg / PG in Science",
+        "overall_category_credits": {
+          "PE": 12.0,
+          "PE/OE": 12.0,
+          "Thesis/PE/OE": 6.0,
+          "Thesis": 54.0
+        },
+        "overall_minimum_total": 84.0
+      }
+    }
+  },
+  "PhD::Chemistry": {
+    "degree": "PhD",
+    "program_name": "Chemistry",
+    "overall_category_credits": {},
+    "overall_minimum_total": null,
+    "named_courses_by_category": {},
+    "semesters": [],
+    "entry_qualification_variants": {
+      "default": {
+        "entry_qualification_label": "PG Science/LA or UG/PG Engineering",
+        "overall_category_credits": {
+          "PE/OE": 12.0,
+          "Thesis": 60.0
+        },
+        "overall_minimum_total": 72.0
+      }
+    }
+  },
+  "PhD::Liberal Arts": {
+    "degree": "PhD",
+    "program_name": "Liberal Arts",
+    "overall_category_credits": {},
+    "overall_minimum_total": null,
+    "named_courses_by_category": {},
+    "semesters": [],
+    "entry_qualification_variants": {
+      "default": {
+        "entry_qualification_label": "PG Science/LA or UG/PG Engineering",
+        "overall_category_credits": {
+          "PE/OE": 12.0,
+          "Thesis": 60.0
+        },
+        "overall_minimum_total": 72.0
+      }
+    }
+  },
+  "PhD::Mathematics": {
+    "degree": "PhD",
+    "program_name": "Mathematics",
+    "overall_category_credits": {},
+    "overall_minimum_total": null,
+    "named_courses_by_category": {},
+    "semesters": [],
+    "entry_qualification_variants": {
+      "default": {
+        "entry_qualification_label": "PG Science/LA or UG/PG Engineering",
+        "overall_category_credits": {
+          "PE": 12.0,
+          "Thesis": 60.0
+        },
+        "overall_minimum_total": 72.0
+      }
+    }
+  },
+  "PhD::Physics": {
+    "degree": "PhD",
+    "program_name": "Physics",
+    "overall_category_credits": {},
+    "overall_minimum_total": null,
+    "named_courses_by_category": {},
+    "semesters": [],
+    "entry_qualification_variants": {
+      "default": {
+        "entry_qualification_label": "PG Science/LA or UG/PG Engineering",
+        "overall_category_credits": {
+          "PE/OE": 12.0,
+          "Thesis": 60.0
+        },
+        "overall_minimum_total": 72.0
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "_comment": "Handover S3.8 locked order: PhD > MSc > MTech > BTech, tiers spaced by orders of magnitude so no lower tier can dominate a higher one by accident. Within BTech, year4 > year3 is confirmed; year1/year2 relative order is UNDECIDED in the handover doc -- placeholder default used here (both set equal, lower than year2/3/4), flagged in README as not yet decided by the team.",
+  "degree_tier": {
+    "PhD": 1000000000,
+    "MSc": 1000000,
+    "MTech": 1000,
+    "BTech": 1
+  },
+  "btech_year_multiplier": {
+    "_comment": "Applied on top of the BTech degree_tier base of 1. Kept well below MTech's tier gap (1000) so it can never cross into another degree's tier.",
+    "1": 1,
+    "2": 1,
+    "3": 4,
+    "4": 8
+  },
+  "btech_year_order_placeholder": true
+}

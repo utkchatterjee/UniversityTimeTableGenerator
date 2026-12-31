@@ -1,0 +1,82 @@
+[
+  {
+    "reason": "named course entry: could not parse credits",
+    "context": "MSc::Chemistry",
+    "code": "CYT699"
+  },
+  {
+    "reason": "named course entry: could not parse credits",
+    "context": "MSc::Mathematics and Computing",
+    "code": "MAQ699"
+  },
+  {
+    "reason": "named course entry: could not parse credits",
+    "context": "MSc::Physics",
+    "code": "PHT699"
+  },
+  {
+    "reason": "named course entry: could not parse credits",
+    "context": "MTech::Bioengineering",
+    "code": "BMT799"
+  },
+  {
+    "reason": "named course entry: could not parse credits",
+    "context": "MTech::Biomedical Devices",
+    "code": "BMT799"
+  },
+  {
+    "reason": "named course entry: could not parse credits",
+    "context": "MTech::Computer Science and Engineering",
+    "code": "CST799"
+  },
+  {
+    "reason": "named course entry: could not parse credits",
+    "context": "MTech::Control and Instrumentation",
+    "code": "EET799"
+  },
+  {
+    "reason": "named course entry: could not parse credits",
+    "context": "MTech::Data Science and Artificial Intelligence",
+    "code": "DST799"
+  },
+  {
+    "reason": "named course entry: could not parse credits",
+    "context": "MTech::Design and Manufacturing",
+    "code": "MET799"
+  },
+  {
+    "reason": "named course entry: could not parse credits",
+    "context": "MTech::Electric Vehicle Technology",
+    "code": "EVT799"
+  },
+  {
+    "reason": "named course entry: could not parse credits",
+    "context": "MTech::Electronics & Communication Engineering",
+    "code": "ECT799"
+  },
+  {
+    "reason": "named course entry: could not parse credits",
+    "context": "MTech::Materials Science and Metallurgical Engineering",
+    "code": "MMT799"
+  },
+  {
+    "reason": "named course entry: could not parse credits",
+    "context": "MTech::Mechatronics Engineering",
+    "code": "MTT799"
+  },
+  {
+    "reason": "named course entry: could not parse credits",
+    "context": "MTech::Microelectronics and VLSI",
+    "code": "ECT799"
+  },
+  {
+    "reason": "named course entry: could not parse credits",
+    "context": "MTech::Power Systems and Power Electronics",
+    "code": "EET799"
+  },
+  {
+    "reason": "named course entry: could not parse credits",
+    "context": "MTech::Thermal and Fluids Engineering",
+    "code": "MET799"
+  }
+]
